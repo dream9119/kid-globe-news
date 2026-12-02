@@ -1,0 +1,716 @@
+{
+ "number": 1,
+ "dates": "Nov 2 – Nov 8, 2026",
+ "published": "2026-11-02",
+ "stories": [
+  {
+   "id": "panda",
+   "tag": "ANIMALS",
+   "tagzh": "動物",
+   "color": "#3f9a5b",
+   "title": "Hello, Pandas!",
+   "titlezh": "哈囉，貓熊！",
+   "source_name": "Atlanta Journal-Constitution",
+   "source_url": "https://www.ajc.com/arts-entertainment/2026/10/giant-pandas-display-zoo-atlanta-november/",
+   "svg": "<svg role=\"img\" aria-label=\"Two pandas\" viewBox=\"0 0 200 120\"><rect width=\"200\" height=\"120\" fill=\"#dff0d8\"/>\n<g fill=\"#7cb86a\"><rect x=\"12\" y=\"0\" width=\"7\" height=\"120\" rx=\"3\"/><rect x=\"26\" y=\"10\" width=\"6\" height=\"110\" rx=\"3\"/><rect x=\"170\" y=\"0\" width=\"7\" height=\"120\" rx=\"3\"/><rect x=\"184\" y=\"14\" width=\"6\" height=\"106\" rx=\"3\"/></g>\n<g fill=\"#5a9a4c\"><ellipse cx=\"34\" cy=\"30\" rx=\"12\" ry=\"4\" transform=\"rotate(-30 34 30)\"/><ellipse cx=\"166\" cy=\"44\" rx=\"12\" ry=\"4\" transform=\"rotate(30 166 44)\"/></g>\n<ellipse cx=\"100\" cy=\"116\" rx=\"80\" ry=\"10\" fill=\"#a8d29a\"/>\n<!-- panda 1 -->\n<g transform=\"translate(70 62)\"><ellipse cx=\"0\" cy=\"26\" rx=\"26\" ry=\"24\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/>\n<ellipse cx=\"-20\" cy=\"40\" rx=\"9\" ry=\"7\" fill=\"#222\"/><ellipse cx=\"20\" cy=\"40\" rx=\"9\" ry=\"7\" fill=\"#222\"/>\n<circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"-17\" cy=\"-24\" r=\"8\" fill=\"#222\"/><circle cx=\"17\" cy=\"-24\" r=\"8\" fill=\"#222\"/>\n<ellipse cx=\"-8\" cy=\"-6\" rx=\"6\" ry=\"8\" fill=\"#222\" transform=\"rotate(-20 -8 -6)\"/><ellipse cx=\"8\" cy=\"-6\" rx=\"6\" ry=\"8\" fill=\"#222\" transform=\"rotate(20 8 -6)\"/>\n<circle cx=\"-7\" cy=\"-7\" r=\"2.2\" fill=\"#fff\"/><circle cx=\"7\" cy=\"-7\" r=\"2.2\" fill=\"#fff\"/><ellipse cx=\"0\" cy=\"3\" rx=\"3.5\" ry=\"2.5\" fill=\"#222\"/>\n<path d=\"M-4 8 Q0 11 4 8\" stroke=\"#222\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"-14\" cy=\"2\" r=\"3\" fill=\"#f6a5b4\"/><circle cx=\"14\" cy=\"2\" r=\"3\" fill=\"#f6a5b4\"/>\n<ellipse cx=\"-22\" cy=\"16\" rx=\"7\" ry=\"11\" fill=\"#222\" transform=\"rotate(25 -22 16)\"/><ellipse cx=\"22\" cy=\"16\" rx=\"7\" ry=\"11\" fill=\"#222\" transform=\"rotate(-25 22 16)\"/>\n<rect x=\"24\" y=\"-4\" width=\"5\" height=\"34\" rx=\"2\" fill=\"#6fb05c\" transform=\"rotate(20 24 -4)\"/></g>\n<!-- panda 2 smaller -->\n<g transform=\"translate(132 72) scale(.8)\"><ellipse cx=\"0\" cy=\"26\" rx=\"26\" ry=\"24\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/>\n<ellipse cx=\"-20\" cy=\"40\" rx=\"9\" ry=\"7\" fill=\"#222\"/><ellipse cx=\"20\" cy=\"40\" rx=\"9\" ry=\"7\" fill=\"#222\"/>\n<circle cx=\"0\" cy=\"-6\" r=\"22\" fill=\"#fff\" stroke=\"#333\" stroke-width=\"2\"/><circle cx=\"-17\" cy=\"-24\" r=\"8\" fill=\"#222\"/><circle cx=\"17\" cy=\"-24\" r=\"8\" fill=\"#222\"/>\n<ellipse cx=\"-8\" cy=\"-6\" rx=\"6\" ry=\"8\" fill=\"#222\" transform=\"rotate(-20 -8 -6)\"/><ellipse cx=\"8\" cy=\"-6\" rx=\"6\" ry=\"8\" fill=\"#222\" transform=\"rotate(20 8 -6)\"/>\n<circle cx=\"-7\" cy=\"-7\" r=\"2.2\" fill=\"#fff\"/><circle cx=\"7\" cy=\"-7\" r=\"2.2\" fill=\"#fff\"/><ellipse cx=\"0\" cy=\"3\" rx=\"3.5\" ry=\"2.5\" fill=\"#222\"/>\n<path d=\"M-4 8 Q0 11 4 8\" stroke=\"#222\" stroke-width=\"1.5\" fill=\"none\"/><circle cx=\"-14\" cy=\"2\" r=\"3\" fill=\"#f6a5b4\"/><circle cx=\"14\" cy=\"2\" r=\"3\" fill=\"#f6a5b4\"/>\n<ellipse cx=\"-22\" cy=\"16\" rx=\"7\" ry=\"11\" fill=\"#222\" transform=\"rotate(25 -22 16)\"/><ellipse cx=\"22\" cy=\"16\" rx=\"7\" ry=\"11\" fill=\"#222\" transform=\"rotate(-25 22 16)\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Two giant pandas, Ping Ping and Fu Shuang, came from China to a zoo in the USA.",
+     "兩隻大貓熊「平平」和「福雙」，從中國來到美國的動物園。"
+    ],
+    [
+     "Kids can see them now.",
+     "現在小朋友可以去看牠們了。"
+    ],
+    [
+     "They are 6 years old!",
+     "牠們 6 歲了！"
+    ]
+   ]
+  },
+  {
+   "id": "whale",
+   "tag": "OCEAN",
+   "tagzh": "海洋",
+   "color": "#2c86c4",
+   "title": "A Baby Whale!",
+   "titlezh": "鯨魚寶寶！",
+   "source_name": "AP / U.S. News",
+   "source_url": "https://www.usnews.com/topics/subjects/animals",
+   "svg": "<svg role=\"img\" aria-label=\"A whale and its baby\" viewBox=\"0 0 200 120\"><rect width=\"200\" height=\"120\" fill=\"#cfe9f7\"/>\n<rect y=\"58\" width=\"200\" height=\"62\" fill=\"#5aa9d6\"/><path d=\"M0 58 Q12 52 25 58 T50 58 T75 58 T100 58 T125 58 T150 58 T175 58 T200 58 V64 H0Z\" fill=\"#7fc0e4\"/>\n<circle cx=\"168\" cy=\"22\" r=\"12\" fill=\"#ffd45c\"/>\n<!-- big whale -->\n<g transform=\"translate(78 78)\"><path d=\"M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z\" fill=\"#2f4e6b\"/>\n<path d=\"M-44 8 Q-10 22 36 14 Q20 26 -8 26 Q-40 24 -44 8Z\" fill=\"#9db7cc\"/>\n<circle cx=\"-30\" cy=\"-4\" r=\"3\" fill=\"#fff\"/><circle cx=\"-30\" cy=\"-4\" r=\"1.5\" fill=\"#222\"/>\n<path d=\"M-40 6 Q-34 10 -26 7\" stroke=\"#fff\" stroke-width=\"1.5\" fill=\"none\"/>\n<g stroke=\"#9bd3f2\" stroke-width=\"3\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M-22 -26 Q-26 -40 -34 -44\"/><path d=\"M-20 -26 Q-18 -42 -10 -46\"/></g></g>\n<!-- baby whale -->\n<g transform=\"translate(150 96) scale(.5)\"><path d=\"M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z\" fill=\"#3e6688\"/>\n<circle cx=\"-30\" cy=\"-4\" r=\"4\" fill=\"#fff\"/><circle cx=\"-30\" cy=\"-4\" r=\"2\" fill=\"#222\"/><path d=\"M-40 6 Q-34 10 -26 7\" stroke=\"#fff\" stroke-width=\"2\" fill=\"none\"/></g>\n<path d=\"M138 74 l3 -6 l3 6 l-3 -2z\" fill=\"#e85d75\"/>\n</svg>",
+   "sents": [
+    [
+     "Scientists saw a baby right whale near Canada.",
+     "科學家在加拿大附近看到一隻露脊鯨寶寶。"
+    ],
+    [
+     "There are not many right whales in the sea.",
+     "海裡的露脊鯨已經不多了。"
+    ],
+    [
+     "This is happy news!",
+     "這是一個好消息！"
+    ]
+   ]
+  },
+  {
+   "id": "moon",
+   "tag": "SPACE",
+   "tagzh": "太空",
+   "color": "#6a4fb3",
+   "title": "Look Up at the Moon!",
+   "titlezh": "抬頭看月亮！",
+   "source_name": "ScienceDaily",
+   "source_url": "https://www.sciencedaily.com/releases/2026/11/261105224547.htm",
+   "svg": "<svg role=\"img\" aria-label=\"A big moon and shooting stars\" viewBox=\"0 0 200 120\"><defs><radialGradient id=\"mg\"><stop offset=\"0\" stop-color=\"#fff6cf\"/><stop offset=\"1\" stop-color=\"#ffd76a\"/></radialGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"#1f2a5c\"/>\n<circle cx=\"120\" cy=\"50\" r=\"36\" fill=\"#ffe89a\" opacity=\".25\"/><circle cx=\"120\" cy=\"50\" r=\"28\" fill=\"url(#mg)\"/>\n<circle cx=\"110\" cy=\"42\" r=\"5\" fill=\"#f1cf6a\"/><circle cx=\"128\" cy=\"60\" r=\"7\" fill=\"#f1cf6a\"/><circle cx=\"131\" cy=\"40\" r=\"3\" fill=\"#f1cf6a\"/>\n<path d=\"M108 56 Q120 66 132 56\" stroke=\"#c99a2e\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"111\" cy=\"48\" r=\"2\" fill=\"#8a6a1e\"/><circle cx=\"129\" cy=\"48\" r=\"2\" fill=\"#8a6a1e\"/>\n<g fill=\"#fff\"><circle cx=\"20\" cy=\"20\" r=\"1.5\"/><circle cx=\"60\" cy=\"12\" r=\"1.2\"/><circle cx=\"170\" cy=\"18\" r=\"1.6\"/><circle cx=\"182\" cy=\"70\" r=\"1.2\"/><circle cx=\"76\" cy=\"44\" r=\"1\"/><circle cx=\"160\" cy=\"96\" r=\"1.3\"/></g>\n<g fill=\"#ffd45c\"><path d=\"M40 60 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z\"/><path d=\"M178 40 l2 4 4 .5 -3 3 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -3 4 -.5z\"/></g>\n<g stroke-linecap=\"round\"><line x1=\"28\" y1=\"22\" x2=\"58\" y2=\"44\" stroke=\"#fff\" stroke-width=\"2.5\"/><line x1=\"28\" y1=\"22\" x2=\"16\" y2=\"13\" stroke=\"#fff\" stroke-width=\"1\" opacity=\".5\"/>\n<line x1=\"150\" y1=\"8\" x2=\"172\" y2=\"26\" stroke=\"#fff\" stroke-width=\"2\"/></g>\n<path d=\"M0 104 Q40 92 80 102 T160 98 T200 100 V120 H0Z\" fill=\"#14193a\"/>\n<g transform=\"translate(60 98)\"><circle cx=\"0\" cy=\"-12\" r=\"5\" fill=\"#f2c9a0\"/><rect x=\"-4\" y=\"-7\" width=\"8\" height=\"10\" rx=\"3\" fill=\"#e85d75\"/><line x1=\"2\" y1=\"-12\" x2=\"10\" y2=\"-22\" stroke=\"#f2c9a0\" stroke-width=\"2.5\" stroke-linecap=\"round\"/></g>\n<g transform=\"translate(76 99)\"><circle cx=\"0\" cy=\"-10\" r=\"4\" fill=\"#f2c9a0\"/><rect x=\"-3.5\" y=\"-6\" width=\"7\" height=\"8\" rx=\"3\" fill=\"#4fa3d9\"/></g>\n</svg>",
+   "sents": [
+    [
+     "On Nov. 24, a big, bright supermoon will be in the sky.",
+     "11 月 24 日，天空會出現又大又亮的超級月亮。"
+    ],
+    [
+     "Around Nov. 12, you may see shooting stars, too!",
+     "11 月 12 日左右，你也可能看到流星喔！"
+    ]
+   ]
+  },
+  {
+   "id": "grass",
+   "tag": "TAIWAN",
+   "tagzh": "台灣",
+   "color": "#d9622b",
+   "title": "Silver Hills in Taiwan",
+   "titlezh": "台灣的銀色山坡",
+   "source_name": "Taiwan Obsessed",
+   "source_url": "https://www.taiwanobsessed.com/taiwan-in-november/",
+   "svg": "<svg role=\"img\" aria-label=\"Silver grass on the hills\" viewBox=\"0 0 200 120\"><rect width=\"200\" height=\"120\" fill=\"#cfe6f5\"/>\n<circle cx=\"34\" cy=\"24\" r=\"12\" fill=\"#ffd45c\"/>\n<path d=\"M0 62 Q50 30 100 56 T200 46 V120 H0Z\" fill=\"#8cbf7a\"/><path d=\"M0 84 Q60 58 120 80 T200 72 V120 H0Z\" fill=\"#6fa95f\"/>\n<path d=\"M118 70 Q130 80 142 90 Q150 98 160 120\" stroke=\"#c9a46c\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"6 4\"/>\n<g stroke=\"#a7b78c\" stroke-width=\"1.5\" fill=\"none\">\n<path d=\"M8 120 Q10 90 14 70\"/><path d=\"M22 120 Q24 84 28 64\"/><path d=\"M36 120 Q38 92 42 72\"/><path d=\"M50 120 Q52 86 56 66\"/><path d=\"M64 120 Q66 96 70 76\"/><path d=\"M170 120 Q172 82 176 62\"/><path d=\"M182 120 Q184 90 188 70\"/><path d=\"M194 120 Q196 86 200 66\"/><path d=\"M84 120 Q86 106 90 86\"/><path d=\"M96 120 Q98 110 102 90\"/></g>\n<g fill=\"#f0ece0\"><ellipse cx=\"14\" cy=\"66\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 14 66)\"/><ellipse cx=\"28\" cy=\"60\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 28 60)\"/><ellipse cx=\"42\" cy=\"68\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 42 68)\"/><ellipse cx=\"56\" cy=\"62\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 56 62)\"/><ellipse cx=\"70\" cy=\"72\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 70 72)\"/><ellipse cx=\"176\" cy=\"58\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 176 58)\"/><ellipse cx=\"188\" cy=\"66\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 188 66)\"/><ellipse cx=\"200\" cy=\"62\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 200 62)\"/><ellipse cx=\"90\" cy=\"82\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 90 82)\"/><ellipse cx=\"102\" cy=\"86\" rx=\"3.5\" ry=\"9\" transform=\"rotate(20 102 86)\"/></g>\n<g transform=\"translate(136 88)\"><circle cx=\"0\" cy=\"-16\" r=\"5\" fill=\"#f2c9a0\"/><rect x=\"-5\" y=\"-11\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#f39c3d\"/><rect x=\"-5\" y=\"2\" width=\"4\" height=\"9\" fill=\"#3b5a7a\"/><rect x=\"1\" y=\"2\" width=\"4\" height=\"9\" fill=\"#3b5a7a\"/><rect x=\"5\" y=\"-10\" width=\"5\" height=\"9\" rx=\"2\" fill=\"#6b4c9a\"/></g>\n<g transform=\"translate(150 98) scale(.8)\"><circle cx=\"0\" cy=\"-16\" r=\"5\" fill=\"#f2c9a0\"/><rect x=\"-5\" y=\"-11\" width=\"10\" height=\"13\" rx=\"3\" fill=\"#e85d75\"/><rect x=\"-5\" y=\"2\" width=\"4\" height=\"9\" fill=\"#3b5a7a\"/><rect x=\"1\" y=\"2\" width=\"4\" height=\"9\" fill=\"#3b5a7a\"/></g>\n</svg>",
+   "sents": [
+    [
+     "In November, silver grass grows on hills in Taiwan.",
+     "十一月，台灣的山坡上長滿了芒草。"
+    ],
+    [
+     "The hills look white and soft.",
+     "山坡看起來白白的、軟軟的。"
+    ],
+    [
+     "Many families go hiking.",
+     "很多家庭會去爬山。"
+    ]
+   ]
+  }
+ ],
+ "new_words": [
+  [
+   "panda",
+   "ˋpændə",
+   "貓熊"
+  ],
+  [
+   "whale",
+   "hwel",
+   "鯨魚"
+  ],
+  [
+   "moon",
+   "mun",
+   "月亮"
+  ],
+  [
+   "star",
+   "stɑr",
+   "星星"
+  ],
+  [
+   "grass",
+   "græs",
+   "草"
+  ],
+  [
+   "baby",
+   "ˋbebɪ",
+   "寶寶"
+  ],
+  [
+   "zoo",
+   "zu",
+   "動物園"
+  ],
+  [
+   "sky",
+   "skaɪ",
+   "天空"
+  ]
+ ],
+ "match": [
+  "Two pandas are at a zoo.",
+  "A baby whale is in the sea.",
+  "A big moon is in the sky.",
+  "Silver grass is on the hills."
+ ],
+ "yesno": [
+  [
+   "Ping Ping is a panda.",
+   true
+  ],
+  [
+   "The baby whale lives in a tree.",
+   false
+  ],
+  [
+   "The supermoon is in the sky.",
+   true
+  ],
+  [
+   "Silver grass grows in Taiwan.",
+   true
+  ]
+ ],
+ "choices": [
+  [
+   "pandas",
+   "Pandas"
+  ],
+  [
+   "whale",
+   "Whale"
+  ],
+  [
+   "moon",
+   "Moon"
+  ],
+  [
+   "grass",
+   "Silver Grass"
+  ]
+ ],
+ "ws_words": [
+  "PANDA",
+  "WHALE",
+  "MOON",
+  "STAR",
+  "GRASS",
+  "BABY"
+ ],
+ "plan": [
+  [
+   "週一",
+   "讀「貓熊」和「鯨魚」：先按 ▶ 唸整篇，再一句一句跟讀。"
+  ],
+  [
+   "週三",
+   "讀「月亮」和「芒草」，把不會的字加進單字本。"
+  ],
+  [
+   "週五",
+   "做練習 1 連連看、練習 2 找單字。"
+  ],
+  [
+   "週日",
+   "做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。"
+  ]
+ ],
+ "say": {
+  "usa": "U S A",
+  "6": "six",
+  "24": "twenty-fourth",
+  "12": "twelfth",
+  "nov": "November"
+ },
+ "speak": [
+  [
+   "Nov. 24",
+   "November twenty-fourth"
+  ],
+  [
+   "Nov. 12",
+   "November twelfth"
+  ],
+  [
+   "USA",
+   "U.S.A."
+  ]
+ ],
+ "dict": {
+  "a": [
+   "ə",
+   "冠詞",
+   "一個",
+   "在句子裡輕輕唸 [ə]，像「呃」；只有單獨唸或強調時才唸 [e]"
+  ],
+  "the": [
+   "ðə",
+   "冠詞",
+   "這個、那個",
+   "在子音前唸 [ðə]；在母音前（the egg）唸 [ðɪ]"
+  ],
+  "to": [
+   "tu",
+   "介系詞",
+   "到、去",
+   "在句子裡常輕輕唸 [tə]"
+  ],
+  "in": [
+   "ɪn",
+   "介系詞",
+   "在…裡面",
+   ""
+  ],
+  "and": [
+   "ænd",
+   "連接詞",
+   "和、而且",
+   ""
+  ],
+  "can": [
+   "kæn",
+   "助動詞",
+   "可以、能",
+   ""
+  ],
+  "see": [
+   "si",
+   "動詞",
+   "看見",
+   "和 sea 發音一樣喔"
+  ],
+  "them": [
+   "ðɛm",
+   "代名詞",
+   "他們、牠們",
+   "they 當受詞時"
+  ],
+  "now": [
+   "naʊ",
+   "副詞",
+   "現在",
+   ""
+  ],
+  "they": [
+   "ðe",
+   "代名詞",
+   "他們、牠們",
+   ""
+  ],
+  "are": [
+   "ɑr",
+   "動詞",
+   "是",
+   "they / you 用 are"
+  ],
+  "baby": [
+   "ˋbebɪ",
+   "名詞",
+   "寶寶",
+   ""
+  ],
+  "there": [
+   "ðɛr",
+   "副詞",
+   "那裡",
+   ""
+  ],
+  "this": [
+   "ðɪs",
+   "代名詞",
+   "這個",
+   ""
+  ],
+  "is": [
+   "ɪz",
+   "動詞",
+   "是",
+   ""
+  ],
+  "sea": [
+   "si",
+   "名詞",
+   "海",
+   ""
+  ],
+  "on": [
+   "ɑn",
+   "介系詞",
+   "在…上面",
+   ""
+  ],
+  "you": [
+   "ju",
+   "代名詞",
+   "你",
+   ""
+  ],
+  "taiwan": [
+   "ˌtaɪˋwɑn",
+   "名詞",
+   "台灣",
+   ""
+  ],
+  "i": [
+   "aɪ",
+   "代名詞",
+   "我",
+   ""
+  ],
+  "like": [
+   "laɪk",
+   "動詞",
+   "喜歡",
+   ""
+  ],
+  "go": [
+   "go",
+   "動詞",
+   "去",
+   ""
+  ],
+  "hello": [
+   "həˋlo",
+   "感嘆詞",
+   "你好",
+   ""
+  ],
+  "pandas": [
+   "ˋpændəz",
+   "名詞",
+   "貓熊",
+   "panda 的複數"
+  ],
+  "panda": [
+   "ˋpændə",
+   "名詞",
+   "貓熊",
+   ""
+  ],
+  "two": [
+   "tu",
+   "數字",
+   "二",
+   ""
+  ],
+  "giant": [
+   "ˋdʒaɪənt",
+   "形容詞",
+   "巨大的",
+   "giant panda = 大貓熊"
+  ],
+  "ping": [
+   "pɪŋ",
+   "名詞",
+   "平平（貓熊名字）",
+   "Ping Ping = 平平"
+  ],
+  "fu": [
+   "fu",
+   "名詞",
+   "福（貓熊名字）",
+   "Fu Shuang = 福雙"
+  ],
+  "shuang": [
+   "ʃwɑŋ",
+   "名詞",
+   "雙（貓熊名字）",
+   "Fu Shuang = 福雙"
+  ],
+  "came": [
+   "kem",
+   "動詞",
+   "來了",
+   "come 的過去式"
+  ],
+  "from": [
+   "frʌm",
+   "介系詞",
+   "從",
+   ""
+  ],
+  "china": [
+   "ˋtʃaɪnə",
+   "名詞",
+   "中國",
+   ""
+  ],
+  "zoo": [
+   "zu",
+   "名詞",
+   "動物園",
+   ""
+  ],
+  "usa": [
+   "ˌjuɛsˋe",
+   "名詞",
+   "美國",
+   "U.S.A. 三個字母分開唸"
+  ],
+  "kids": [
+   "kɪdz",
+   "名詞",
+   "小孩們",
+   "kid 的複數"
+  ],
+  "6": [
+   "sɪks",
+   "數字",
+   "六",
+   "唸 six"
+  ],
+  "years": [
+   "jɪrz",
+   "名詞",
+   "年",
+   "year 的複數；6 years old = 6 歲"
+  ],
+  "old": [
+   "old",
+   "形容詞",
+   "…歲的；老的",
+   ""
+  ],
+  "whale": [
+   "hwel",
+   "名詞",
+   "鯨魚",
+   ""
+  ],
+  "whales": [
+   "hwelz",
+   "名詞",
+   "鯨魚",
+   "whale 的複數"
+  ],
+  "scientists": [
+   "ˋsaɪəntɪsts",
+   "名詞",
+   "科學家們",
+   "scientist 的複數"
+  ],
+  "saw": [
+   "sɔ",
+   "動詞",
+   "看到了",
+   "see 的過去式"
+  ],
+  "right": [
+   "raɪt",
+   "形容詞",
+   "露脊（鯨）",
+   "right whale = 露脊鯨；right 平常是「對的、右邊」"
+  ],
+  "near": [
+   "nɪr",
+   "介系詞",
+   "在…附近",
+   ""
+  ],
+  "canada": [
+   "ˋkænədə",
+   "名詞",
+   "加拿大",
+   ""
+  ],
+  "not": [
+   "nɑt",
+   "副詞",
+   "不",
+   ""
+  ],
+  "many": [
+   "ˋmɛnɪ",
+   "形容詞",
+   "很多的",
+   ""
+  ],
+  "happy": [
+   "ˋhæpɪ",
+   "形容詞",
+   "快樂的",
+   ""
+  ],
+  "news": [
+   "njuz",
+   "名詞",
+   "新聞、消息",
+   ""
+  ],
+  "look": [
+   "lʊk",
+   "動詞",
+   "看",
+   "look up = 抬頭看"
+  ],
+  "up": [
+   "ʌp",
+   "副詞",
+   "向上",
+   ""
+  ],
+  "at": [
+   "æt",
+   "介系詞",
+   "看著（某個東西）",
+   "look at = 看著"
+  ],
+  "moon": [
+   "mun",
+   "名詞",
+   "月亮",
+   ""
+  ],
+  "nov": [
+   "noˋvɛmbɚ",
+   "名詞",
+   "十一月",
+   "Nov. 是 November 的縮寫"
+  ],
+  "24": [
+   "ˋtwɛntɪ ˋfɔr",
+   "數字",
+   "二十四",
+   "日期唸 twenty-fourth"
+  ],
+  "12": [
+   "twɛlv",
+   "數字",
+   "十二",
+   "日期唸 twelfth"
+  ],
+  "big": [
+   "bɪg",
+   "形容詞",
+   "大的",
+   ""
+  ],
+  "bright": [
+   "braɪt",
+   "形容詞",
+   "明亮的",
+   ""
+  ],
+  "supermoon": [
+   "ˋsupɚˌmun",
+   "名詞",
+   "超級月亮",
+   "super 超級 + moon 月亮"
+  ],
+  "will": [
+   "wɪl",
+   "助動詞",
+   "將會",
+   ""
+  ],
+  "be": [
+   "bi",
+   "動詞",
+   "是（原形）",
+   ""
+  ],
+  "sky": [
+   "skaɪ",
+   "名詞",
+   "天空",
+   ""
+  ],
+  "around": [
+   "əˋraʊnd",
+   "介系詞",
+   "大約、在…左右",
+   ""
+  ],
+  "may": [
+   "me",
+   "助動詞",
+   "可能",
+   ""
+  ],
+  "shooting": [
+   "ˋʃutɪŋ",
+   "形容詞",
+   "射出去的",
+   "shooting star = 流星"
+  ],
+  "stars": [
+   "stɑrz",
+   "名詞",
+   "星星",
+   "star 的複數"
+  ],
+  "star": [
+   "stɑr",
+   "名詞",
+   "星星",
+   ""
+  ],
+  "too": [
+   "tu",
+   "副詞",
+   "也",
+   ""
+  ],
+  "silver": [
+   "ˋsɪlvɚ",
+   "形容詞",
+   "銀色的",
+   "silver grass = 芒草"
+  ],
+  "hills": [
+   "hɪlz",
+   "名詞",
+   "小山、山坡",
+   "hill 的複數"
+  ],
+  "november": [
+   "noˋvɛmbɚ",
+   "名詞",
+   "十一月",
+   ""
+  ],
+  "grass": [
+   "græs",
+   "名詞",
+   "草",
+   ""
+  ],
+  "grows": [
+   "groz",
+   "動詞",
+   "生長",
+   "grow 加 s"
+  ],
+  "white": [
+   "hwaɪt",
+   "形容詞",
+   "白色的",
+   ""
+  ],
+  "soft": [
+   "sɔft",
+   "形容詞",
+   "軟的",
+   ""
+  ],
+  "families": [
+   "ˋfæməlɪz",
+   "名詞",
+   "家庭",
+   "family 的複數"
+  ],
+  "hiking": [
+   "ˋhaɪkɪŋ",
+   "名詞",
+   "健行、爬山",
+   ""
+  ],
+  "lives": [
+   "lɪvz",
+   "動詞",
+   "住",
+   "live 加 s"
+  ],
+  "tree": [
+   "tri",
+   "名詞",
+   "樹",
+   ""
+  ]
+ }
+}

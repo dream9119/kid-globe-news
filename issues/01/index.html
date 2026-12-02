@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kid Globe News Issue 01</title>
+<meta name="description" content="Kid Globe News 第 1 期（Nov 2 – Nov 8, 2026）：哈囉，貓熊！、鯨魚寶寶！、抬頭看月亮！、台灣的銀色山坡">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* Layout: a newspaper sheet for small readers — masthead, story cards with sentence-by-sentence lines, then the play sheet. */
+:root {
+  --paper: #fbf8f0; --card: #ffffff; --ink: #1f2d3d; --muted: #5a6678; --line: #e4dccb;
+  --navy: #1d3b6a; --navy-ink: #ffffff; --sun: #fff1bd; --sun-ink: #7a5600; --chip: #eef3fa;
+  --good: #2f9a57; --good-bg: #e3f4e8; --bad: #c8434f; --bad-bg: #fbe5e7; --hl: #fff3a6; --pink: #e85d75;
+  --f-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --f-body: "Nunito", "Noto Sans TC", system-ui, sans-serif;
+  --f-zh: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+a.btn { text-decoration: none; display: inline-block; }
+.src { display: inline-block; margin: 8px 0 4px 10px; font-size: 13px; font-weight: 800; color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--muted); font-family: var(--f-zh); }
+.src:hover { color: var(--navy); border-color: var(--navy); }
+.toplink { font-weight: 800; color: var(--navy); text-decoration: none; font-size: 14px; }
+body { background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+.wrap { max-width: 1060px; margin: 0 auto; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+/* masthead */
+.mast { display: flex; align-items: center; gap: 14px; padding-block: 22px 14px; border-bottom: 4px double var(--navy); flex-wrap: wrap; }
+.globe { width: 52px; height: 52px; flex: none; }
+.mast h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(30px, 6vw, 46px); line-height: 1; margin: 0; color: var(--navy); }
+.mast .sub { font-size: 12px; letter-spacing: .18em; font-weight: 800; color: var(--muted); margin-top: 4px; }
+.issue { margin-left: auto; border: 2px solid var(--navy); border-radius: 12px; padding: 6px 14px; text-align: center; color: var(--navy); font-size: 13px; }
+.issue b { display: block; font-family: var(--f-display); font-size: 19px; }
+
+/* toolbar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.seg { display: inline-flex; border: 2px solid var(--navy); border-radius: 999px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 5px 12px; font-weight: 800; font-size: 14px; color: var(--navy); }
+.seg button[aria-pressed="true"] { background: var(--navy); color: var(--navy-ink); }
+.btn { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
+.btn.solid { background: var(--navy); color: var(--navy-ink); }
+.stars { margin-left: auto; font-family: var(--f-display); font-weight: 600; font-size: 20px; color: var(--sun-ink); background: var(--sun); border-radius: 999px; padding: 3px 14px; white-space: nowrap; }
+.stopbtn { border: 0; background: var(--pink); color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 900; font-size: 14px; }
+.tip { margin: 14px 0 0; background: var(--sun); color: var(--sun-ink); border-radius: 12px; padding: 10px 14px; font-size: 15px; font-weight: 700; }
+.note { color: var(--muted); font-size: 14px; }
+
+h2.sec { font-family: var(--f-display); font-weight: 600; color: var(--navy); font-size: 28px; margin: 34px 0 6px; display: flex; align-items: center; gap: 10px; text-wrap: balance; }
+h2.sec small { font-family: var(--f-zh); font-size: 15px; color: var(--muted); font-weight: 500; }
+
+/* stories */
+.stories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; margin-top: 12px; }
+.story { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px 12px; min-width: 0; }
+.shead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tag { background: var(--tc); color: #fff; font-weight: 900; font-size: 12px; letter-spacing: .12em; padding: 3px 10px; border-radius: 999px; }
+.readall { border: 2px solid var(--tc); color: var(--tc); background: transparent; border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 14px; }
+.readall[data-on] { background: var(--tc); color: #fff; }
+.story h3 { font-family: var(--f-display); font-weight: 600; font-size: 27px; line-height: 1.15; margin: 10px 0 0; color: var(--tc); text-wrap: balance; }
+.story h3 .w { color: var(--tc); }
+.tzh { margin: 2px 0 10px; font-family: var(--f-zh); color: var(--muted); font-size: 15px; }
+.art svg { width: 100%; height: auto; display: block; border-radius: 14px; max-width: 100%; }
+.sents { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; }
+.sent { border-radius: 12px; padding: 8px 10px; transition: background .2s; }
+.sent.now { background: var(--hl); }
+.sent .en { font-size: 21px; line-height: 1.45; font-weight: 700; }
+.sent .zh { font-family: var(--f-zh); color: var(--muted); font-size: 15px; margin-top: 1px; }
+body.nozh .zh, body.nozh .tzh { display: none; }
+.tools { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+.ic { border: 1.5px solid var(--line); background: var(--paper); border-radius: 999px; padding: 5px 12px; min-height: 32px; font-size: 13px; font-weight: 800; color: var(--muted); }
+.ic:hover { border-color: var(--navy); color: var(--navy); }
+.ic.mic[data-on] { background: var(--pink); border-color: var(--pink); color: #fff; }
+.fb { font-size: 14px; }
+.fb:empty { display: none; }
+.fb .heard { color: var(--muted); font-family: var(--f-body); }
+.fb .score { font-weight: 900; }
+.ok { color: var(--good); text-decoration: underline 3px; text-underline-offset: 4px; }
+.miss { color: var(--bad); text-decoration: underline wavy 2px; text-underline-offset: 4px; }
+
+/* clickable words */
+.w { border: 0; background: none; padding: 0 1px; margin: 0; font: inherit; color: inherit; border-radius: 5px; cursor: pointer; }
+.w:hover { background: var(--chip); box-shadow: 0 2px 0 var(--navy); }
+.w.sel { background: var(--hl); }
+
+/* vocab */
+.vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.vc { display: flex; flex-direction: column; align-items: flex-start; gap: 0; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; text-align: left; }
+.vc b { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); }
+.vc .kk { color: var(--muted); font-size: 14px; }
+.vc span:last-child { font-family: var(--f-zh); font-size: 15px; }
+.vc:hover { box-shadow: none; border-color: var(--navy); }
+
+/* popover */
+.pop { position: fixed; z-index: 20; width: min(340px, calc(100vw - 32px)); background: var(--card); border: 2px solid var(--navy); border-radius: 16px; padding: 14px 16px; box-shadow: 0 12px 30px rgba(10, 20, 40, .25); }
+.pop .x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 22px; color: var(--muted); }
+.pop .pw { font-family: var(--f-display); font-weight: 700; font-size: 34px; color: var(--navy); line-height: 1.1; }
+.pop .pk { color: var(--muted); font-size: 16px; }
+.pop .pz { font-family: var(--f-zh); font-size: 21px; font-weight: 700; margin-top: 6px; }
+.pop .pp { display: inline-block; font-family: var(--f-zh); font-size: 12px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-right: 6px; vertical-align: 3px; font-weight: 500; }
+.pop .pn { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin-top: 4px; }
+.pop .pb { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.pop .pctx { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 15px; }
+.pop .pctx .lbl { font-family: var(--f-zh); font-size: 12px; color: var(--muted); display: block; }
+@media (max-width: 560px) { .pop { left: max(16px, env(safe-area-inset-left, 0px)) !important; right: max(16px, env(safe-area-inset-right, 0px)); top: auto !important; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: auto; } }
+
+/* activities */
+.act { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 14px; min-width: 0; }
+.act h3 { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); margin: 0; display: flex; gap: 10px; align-items: center; }
+.act h3 .n { background: var(--navy); color: var(--navy-ink); width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; flex: none; }
+.act .ins { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin: 2px 0 12px 42px; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; align-items: start; }
+.mcol { display: grid; gap: 8px; }
+.mL { display: flex; gap: 10px; align-items: center; text-align: left; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 10px 12px; font-weight: 700; font-size: 17px; }
+.mL b { font-family: var(--f-display); color: var(--navy); }
+.mR { position: relative; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 4px; }
+.mR svg { display: block; width: 100%; height: auto; border-radius: 8px; max-height: 90px; object-fit: cover; }
+.mR .num { position: absolute; top: -8px; left: -8px; background: var(--pink); color: #fff; width: 26px; height: 26px; border-radius: 50%; font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.mL.pick, .mR.pick { border-color: var(--navy); box-shadow: 0 0 0 3px var(--chip); }
+.mL.done, .mR.done { border-color: var(--good); background: var(--good-bg); }
+.mL .pair { margin-left: auto; font-family: var(--f-display); color: var(--good); }
+.shake { animation: shake .35s; border-color: var(--bad) !important; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.ws { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.grid { display: grid; grid-template-columns: repeat(8, minmax(30px, 44px)); gap: 3px; }
+.cell { aspect-ratio: 1; min-height: 34px; max-width: 100%; border: 1.5px solid var(--line); background: var(--paper); border-radius: 8px; font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-weight: 900; font-size: 19px; padding: 0; }
+.cell.start { background: var(--navy); color: var(--navy-ink); border-color: var(--navy); }
+.cell.found { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+.wl { display: flex; flex-wrap: wrap; gap: 6px; max-width: 260px; align-content: flex-start; }
+.wlw { background: var(--sun); color: var(--sun-ink); border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 16px; }
+.wlw.got { background: var(--good-bg); color: var(--good); text-decoration: line-through; }
+.yn { display: grid; gap: 8px; }
+.ynq { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; }
+.ynq .q { font-weight: 700; font-size: 18px; flex: 1 1 260px; }
+.ynb button { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 2px 14px; font-weight: 900; margin-left: 4px; }
+.ynb button.right { background: var(--good); border-color: var(--good); color: #fff; }
+.ynb button.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.ynf { font-family: var(--f-zh); font-size: 14px; width: 100%; }
+.ynf:empty { display: none; }
+.chs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ch { border: 2px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 14px; font-weight: 800; }
+.ch[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--navy-ink); }
+.ilike { background: var(--sun); color: var(--sun-ink); border-radius: 14px; padding: 12px 16px; font-size: 24px; font-weight: 900; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ilike .w { color: var(--sun-ink); }
+.ilike input { font: inherit; font-size: 22px; width: 180px; max-width: 100%; border: 0; border-bottom: 3px solid var(--sun-ink); background: transparent; color: var(--ink); padding: 0 4px; }
+.ilike input:focus { outline: none; border-bottom-color: var(--navy); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+
+/* word book + parents */
+.book { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.bk { display: inline-flex; align-items: center; gap: 6px; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 6px 4px 12px; }
+.bk b { font-family: var(--f-display); color: var(--navy); font-weight: 600; font-size: 18px; }
+.bk span { font-family: var(--f-zh); font-size: 14px; color: var(--muted); }
+.bk button { border: 0; background: var(--chip); border-radius: 999px; width: 28px; height: 28px; }
+.parent { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 12px; font-family: var(--f-zh); font-size: 15px; }
+.parent table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+.parent td { border-top: 1px solid var(--line); padding: 7px 6px; vertical-align: top; }
+.parent td:first-child { font-weight: 700; white-space: nowrap; color: var(--navy); }
+.parent details { margin-top: 12px; }
+.parent summary { cursor: pointer; font-weight: 700; color: var(--navy); }
+footer { margin-top: 30px; color: var(--muted); font-size: 13px; font-family: var(--f-zh); }
+footer a { color: var(--navy); }
+.dlmsg { font-family: var(--f-zh); font-size: 14px; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--navy); color: var(--navy-ink); border-radius: 999px; padding: 8px 18px; font-weight: 800; z-index: 30; font-family: var(--f-zh); }
+@media (max-width: 640px) {
+  .match { grid-template-columns: 1fr 112px; }
+  .sent .en { font-size: 19px; }
+  .stars { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .shake { animation: none; } .sent { transition: none; } }
+</style>
+</head><body>
+
+<div class="wrap">
+<header class="mast"><svg viewBox="0 0 40 40" class="globe" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#e8f3fb" stroke="#1d3b6a" stroke-width="2.5"/>
+<ellipse cx="20" cy="20" rx="8" ry="17" fill="none" stroke="#1d3b6a" stroke-width="2"/><line x1="3" y1="20" x2="37" y2="20" stroke="#1d3b6a" stroke-width="2"/>
+<path d="M6 12 H34 M6 28 H34" stroke="#1d3b6a" stroke-width="1.5"/></svg><div><h1>Kid Globe News</h1><div class="sub">WORLD NEWS FOR LITTLE READERS</div></div>
+<div class="issue"><b>Issue 01</b>Nov 2 – Nov 8, 2026</div></header>
+
+<div class="bar" role="toolbar" aria-label="設定">
+  <span class="seg" aria-label="語速"><button type="button" id="spdN" aria-pressed="true">🔊 正常</button><button type="button" id="spdS" aria-pressed="false">🐢 慢速</button></span>
+  <span class="seg" aria-label="中文字幕"><button type="button" id="zhOn" aria-pressed="true">中文 開</button><button type="button" id="zhOff" aria-pressed="false">關</button></span>
+  <a class="btn solid" id="dlBtn" href="Kid_Globe_News_01.pdf" download>⬇ 下載 PDF 列印</a>
+  <a class="btn" href="../../">📚 所有期數</a>
+  <button type="button" class="stopbtn" id="stopBtn" hidden>⏹ 停止</button>
+  <span class="stars" id="stars" aria-live="polite">⭐ 0</span>
+</div>
+<p class="tip">👆 點任何一個英文字，就會跳出中文、音標，還能聽發音。每一句都可以「▶ 聽」、「🔁 聽三次」、「🎤 跟讀」。</p>
+<p class="note" id="sndNote" hidden></p>
+<p class="note" id="micNote" hidden>🎤 這個瀏覽器不支援跟讀。請用 Chrome、Edge，或 iPad / iPhone 的 Safari 開啟。</p>
+
+<h2 class="sec">Read <small>本週 4 則新聞</small></h2>
+<div class="stories"><article class="story" id="panda" style="--tc:#3f9a5b">
+<div class="shead"><span class="tag">ANIMALS · 動物</span>
+<button type="button" class="readall" data-story="panda">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="hello">Hello</button>, <button type="button" class="w" data-w="pandas">Pandas</button>!</h3><p class="tzh">哈囉，貓熊！</p>
+<div class="art"><svg role="img" aria-label="Two pandas" viewBox="0 0 200 120"><rect width="200" height="120" fill="#dff0d8"/>
+<g fill="#7cb86a"><rect x="12" y="0" width="7" height="120" rx="3"/><rect x="26" y="10" width="6" height="110" rx="3"/><rect x="170" y="0" width="7" height="120" rx="3"/><rect x="184" y="14" width="6" height="106" rx="3"/></g>
+<g fill="#5a9a4c"><ellipse cx="34" cy="30" rx="12" ry="4" transform="rotate(-30 34 30)"/><ellipse cx="166" cy="44" rx="12" ry="4" transform="rotate(30 166 44)"/></g>
+<ellipse cx="100" cy="116" rx="80" ry="10" fill="#a8d29a"/>
+<!-- panda 1 -->
+<g transform="translate(70 62)"><ellipse cx="0" cy="26" rx="26" ry="24" fill="#fff" stroke="#333" stroke-width="2"/>
+<ellipse cx="-20" cy="40" rx="9" ry="7" fill="#222"/><ellipse cx="20" cy="40" rx="9" ry="7" fill="#222"/>
+<circle cx="0" cy="-6" r="22" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-17" cy="-24" r="8" fill="#222"/><circle cx="17" cy="-24" r="8" fill="#222"/>
+<ellipse cx="-8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(-20 -8 -6)"/><ellipse cx="8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(20 8 -6)"/>
+<circle cx="-7" cy="-7" r="2.2" fill="#fff"/><circle cx="7" cy="-7" r="2.2" fill="#fff"/><ellipse cx="0" cy="3" rx="3.5" ry="2.5" fill="#222"/>
+<path d="M-4 8 Q0 11 4 8" stroke="#222" stroke-width="1.5" fill="none"/><circle cx="-14" cy="2" r="3" fill="#f6a5b4"/><circle cx="14" cy="2" r="3" fill="#f6a5b4"/>
+<ellipse cx="-22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(25 -22 16)"/><ellipse cx="22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(-25 22 16)"/>
+<rect x="24" y="-4" width="5" height="34" rx="2" fill="#6fb05c" transform="rotate(20 24 -4)"/></g>
+<!-- panda 2 smaller -->
+<g transform="translate(132 72) scale(.8)"><ellipse cx="0" cy="26" rx="26" ry="24" fill="#fff" stroke="#333" stroke-width="2"/>
+<ellipse cx="-20" cy="40" rx="9" ry="7" fill="#222"/><ellipse cx="20" cy="40" rx="9" ry="7" fill="#222"/>
+<circle cx="0" cy="-6" r="22" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-17" cy="-24" r="8" fill="#222"/><circle cx="17" cy="-24" r="8" fill="#222"/>
+<ellipse cx="-8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(-20 -8 -6)"/><ellipse cx="8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(20 8 -6)"/>
+<circle cx="-7" cy="-7" r="2.2" fill="#fff"/><circle cx="7" cy="-7" r="2.2" fill="#fff"/><ellipse cx="0" cy="3" rx="3.5" ry="2.5" fill="#222"/>
+<path d="M-4 8 Q0 11 4 8" stroke="#222" stroke-width="1.5" fill="none"/><circle cx="-14" cy="2" r="3" fill="#f6a5b4"/><circle cx="14" cy="2" r="3" fill="#f6a5b4"/>
+<ellipse cx="-22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(25 -22 16)"/><ellipse cx="22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(-25 22 16)"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-panda-0" data-story="panda" data-i="0">
+<div class="en"><button type="button" class="w" data-w="two">Two</button> <button type="button" class="w" data-w="giant">giant</button> <button type="button" class="w" data-w="pandas">pandas</button>, <button type="button" class="w" data-w="ping">Ping</button> <button type="button" class="w" data-w="ping">Ping</button> <button type="button" class="w" data-w="and">and</button> <button type="button" class="w" data-w="fu">Fu</button> <button type="button" class="w" data-w="shuang">Shuang</button>, <button type="button" class="w" data-w="came">came</button> <button type="button" class="w" data-w="from">from</button> <button type="button" class="w" data-w="china">China</button> <button type="button" class="w" data-w="to">to</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="zoo">zoo</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="usa">USA</button>.</div><div class="zh">兩隻大貓熊「平平」和「福雙」，從中國來到美國的動物園。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Two giant pandas, Ping Ping and Fu Shuang, came from China to a zoo in the USA." data-id="panda-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Two giant pandas, Ping Ping and Fu Shuang, came from China to a zoo in the USA." data-id="panda-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Two giant pandas, Ping Ping and Fu Shuang, came from China to a zoo in the USA." data-id="panda-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-panda-1" data-story="panda" data-i="1">
+<div class="en"><button type="button" class="w" data-w="kids">Kids</button> <button type="button" class="w" data-w="can">can</button> <button type="button" class="w" data-w="see">see</button> <button type="button" class="w" data-w="them">them</button> <button type="button" class="w" data-w="now">now</button>.</div><div class="zh">現在小朋友可以去看牠們了。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Kids can see them now." data-id="panda-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Kids can see them now." data-id="panda-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Kids can see them now." data-id="panda-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-panda-2" data-story="panda" data-i="2">
+<div class="en"><button type="button" class="w" data-w="they">They</button> <button type="button" class="w" data-w="are">are</button> <button type="button" class="w" data-w="6">6</button> <button type="button" class="w" data-w="years">years</button> <button type="button" class="w" data-w="old">old</button>!</div><div class="zh">牠們 6 歲了！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="They are 6 years old!" data-id="panda-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="They are 6 years old!" data-id="panda-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="They are 6 years old!" data-id="panda-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.ajc.com/arts-entertainment/2026/10/giant-pandas-display-zoo-atlanta-november/" target="_blank" rel="noopener">📰 原文：Atlanta Journal-Constitution</a></article><article class="story" id="whale" style="--tc:#2c86c4">
+<div class="shead"><span class="tag">OCEAN · 海洋</span>
+<button type="button" class="readall" data-story="whale">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="baby">Baby</button> <button type="button" class="w" data-w="whale">Whale</button>!</h3><p class="tzh">鯨魚寶寶！</p>
+<div class="art"><svg role="img" aria-label="A whale and its baby" viewBox="0 0 200 120"><rect width="200" height="120" fill="#cfe9f7"/>
+<rect y="58" width="200" height="62" fill="#5aa9d6"/><path d="M0 58 Q12 52 25 58 T50 58 T75 58 T100 58 T125 58 T150 58 T175 58 T200 58 V64 H0Z" fill="#7fc0e4"/>
+<circle cx="168" cy="22" r="12" fill="#ffd45c"/>
+<!-- big whale -->
+<g transform="translate(78 78)"><path d="M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z" fill="#2f4e6b"/>
+<path d="M-44 8 Q-10 22 36 14 Q20 26 -8 26 Q-40 24 -44 8Z" fill="#9db7cc"/>
+<circle cx="-30" cy="-4" r="3" fill="#fff"/><circle cx="-30" cy="-4" r="1.5" fill="#222"/>
+<path d="M-40 6 Q-34 10 -26 7" stroke="#fff" stroke-width="1.5" fill="none"/>
+<g stroke="#9bd3f2" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-22 -26 Q-26 -40 -34 -44"/><path d="M-20 -26 Q-18 -42 -10 -46"/></g></g>
+<!-- baby whale -->
+<g transform="translate(150 96) scale(.5)"><path d="M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z" fill="#3e6688"/>
+<circle cx="-30" cy="-4" r="4" fill="#fff"/><circle cx="-30" cy="-4" r="2" fill="#222"/><path d="M-40 6 Q-34 10 -26 7" stroke="#fff" stroke-width="2" fill="none"/></g>
+<path d="M138 74 l3 -6 l3 6 l-3 -2z" fill="#e85d75"/>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-whale-0" data-story="whale" data-i="0">
+<div class="en"><button type="button" class="w" data-w="scientists">Scientists</button> <button type="button" class="w" data-w="saw">saw</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="baby">baby</button> <button type="button" class="w" data-w="right">right</button> <button type="button" class="w" data-w="whale">whale</button> <button type="button" class="w" data-w="near">near</button> <button type="button" class="w" data-w="canada">Canada</button>.</div><div class="zh">科學家在加拿大附近看到一隻露脊鯨寶寶。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Scientists saw a baby right whale near Canada." data-id="whale-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Scientists saw a baby right whale near Canada." data-id="whale-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Scientists saw a baby right whale near Canada." data-id="whale-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-whale-1" data-story="whale" data-i="1">
+<div class="en"><button type="button" class="w" data-w="there">There</button> <button type="button" class="w" data-w="are">are</button> <button type="button" class="w" data-w="not">not</button> <button type="button" class="w" data-w="many">many</button> <button type="button" class="w" data-w="right">right</button> <button type="button" class="w" data-w="whales">whales</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="sea">sea</button>.</div><div class="zh">海裡的露脊鯨已經不多了。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="There are not many right whales in the sea." data-id="whale-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="There are not many right whales in the sea." data-id="whale-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="There are not many right whales in the sea." data-id="whale-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-whale-2" data-story="whale" data-i="2">
+<div class="en"><button type="button" class="w" data-w="this">This</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="happy">happy</button> <button type="button" class="w" data-w="news">news</button>!</div><div class="zh">這是一個好消息！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="This is happy news!" data-id="whale-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="This is happy news!" data-id="whale-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="This is happy news!" data-id="whale-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.usnews.com/topics/subjects/animals" target="_blank" rel="noopener">📰 原文：AP / U.S. News</a></article><article class="story" id="moon" style="--tc:#6a4fb3">
+<div class="shead"><span class="tag">SPACE · 太空</span>
+<button type="button" class="readall" data-story="moon">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="look">Look</button> <button type="button" class="w" data-w="up">Up</button> <button type="button" class="w" data-w="at">at</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="moon">Moon</button>!</h3><p class="tzh">抬頭看月亮！</p>
+<div class="art"><svg role="img" aria-label="A big moon and shooting stars" viewBox="0 0 200 120"><defs><radialGradient id="mg"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#ffd76a"/></radialGradient></defs>
+<rect width="200" height="120" fill="#1f2a5c"/>
+<circle cx="120" cy="50" r="36" fill="#ffe89a" opacity=".25"/><circle cx="120" cy="50" r="28" fill="url(#mg)"/>
+<circle cx="110" cy="42" r="5" fill="#f1cf6a"/><circle cx="128" cy="60" r="7" fill="#f1cf6a"/><circle cx="131" cy="40" r="3" fill="#f1cf6a"/>
+<path d="M108 56 Q120 66 132 56" stroke="#c99a2e" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="111" cy="48" r="2" fill="#8a6a1e"/><circle cx="129" cy="48" r="2" fill="#8a6a1e"/>
+<g fill="#fff"><circle cx="20" cy="20" r="1.5"/><circle cx="60" cy="12" r="1.2"/><circle cx="170" cy="18" r="1.6"/><circle cx="182" cy="70" r="1.2"/><circle cx="76" cy="44" r="1"/><circle cx="160" cy="96" r="1.3"/></g>
+<g fill="#ffd45c"><path d="M40 60 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z"/><path d="M178 40 l2 4 4 .5 -3 3 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -3 4 -.5z"/></g>
+<g stroke-linecap="round"><line x1="28" y1="22" x2="58" y2="44" stroke="#fff" stroke-width="2.5"/><line x1="28" y1="22" x2="16" y2="13" stroke="#fff" stroke-width="1" opacity=".5"/>
+<line x1="150" y1="8" x2="172" y2="26" stroke="#fff" stroke-width="2"/></g>
+<path d="M0 104 Q40 92 80 102 T160 98 T200 100 V120 H0Z" fill="#14193a"/>
+<g transform="translate(60 98)"><circle cx="0" cy="-12" r="5" fill="#f2c9a0"/><rect x="-4" y="-7" width="8" height="10" rx="3" fill="#e85d75"/><line x1="2" y1="-12" x2="10" y2="-22" stroke="#f2c9a0" stroke-width="2.5" stroke-linecap="round"/></g>
+<g transform="translate(76 99)"><circle cx="0" cy="-10" r="4" fill="#f2c9a0"/><rect x="-3.5" y="-6" width="7" height="8" rx="3" fill="#4fa3d9"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-moon-0" data-story="moon" data-i="0">
+<div class="en"><button type="button" class="w" data-w="on">On</button> <button type="button" class="w" data-w="nov">Nov</button>. <button type="button" class="w" data-w="24">24</button>, <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="big">big</button>, <button type="button" class="w" data-w="bright">bright</button> <button type="button" class="w" data-w="supermoon">supermoon</button> <button type="button" class="w" data-w="will">will</button> <button type="button" class="w" data-w="be">be</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="sky">sky</button>.</div><div class="zh">11 月 24 日，天空會出現又大又亮的超級月亮。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="On Nov. 24, a big, bright supermoon will be in the sky." data-id="moon-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="On Nov. 24, a big, bright supermoon will be in the sky." data-id="moon-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="On Nov. 24, a big, bright supermoon will be in the sky." data-id="moon-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-moon-1" data-story="moon" data-i="1">
+<div class="en"><button type="button" class="w" data-w="around">Around</button> <button type="button" class="w" data-w="nov">Nov</button>. <button type="button" class="w" data-w="12">12</button>, <button type="button" class="w" data-w="you">you</button> <button type="button" class="w" data-w="may">may</button> <button type="button" class="w" data-w="see">see</button> <button type="button" class="w" data-w="shooting">shooting</button> <button type="button" class="w" data-w="stars">stars</button>, <button type="button" class="w" data-w="too">too</button>!</div><div class="zh">11 月 12 日左右，你也可能看到流星喔！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Around Nov. 12, you may see shooting stars, too!" data-id="moon-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Around Nov. 12, you may see shooting stars, too!" data-id="moon-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Around Nov. 12, you may see shooting stars, too!" data-id="moon-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.sciencedaily.com/releases/2026/11/261105224547.htm" target="_blank" rel="noopener">📰 原文：ScienceDaily</a></article><article class="story" id="grass" style="--tc:#d9622b">
+<div class="shead"><span class="tag">TAIWAN · 台灣</span>
+<button type="button" class="readall" data-story="grass">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="silver">Silver</button> <button type="button" class="w" data-w="hills">Hills</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="taiwan">Taiwan</button></h3><p class="tzh">台灣的銀色山坡</p>
+<div class="art"><svg role="img" aria-label="Silver grass on the hills" viewBox="0 0 200 120"><rect width="200" height="120" fill="#cfe6f5"/>
+<circle cx="34" cy="24" r="12" fill="#ffd45c"/>
+<path d="M0 62 Q50 30 100 56 T200 46 V120 H0Z" fill="#8cbf7a"/><path d="M0 84 Q60 58 120 80 T200 72 V120 H0Z" fill="#6fa95f"/>
+<path d="M118 70 Q130 80 142 90 Q150 98 160 120" stroke="#c9a46c" stroke-width="4" fill="none" stroke-dasharray="6 4"/>
+<g stroke="#a7b78c" stroke-width="1.5" fill="none">
+<path d="M8 120 Q10 90 14 70"/><path d="M22 120 Q24 84 28 64"/><path d="M36 120 Q38 92 42 72"/><path d="M50 120 Q52 86 56 66"/><path d="M64 120 Q66 96 70 76"/><path d="M170 120 Q172 82 176 62"/><path d="M182 120 Q184 90 188 70"/><path d="M194 120 Q196 86 200 66"/><path d="M84 120 Q86 106 90 86"/><path d="M96 120 Q98 110 102 90"/></g>
+<g fill="#f0ece0"><ellipse cx="14" cy="66" rx="3.5" ry="9" transform="rotate(20 14 66)"/><ellipse cx="28" cy="60" rx="3.5" ry="9" transform="rotate(20 28 60)"/><ellipse cx="42" cy="68" rx="3.5" ry="9" transform="rotate(20 42 68)"/><ellipse cx="56" cy="62" rx="3.5" ry="9" transform="rotate(20 56 62)"/><ellipse cx="70" cy="72" rx="3.5" ry="9" transform="rotate(20 70 72)"/><ellipse cx="176" cy="58" rx="3.5" ry="9" transform="rotate(20 176 58)"/><ellipse cx="188" cy="66" rx="3.5" ry="9" transform="rotate(20 188 66)"/><ellipse cx="200" cy="62" rx="3.5" ry="9" transform="rotate(20 200 62)"/><ellipse cx="90" cy="82" rx="3.5" ry="9" transform="rotate(20 90 82)"/><ellipse cx="102" cy="86" rx="3.5" ry="9" transform="rotate(20 102 86)"/></g>
+<g transform="translate(136 88)"><circle cx="0" cy="-16" r="5" fill="#f2c9a0"/><rect x="-5" y="-11" width="10" height="13" rx="3" fill="#f39c3d"/><rect x="-5" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="1" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="5" y="-10" width="5" height="9" rx="2" fill="#6b4c9a"/></g>
+<g transform="translate(150 98) scale(.8)"><circle cx="0" cy="-16" r="5" fill="#f2c9a0"/><rect x="-5" y="-11" width="10" height="13" rx="3" fill="#e85d75"/><rect x="-5" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="1" y="2" width="4" height="9" fill="#3b5a7a"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-grass-0" data-story="grass" data-i="0">
+<div class="en"><button type="button" class="w" data-w="in">In</button> <button type="button" class="w" data-w="november">November</button>, <button type="button" class="w" data-w="silver">silver</button> <button type="button" class="w" data-w="grass">grass</button> <button type="button" class="w" data-w="grows">grows</button> <button type="button" class="w" data-w="on">on</button> <button type="button" class="w" data-w="hills">hills</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="taiwan">Taiwan</button>.</div><div class="zh">十一月，台灣的山坡上長滿了芒草。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="In November, silver grass grows on hills in Taiwan." data-id="grass-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="In November, silver grass grows on hills in Taiwan." data-id="grass-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="In November, silver grass grows on hills in Taiwan." data-id="grass-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-grass-1" data-story="grass" data-i="1">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="hills">hills</button> <button type="button" class="w" data-w="look">look</button> <button type="button" class="w" data-w="white">white</button> <button type="button" class="w" data-w="and">and</button> <button type="button" class="w" data-w="soft">soft</button>.</div><div class="zh">山坡看起來白白的、軟軟的。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The hills look white and soft." data-id="grass-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The hills look white and soft." data-id="grass-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The hills look white and soft." data-id="grass-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-grass-2" data-story="grass" data-i="2">
+<div class="en"><button type="button" class="w" data-w="many">Many</button> <button type="button" class="w" data-w="families">families</button> <button type="button" class="w" data-w="go">go</button> <button type="button" class="w" data-w="hiking">hiking</button>.</div><div class="zh">很多家庭會去爬山。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Many families go hiking." data-id="grass-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Many families go hiking." data-id="grass-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Many families go hiking." data-id="grass-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.taiwanobsessed.com/taiwan-in-november/" target="_blank" rel="noopener">📰 原文：Taiwan Obsessed</a></article></div>
+
+<h2 class="sec">New Words <small>本週單字（點一下聽發音）</small></h2>
+<div class="vocab"><button type="button" class="vc w" data-w="panda"><b>panda</b><span class="kk">[ˋpændə]</span><span>貓熊</span></button><button type="button" class="vc w" data-w="whale"><b>whale</b><span class="kk">[hwel]</span><span>鯨魚</span></button><button type="button" class="vc w" data-w="moon"><b>moon</b><span class="kk">[mun]</span><span>月亮</span></button><button type="button" class="vc w" data-w="star"><b>star</b><span class="kk">[stɑr]</span><span>星星</span></button><button type="button" class="vc w" data-w="grass"><b>grass</b><span class="kk">[græs]</span><span>草</span></button><button type="button" class="vc w" data-w="baby"><b>baby</b><span class="kk">[ˋbebɪ]</span><span>寶寶</span></button><button type="button" class="vc w" data-w="zoo"><b>zoo</b><span class="kk">[zu]</span><span>動物園</span></button><button type="button" class="vc w" data-w="sky"><b>sky</b><span class="kk">[skaɪ]</span><span>天空</span></button></div>
+
+<h2 class="sec">Play <small>做練習、拿星星</small></h2>
+<section class="act" id="act1"><h3><span class="n">1</span>Match the News</h3><p class="ins">先點左邊的句子，再點右邊對應的圖。</p>
+<div class="match"><div class="mcol"><button type="button" class="mL" data-i="0"><b>A</b><span>Two pandas are at a zoo.</span></button><button type="button" class="mL" data-i="1"><b>B</b><span>A baby whale is in the sea.</span></button><button type="button" class="mL" data-i="2"><b>C</b><span>A big moon is in the sky.</span></button><button type="button" class="mL" data-i="3"><b>D</b><span>Silver grass is on the hills.</span></button></div><div class="mcol"><button type="button" class="mR" data-n="1" aria-label="圖 1"><span class="num">1</span><svg role="img" aria-label="Silver grass on the hills" viewBox="0 0 200 120"><rect width="200" height="120" fill="#cfe6f5"/>
+<circle cx="34" cy="24" r="12" fill="#ffd45c"/>
+<path d="M0 62 Q50 30 100 56 T200 46 V120 H0Z" fill="#8cbf7a"/><path d="M0 84 Q60 58 120 80 T200 72 V120 H0Z" fill="#6fa95f"/>
+<path d="M118 70 Q130 80 142 90 Q150 98 160 120" stroke="#c9a46c" stroke-width="4" fill="none" stroke-dasharray="6 4"/>
+<g stroke="#a7b78c" stroke-width="1.5" fill="none">
+<path d="M8 120 Q10 90 14 70"/><path d="M22 120 Q24 84 28 64"/><path d="M36 120 Q38 92 42 72"/><path d="M50 120 Q52 86 56 66"/><path d="M64 120 Q66 96 70 76"/><path d="M170 120 Q172 82 176 62"/><path d="M182 120 Q184 90 188 70"/><path d="M194 120 Q196 86 200 66"/><path d="M84 120 Q86 106 90 86"/><path d="M96 120 Q98 110 102 90"/></g>
+<g fill="#f0ece0"><ellipse cx="14" cy="66" rx="3.5" ry="9" transform="rotate(20 14 66)"/><ellipse cx="28" cy="60" rx="3.5" ry="9" transform="rotate(20 28 60)"/><ellipse cx="42" cy="68" rx="3.5" ry="9" transform="rotate(20 42 68)"/><ellipse cx="56" cy="62" rx="3.5" ry="9" transform="rotate(20 56 62)"/><ellipse cx="70" cy="72" rx="3.5" ry="9" transform="rotate(20 70 72)"/><ellipse cx="176" cy="58" rx="3.5" ry="9" transform="rotate(20 176 58)"/><ellipse cx="188" cy="66" rx="3.5" ry="9" transform="rotate(20 188 66)"/><ellipse cx="200" cy="62" rx="3.5" ry="9" transform="rotate(20 200 62)"/><ellipse cx="90" cy="82" rx="3.5" ry="9" transform="rotate(20 90 82)"/><ellipse cx="102" cy="86" rx="3.5" ry="9" transform="rotate(20 102 86)"/></g>
+<g transform="translate(136 88)"><circle cx="0" cy="-16" r="5" fill="#f2c9a0"/><rect x="-5" y="-11" width="10" height="13" rx="3" fill="#f39c3d"/><rect x="-5" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="1" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="5" y="-10" width="5" height="9" rx="2" fill="#6b4c9a"/></g>
+<g transform="translate(150 98) scale(.8)"><circle cx="0" cy="-16" r="5" fill="#f2c9a0"/><rect x="-5" y="-11" width="10" height="13" rx="3" fill="#e85d75"/><rect x="-5" y="2" width="4" height="9" fill="#3b5a7a"/><rect x="1" y="2" width="4" height="9" fill="#3b5a7a"/></g>
+</svg></button><button type="button" class="mR" data-n="2" aria-label="圖 2"><span class="num">2</span><svg role="img" aria-label="A big moon and shooting stars" viewBox="0 0 200 120"><defs><radialGradient id="mg"><stop offset="0" stop-color="#fff6cf"/><stop offset="1" stop-color="#ffd76a"/></radialGradient></defs>
+<rect width="200" height="120" fill="#1f2a5c"/>
+<circle cx="120" cy="50" r="36" fill="#ffe89a" opacity=".25"/><circle cx="120" cy="50" r="28" fill="url(#mg)"/>
+<circle cx="110" cy="42" r="5" fill="#f1cf6a"/><circle cx="128" cy="60" r="7" fill="#f1cf6a"/><circle cx="131" cy="40" r="3" fill="#f1cf6a"/>
+<path d="M108 56 Q120 66 132 56" stroke="#c99a2e" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="111" cy="48" r="2" fill="#8a6a1e"/><circle cx="129" cy="48" r="2" fill="#8a6a1e"/>
+<g fill="#fff"><circle cx="20" cy="20" r="1.5"/><circle cx="60" cy="12" r="1.2"/><circle cx="170" cy="18" r="1.6"/><circle cx="182" cy="70" r="1.2"/><circle cx="76" cy="44" r="1"/><circle cx="160" cy="96" r="1.3"/></g>
+<g fill="#ffd45c"><path d="M40 60 l3 7 7 1 -5 5 1 7 -6 -3 -6 3 1 -7 -5 -5 7 -1z"/><path d="M178 40 l2 4 4 .5 -3 3 .7 4 -3.7 -2 -3.7 2 .7 -4 -3 -3 4 -.5z"/></g>
+<g stroke-linecap="round"><line x1="28" y1="22" x2="58" y2="44" stroke="#fff" stroke-width="2.5"/><line x1="28" y1="22" x2="16" y2="13" stroke="#fff" stroke-width="1" opacity=".5"/>
+<line x1="150" y1="8" x2="172" y2="26" stroke="#fff" stroke-width="2"/></g>
+<path d="M0 104 Q40 92 80 102 T160 98 T200 100 V120 H0Z" fill="#14193a"/>
+<g transform="translate(60 98)"><circle cx="0" cy="-12" r="5" fill="#f2c9a0"/><rect x="-4" y="-7" width="8" height="10" rx="3" fill="#e85d75"/><line x1="2" y1="-12" x2="10" y2="-22" stroke="#f2c9a0" stroke-width="2.5" stroke-linecap="round"/></g>
+<g transform="translate(76 99)"><circle cx="0" cy="-10" r="4" fill="#f2c9a0"/><rect x="-3.5" y="-6" width="7" height="8" rx="3" fill="#4fa3d9"/></g>
+</svg></button><button type="button" class="mR" data-n="3" aria-label="圖 3"><span class="num">3</span><svg role="img" aria-label="A whale and its baby" viewBox="0 0 200 120"><rect width="200" height="120" fill="#cfe9f7"/>
+<rect y="58" width="200" height="62" fill="#5aa9d6"/><path d="M0 58 Q12 52 25 58 T50 58 T75 58 T100 58 T125 58 T150 58 T175 58 T200 58 V64 H0Z" fill="#7fc0e4"/>
+<circle cx="168" cy="22" r="12" fill="#ffd45c"/>
+<!-- big whale -->
+<g transform="translate(78 78)"><path d="M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z" fill="#2f4e6b"/>
+<path d="M-44 8 Q-10 22 36 14 Q20 26 -8 26 Q-40 24 -44 8Z" fill="#9db7cc"/>
+<circle cx="-30" cy="-4" r="3" fill="#fff"/><circle cx="-30" cy="-4" r="1.5" fill="#222"/>
+<path d="M-40 6 Q-34 10 -26 7" stroke="#fff" stroke-width="1.5" fill="none"/>
+<g stroke="#9bd3f2" stroke-width="3" stroke-linecap="round" fill="none"><path d="M-22 -26 Q-26 -40 -34 -44"/><path d="M-20 -26 Q-18 -42 -10 -46"/></g></g>
+<!-- baby whale -->
+<g transform="translate(150 96) scale(.5)"><path d="M-48 0 Q-46 -24 -8 -24 Q34 -24 46 -2 Q50 6 58 2 Q66 -8 72 -14 Q70 4 62 12 Q66 20 74 26 Q60 26 50 16 Q34 26 -8 26 Q-48 24 -48 0Z" fill="#3e6688"/>
+<circle cx="-30" cy="-4" r="4" fill="#fff"/><circle cx="-30" cy="-4" r="2" fill="#222"/><path d="M-40 6 Q-34 10 -26 7" stroke="#fff" stroke-width="2" fill="none"/></g>
+<path d="M138 74 l3 -6 l3 6 l-3 -2z" fill="#e85d75"/>
+</svg></button><button type="button" class="mR" data-n="4" aria-label="圖 4"><span class="num">4</span><svg role="img" aria-label="Two pandas" viewBox="0 0 200 120"><rect width="200" height="120" fill="#dff0d8"/>
+<g fill="#7cb86a"><rect x="12" y="0" width="7" height="120" rx="3"/><rect x="26" y="10" width="6" height="110" rx="3"/><rect x="170" y="0" width="7" height="120" rx="3"/><rect x="184" y="14" width="6" height="106" rx="3"/></g>
+<g fill="#5a9a4c"><ellipse cx="34" cy="30" rx="12" ry="4" transform="rotate(-30 34 30)"/><ellipse cx="166" cy="44" rx="12" ry="4" transform="rotate(30 166 44)"/></g>
+<ellipse cx="100" cy="116" rx="80" ry="10" fill="#a8d29a"/>
+<!-- panda 1 -->
+<g transform="translate(70 62)"><ellipse cx="0" cy="26" rx="26" ry="24" fill="#fff" stroke="#333" stroke-width="2"/>
+<ellipse cx="-20" cy="40" rx="9" ry="7" fill="#222"/><ellipse cx="20" cy="40" rx="9" ry="7" fill="#222"/>
+<circle cx="0" cy="-6" r="22" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-17" cy="-24" r="8" fill="#222"/><circle cx="17" cy="-24" r="8" fill="#222"/>
+<ellipse cx="-8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(-20 -8 -6)"/><ellipse cx="8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(20 8 -6)"/>
+<circle cx="-7" cy="-7" r="2.2" fill="#fff"/><circle cx="7" cy="-7" r="2.2" fill="#fff"/><ellipse cx="0" cy="3" rx="3.5" ry="2.5" fill="#222"/>
+<path d="M-4 8 Q0 11 4 8" stroke="#222" stroke-width="1.5" fill="none"/><circle cx="-14" cy="2" r="3" fill="#f6a5b4"/><circle cx="14" cy="2" r="3" fill="#f6a5b4"/>
+<ellipse cx="-22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(25 -22 16)"/><ellipse cx="22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(-25 22 16)"/>
+<rect x="24" y="-4" width="5" height="34" rx="2" fill="#6fb05c" transform="rotate(20 24 -4)"/></g>
+<!-- panda 2 smaller -->
+<g transform="translate(132 72) scale(.8)"><ellipse cx="0" cy="26" rx="26" ry="24" fill="#fff" stroke="#333" stroke-width="2"/>
+<ellipse cx="-20" cy="40" rx="9" ry="7" fill="#222"/><ellipse cx="20" cy="40" rx="9" ry="7" fill="#222"/>
+<circle cx="0" cy="-6" r="22" fill="#fff" stroke="#333" stroke-width="2"/><circle cx="-17" cy="-24" r="8" fill="#222"/><circle cx="17" cy="-24" r="8" fill="#222"/>
+<ellipse cx="-8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(-20 -8 -6)"/><ellipse cx="8" cy="-6" rx="6" ry="8" fill="#222" transform="rotate(20 8 -6)"/>
+<circle cx="-7" cy="-7" r="2.2" fill="#fff"/><circle cx="7" cy="-7" r="2.2" fill="#fff"/><ellipse cx="0" cy="3" rx="3.5" ry="2.5" fill="#222"/>
+<path d="M-4 8 Q0 11 4 8" stroke="#222" stroke-width="1.5" fill="none"/><circle cx="-14" cy="2" r="3" fill="#f6a5b4"/><circle cx="14" cy="2" r="3" fill="#f6a5b4"/>
+<ellipse cx="-22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(25 -22 16)"/><ellipse cx="22" cy="16" rx="7" ry="11" fill="#222" transform="rotate(-25 22 16)"/></g>
+</svg></button></div></div></section>
+
+<section class="act" id="act2"><h3><span class="n">2</span>Word Hunt</h3><p class="ins">先點單字的第一個字母，再點最後一個字母（橫的 → 或直的 ↓）。</p>
+<div class="ws"><div class="grid" id="grid"><button type="button" class="cell" data-r="0" data-c="0">M</button><button type="button" class="cell" data-r="0" data-c="1">D</button><button type="button" class="cell" data-r="0" data-c="2">N</button><button type="button" class="cell" data-r="0" data-c="3">N</button><button type="button" class="cell" data-r="0" data-c="4">S</button><button type="button" class="cell" data-r="0" data-c="5">U</button><button type="button" class="cell" data-r="0" data-c="6">H</button><button type="button" class="cell" data-r="0" data-c="7">K</button><button type="button" class="cell" data-r="1" data-c="0">F</button><button type="button" class="cell" data-r="1" data-c="1">U</button><button type="button" class="cell" data-r="1" data-c="2">G</button><button type="button" class="cell" data-r="1" data-c="3">W</button><button type="button" class="cell" data-r="1" data-c="4">T</button><button type="button" class="cell" data-r="1" data-c="5">P</button><button type="button" class="cell" data-r="1" data-c="6">V</button><button type="button" class="cell" data-r="1" data-c="7">Y</button><button type="button" class="cell" data-r="2" data-c="0">F</button><button type="button" class="cell" data-r="2" data-c="1">K</button><button type="button" class="cell" data-r="2" data-c="2">B</button><button type="button" class="cell" data-r="2" data-c="3">O</button><button type="button" class="cell" data-r="2" data-c="4">A</button><button type="button" class="cell" data-r="2" data-c="5">A</button><button type="button" class="cell" data-r="2" data-c="6">O</button><button type="button" class="cell" data-r="2" data-c="7">Y</button><button type="button" class="cell" data-r="3" data-c="0">W</button><button type="button" class="cell" data-r="3" data-c="1">S</button><button type="button" class="cell" data-r="3" data-c="2">B</button><button type="button" class="cell" data-r="3" data-c="3">A</button><button type="button" class="cell" data-r="3" data-c="4">R</button><button type="button" class="cell" data-r="3" data-c="5">N</button><button type="button" class="cell" data-r="3" data-c="6">W</button><button type="button" class="cell" data-r="3" data-c="7">V</button><button type="button" class="cell" data-r="4" data-c="0">H</button><button type="button" class="cell" data-r="4" data-c="1">M</button><button type="button" class="cell" data-r="4" data-c="2">A</button><button type="button" class="cell" data-r="4" data-c="3">M</button><button type="button" class="cell" data-r="4" data-c="4">N</button><button type="button" class="cell" data-r="4" data-c="5">D</button><button type="button" class="cell" data-r="4" data-c="6">U</button><button type="button" class="cell" data-r="4" data-c="7">T</button><button type="button" class="cell" data-r="5" data-c="0">A</button><button type="button" class="cell" data-r="5" data-c="1">O</button><button type="button" class="cell" data-r="5" data-c="2">B</button><button type="button" class="cell" data-r="5" data-c="3">G</button><button type="button" class="cell" data-r="5" data-c="4">R</button><button type="button" class="cell" data-r="5" data-c="5">A</button><button type="button" class="cell" data-r="5" data-c="6">S</button><button type="button" class="cell" data-r="5" data-c="7">S</button><button type="button" class="cell" data-r="6" data-c="0">L</button><button type="button" class="cell" data-r="6" data-c="1">O</button><button type="button" class="cell" data-r="6" data-c="2">Y</button><button type="button" class="cell" data-r="6" data-c="3">G</button><button type="button" class="cell" data-r="6" data-c="4">J</button><button type="button" class="cell" data-r="6" data-c="5">A</button><button type="button" class="cell" data-r="6" data-c="6">W</button><button type="button" class="cell" data-r="6" data-c="7">G</button><button type="button" class="cell" data-r="7" data-c="0">E</button><button type="button" class="cell" data-r="7" data-c="1">N</button><button type="button" class="cell" data-r="7" data-c="2">D</button><button type="button" class="cell" data-r="7" data-c="3">O</button><button type="button" class="cell" data-r="7" data-c="4">F</button><button type="button" class="cell" data-r="7" data-c="5">J</button><button type="button" class="cell" data-r="7" data-c="6">K</button><button type="button" class="cell" data-r="7" data-c="7">Y</button></div><div class="wl" id="wl"><span class="wlw" data-w="PANDA">panda</span><span class="wlw" data-w="WHALE">whale</span><span class="wlw" data-w="MOON">moon</span><span class="wlw" data-w="STAR">star</span><span class="wlw" data-w="GRASS">grass</span><span class="wlw" data-w="BABY">baby</span></div></div></section>
+
+<section class="act" id="act3"><h3><span class="n">3</span>Yes or No?</h3><p class="ins">讀一讀，對的按 Yes，錯的按 No。</p><div class="yn"><div class="ynq" data-a="1"><span class="q">1. <button type="button" class="w" data-w="ping">Ping</button> <button type="button" class="w" data-w="ping">Ping</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="panda">panda</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="0"><span class="q">2. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="baby">baby</button> <button type="button" class="w" data-w="whale">whale</button> <button type="button" class="w" data-w="lives">lives</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="tree">tree</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="1"><span class="q">3. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="supermoon">supermoon</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="sky">sky</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="1"><span class="q">4. <button type="button" class="w" data-w="silver">Silver</button> <button type="button" class="w" data-w="grass">grass</button> <button type="button" class="w" data-w="grows">grows</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="taiwan">Taiwan</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div></div></section>
+
+<section class="act" id="act4"><h3><span class="n">4</span>Choose and Write</h3><p class="ins">你最喜歡哪一則？先選一個，再自己把字打進去。</p>
+<div class="chs" id="chs"><button type="button" class="ch" data-v="pandas">Pandas</button><button type="button" class="ch" data-v="whale">Whale</button><button type="button" class="ch" data-v="moon">Moon</button><button type="button" class="ch" data-v="grass">Silver Grass</button></div>
+<div class="ilike"><span><button type="button" class="w" data-w="i">I</button> <button type="button" class="w" data-w="like">like</button> <button type="button" class="w" data-w="the">the</button></span><input id="likeIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="寫下你喜歡的"><span>.</span></div>
+<div class="row"><button type="button" class="btn" id="likeChk">✔ 完成</button><button type="button" class="btn" id="likeSay">🔊 唸我的句子</button><button type="button" class="btn" id="likeMic">🎤 我自己說</button><span class="dlmsg" id="likeFb" aria-live="polite"></span></div><div class="fb" aria-live="polite"></div></section>
+
+<h2 class="sec">My Word Book <small>我查過的單字（存在這台裝置）</small></h2>
+<div class="book" id="book"></div>
+<p class="note" id="bookEmpty">還沒有單字。在文章裡點一個字，按「⭐ 加入單字本」就會出現在這裡。</p>
+<div class="row"><button type="button" class="btn" id="bookPlay">🔊 全部唸一次</button><button type="button" class="btn" id="bookClear">清空單字本</button></div>
+
+<h2 class="sec">For Parents <small>家長區</small></h2>
+<div class="parent">
+<b>建議這週這樣分（每次 10–15 分鐘）</b>
+<table><tr><td>週一</td><td>讀「貓熊」和「鯨魚」：先按 ▶ 唸整篇，再一句一句跟讀。</td></tr><tr><td>週三</td><td>讀「月亮」和「芒草」，把不會的字加進單字本。</td></tr><tr><td>週五</td><td>做練習 1 連連看、練習 2 找單字。</td></tr><tr><td>週日</td><td>做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。</td></tr></table>
+<details><summary>看解答</summary><p>1. A→4　B→3　C→2　D→1<br>2. panda（直的）、whale（直的）、moon（直的）、star（直的）、grass（橫的）、baby（直的）<br>3. 1. Yes　2. No　3. Yes　4. Yes</p></details>
+<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。</p></details>
+<p style="margin-top:12px">進度、星星和單字本會存在這台裝置的瀏覽器裡。<button type="button" class="btn" id="resetAll">重新開始這一期</button></p>
+</div>
+
+<footer>Kid Globe News Issue 01 · 家庭自學使用 · 新聞來源：<a href="https://www.ajc.com/arts-entertainment/2026/10/giant-pandas-display-zoo-atlanta-november/" target="_blank" rel="noopener">Atlanta Journal-Constitution（哈囉，貓熊！）</a>、<a href="https://www.usnews.com/topics/subjects/animals" target="_blank" rel="noopener">AP / U.S. News（鯨魚寶寶！）</a>、<a href="https://www.sciencedaily.com/releases/2026/11/261105224547.htm" target="_blank" rel="noopener">ScienceDaily（抬頭看月亮！）</a>、<a href="https://www.taiwanobsessed.com/taiwan-in-november/" target="_blank" rel="noopener">Taiwan Obsessed（台灣的銀色山坡）</a></footer>
+</div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="單字">
+  <button type="button" class="x" id="popX" aria-label="關閉">×</button>
+  <div class="pw" id="pw"></div><div class="pk" id="pk"></div>
+  <div class="pz"><span class="pp" id="pp"></span><span id="pz"></span></div>
+  <div class="pn" id="pn"></div>
+  <div class="pn" id="pph" hidden></div>
+  <div class="pb"><button type="button" class="btn solid" id="pSay">🔊 聽</button><button type="button" class="btn" id="pSlow">🐢 慢慢聽</button><button type="button" class="btn" id="pSave">⭐ 加入單字本</button></div>
+  <div class="pctx" id="pctxBox"><span class="lbl">在文章裡</span><span id="pctx"></span> <button type="button" class="ic" id="pCtxSay">▶ 聽這句</button></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const DATA = {"issue": "01", "dict": {"a": ["ə", "冠詞", "一個", "在句子裡輕輕唸 [ə]，像「呃」；只有單獨唸或強調時才唸 [e]"], "the": ["ðə", "冠詞", "這個、那個", "在子音前唸 [ðə]；在母音前（the egg）唸 [ðɪ]"], "to": ["tu", "介系詞", "到、去", "在句子裡常輕輕唸 [tə]"], "in": ["ɪn", "介系詞", "在…裡面", ""], "and": ["ænd", "連接詞", "和、而且", ""], "can": ["kæn", "助動詞", "可以、能", ""], "see": ["si", "動詞", "看見", "和 sea 發音一樣喔"], "them": ["ðɛm", "代名詞", "他們、牠們", "they 當受詞時"], "now": ["naʊ", "副詞", "現在", ""], "they": ["ðe", "代名詞", "他們、牠們", ""], "are": ["ɑr", "動詞", "是", "they / you 用 are"], "baby": ["ˋbebɪ", "名詞", "寶寶", ""], "there": ["ðɛr", "副詞", "那裡", ""], "this": ["ðɪs", "代名詞", "這個", ""], "is": ["ɪz", "動詞", "是", ""], "sea": ["si", "名詞", "海", ""], "on": ["ɑn", "介系詞", "在…上面", ""], "you": ["ju", "代名詞", "你", ""], "taiwan": ["ˌtaɪˋwɑn", "名詞", "台灣", ""], "i": ["aɪ", "代名詞", "我", ""], "like": ["laɪk", "動詞", "喜歡", ""], "go": ["go", "動詞", "去", ""], "hello": ["həˋlo", "感嘆詞", "你好", ""], "pandas": ["ˋpændəz", "名詞", "貓熊", "panda 的複數"], "panda": ["ˋpændə", "名詞", "貓熊", ""], "two": ["tu", "數字", "二", ""], "giant": ["ˋdʒaɪənt", "形容詞", "巨大的", "giant panda = 大貓熊"], "ping": ["pɪŋ", "名詞", "平平（貓熊名字）", "Ping Ping = 平平"], "fu": ["fu", "名詞", "福（貓熊名字）", "Fu Shuang = 福雙"], "shuang": ["ʃwɑŋ", "名詞", "雙（貓熊名字）", "Fu Shuang = 福雙"], "came": ["kem", "動詞", "來了", "come 的過去式"], "from": ["frʌm", "介系詞", "從", ""], "china": ["ˋtʃaɪnə", "名詞", "中國", ""], "zoo": ["zu", "名詞", "動物園", ""], "usa": ["ˌjuɛsˋe", "名詞", "美國", "U.S.A. 三個字母分開唸"], "kids": ["kɪdz", "名詞", "小孩們", "kid 的複數"], "6": ["sɪks", "數字", "六", "唸 six"], "years": ["jɪrz", "名詞", "年", "year 的複數；6 years old = 6 歲"], "old": ["old", "形容詞", "…歲的；老的", ""], "whale": ["hwel", "名詞", "鯨魚", ""], "whales": ["hwelz", "名詞", "鯨魚", "whale 的複數"], "scientists": ["ˋsaɪəntɪsts", "名詞", "科學家們", "scientist 的複數"], "saw": ["sɔ", "動詞", "看到了", "see 的過去式"], "right": ["raɪt", "形容詞", "露脊（鯨）", "right whale = 露脊鯨；right 平常是「對的、右邊」"], "near": ["nɪr", "介系詞", "在…附近", ""], "canada": ["ˋkænədə", "名詞", "加拿大", ""], "not": ["nɑt", "副詞", "不", ""], "many": ["ˋmɛnɪ", "形容詞", "很多的", ""], "happy": ["ˋhæpɪ", "形容詞", "快樂的", ""], "news": ["njuz", "名詞", "新聞、消息", ""], "look": ["lʊk", "動詞", "看", "look up = 抬頭看"], "up": ["ʌp", "副詞", "向上", ""], "at": ["æt", "介系詞", "看著（某個東西）", "look at = 看著"], "moon": ["mun", "名詞", "月亮", ""], "nov": ["noˋvɛmbɚ", "名詞", "十一月", "Nov. 是 November 的縮寫"], "24": ["ˋtwɛntɪ ˋfɔr", "數字", "二十四", "日期唸 twenty-fourth"], "12": ["twɛlv", "數字", "十二", "日期唸 twelfth"], "big": ["bɪg", "形容詞", "大的", ""], "bright": ["braɪt", "形容詞", "明亮的", ""], "supermoon": ["ˋsupɚˌmun", "名詞", "超級月亮", "super 超級 + moon 月亮"], "will": ["wɪl", "助動詞", "將會", ""], "be": ["bi", "動詞", "是（原形）", ""], "sky": ["skaɪ", "名詞", "天空", ""], "around": ["əˋraʊnd", "介系詞", "大約、在…左右", ""], "may": ["me", "助動詞", "可能", ""], "shooting": ["ˋʃutɪŋ", "形容詞", "射出去的", "shooting star = 流星"], "stars": ["stɑrz", "名詞", "星星", "star 的複數"], "star": ["stɑr", "名詞", "星星", ""], "too": ["tu", "副詞", "也", ""], "silver": ["ˋsɪlvɚ", "形容詞", "銀色的", "silver grass = 芒草"], "hills": ["hɪlz", "名詞", "小山、山坡", "hill 的複數"], "november": ["noˋvɛmbɚ", "名詞", "十一月", ""], "grass": ["græs", "名詞", "草", ""], "grows": ["groz", "動詞", "生長", "grow 加 s"], "white": ["hwaɪt", "形容詞", "白色的", ""], "soft": ["sɔft", "形容詞", "軟的", ""], "families": ["ˋfæməlɪz", "名詞", "家庭", "family 的複數"], "hiking": ["ˋhaɪkɪŋ", "名詞", "健行、爬山", ""], "lives": ["lɪvz", "動詞", "住", "live 加 s"], "tree": ["tri", "名詞", "樹", ""]}, "stories": {"panda": ["Two giant pandas, Ping Ping and Fu Shuang, came from China to a zoo in the USA.", "Kids can see them now.", "They are 6 years old!"], "whale": ["Scientists saw a baby right whale near Canada.", "There are not many right whales in the sea.", "This is happy news!"], "moon": ["On Nov. 24, a big, bright supermoon will be in the sky.", "Around Nov. 12, you may see shooting stars, too!"], "grass": ["In November, silver grass grows on hills in Taiwan.", "The hills look white and soft.", "Many families go hiking."]}, "titles": {"panda": "Hello, Pandas!", "whale": "A Baby Whale!", "moon": "Look Up at the Moon!", "grass": "Silver Hills in Taiwan"}, "matchAns": {"0": 4, "1": 3, "2": 2, "3": 1}, "grid": [["M", "D", "N", "N", "S", "U", "H", "K"], ["F", "U", "G", "W", "T", "P", "V", "Y"], ["F", "K", "B", "O", "A", "A", "O", "Y"], ["W", "S", "B", "A", "R", "N", "W", "V"], ["H", "M", "A", "M", "N", "D", "U", "T"], ["A", "O", "B", "G", "R", "A", "S", "S"], ["L", "O", "Y", "G", "J", "A", "W", "G"], ["E", "N", "D", "O", "F", "J", "K", "Y"]], "wsWords": ["PANDA", "WHALE", "MOON", "STAR", "GRASS", "BABY"], "say": {"usa": "U S A", "6": "six", "24": "twenty-fourth", "12": "twelfth", "nov": "November"}, "speak": [["Nov. 24", "November twenty-fourth"], ["Nov. 12", "November twelfth"], ["USA", "U.S.A."]], "choiceWords": ["pandas", "whale", "moon", "grass"]};
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const KEY = "kgn-" + DATA.issue;
+let st = { stars: {}, book: [], zh: true, slow: false, match: {}, found: [], yn: {}, like: "" };
+try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); if (v) st = Object.assign(st, v); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
+function award(key, n = 1) { if ((st.stars[key] || 0) >= n) return false; st.stars[key] = n; save(); renderStars(); return true; }
+function renderStars() { const n = Object.values(st.stars).reduce((a, b) => a + b, 0); $("#stars").textContent = "⭐ " + n; }
+
+/* ---------- speech ---------- */
+let ttsOff = false;
+const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+function rate() { return st.slow ? 0.72 : 1; }
+function setStop(on) { $("#stopBtn").hidden = !on; }
+function clearNow() { $$(".sent.now").forEach(e => e.classList.remove("now")); $$(".readall[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = "▶ 唸整篇"; }); }
+function hideSound(msg) { ttsOff = true; $$(".play1,.rep,.readall,#pSay,#pSlow,#pCtxSay,#likeSay,#bookPlay").forEach(b => b.hidden = true); $$(".vc").forEach(b => b.title = ""); const n = $("#sndNote"); n.textContent = msg; n.hidden = false; }
+function enVoice() { const vs = synth.getVoices(); return vs.find(v => /en-US/i.test(v.lang) && /Google|Natural|Microsoft/i.test(v.name)) || vs.find(v => /^en/i.test(v.lang)); }
+/* small words a voice misreads when said alone: say them with the next word of their sentence */
+const SMALL = new Set(["a","an","the","to","for","by","in","on","with","that","was","are","can","them","is","it","and","so","there","this","you","of","at","from","or","as","be","will","may","not","too","up"]);
+const FALLBACK = { a: "a cat", an: "an apple", the: "the sun", to: "go to school", for: "for you", by: "by the sea", in: "in the box", on: "on the bed", with: "with me", that: "that is good", was: "it was", are: "we are", can: "I can", them: "see them", is: "it is", it: "it is", and: "you and me", so: "so big", there: "over there", this: "this is", you: "thank you", of: "a lot of", at: "at home", from: "from here", or: "yes or no", as: "as big as", be: "will be", will: "I will", may: "you may", not: "is not", too: "me too", up: "look up" };
+function phraseFor(w, ctx) {
+  if (!SMALL.has(w)) return "";
+  if (ctx) { const t = ctx.match(/[A-Za-z0-9][A-Za-z0-9'\-]*/g) || []; const i = t.findIndex(x => x.toLowerCase() === w);
+    if (i >= 0 && i < t.length - 1) return t[i] + " " + t[i + 1]; if (i > 0) return t[i - 1] + " " + t[i]; }
+  return FALLBACK[w] || "";
+}
+function spoken(t) { (DATA.speak || []).forEach(([a, b]) => { t = t.split(a).join(b); }); return t; }
+function say(lines) { // lines: [{text,id}]
+  if (ttsOff) return;
+  lines = lines.map(l => ({ text: spoken(l.text), id: l.id }));
+  if (synth) {
+    synth.cancel(); const v = enVoice();
+    lines.forEach((l, i) => { const u = new SpeechSynthesisUtterance(l.text); u.lang = "en-US"; if (v) u.voice = v; u.rate = st.slow ? 0.7 : 0.95;
+      u.onstart = () => { markLine(l.id); setStop(true); };
+      u.onend = () => { if (i === lines.length - 1) { clearNow(); setStop(false); } };
+      synth.speak(u); });
+  }
+}
+function markLine(id) { $$(".sent.now").forEach(e => e.classList.remove("now")); if (!id) return; const el = document.getElementById("s-" + id.replace(/-r\d$/, "")); if (el) el.classList.add("now"); }
+function stopAll() { if (synth) synth.cancel(); clearNow(); setStop(false); }
+$("#stopBtn").addEventListener("click", stopAll);
+
+/* ---------- toolbar ---------- */
+function applySettings() {
+  document.body.classList.toggle("nozh", !st.zh);
+  $("#zhOn").setAttribute("aria-pressed", st.zh); $("#zhOff").setAttribute("aria-pressed", !st.zh);
+  $("#spdN").setAttribute("aria-pressed", !st.slow); $("#spdS").setAttribute("aria-pressed", st.slow);
+}
+$("#zhOn").onclick = () => { st.zh = true; save(); applySettings(); };
+$("#zhOff").onclick = () => { st.zh = false; save(); applySettings(); };
+$("#spdN").onclick = () => { st.slow = false; save(); applySettings(); };
+$("#spdS").onclick = () => { st.slow = true; save(); applySettings(); };
+
+/* ---------- reading ---------- */
+$$(".readall").forEach(b => b.addEventListener("click", () => {
+  if (b.hasAttribute("data-on")) { stopAll(); return; }
+  stopAll(); const id = b.dataset.story;
+  b.setAttribute("data-on", ""); b.textContent = "⏹ 停";
+  say(DATA.stories[id].map((t, i) => ({ text: t, id: id + "-" + i })));
+}));
+$$(".play1").forEach(b => b.addEventListener("click", () => say([{ text: b.dataset.say, id: b.dataset.id }])));
+$$(".rep").forEach(b => b.addEventListener("click", () => say([0, 1, 2].map(k => ({ text: b.dataset.say, id: b.dataset.id + "-r" + k })))));
+
+/* ---------- word popover ---------- */
+const pop = $("#pop"); let popWord = "", popCtx = "", popPhrase = "", lastSel = null;
+function ctxOf(el) { const s = el.closest(".sent"); if (s) return DATA.stories[s.dataset.story][+s.dataset.i]; const h = el.closest("h3"); if (h && h.closest(".story")) return DATA.titles[h.closest(".story").id]; const q = el.closest(".ynq .q"); if (q) return q.textContent.replace(/^\d+\.\s*/, ""); return ""; }
+function openPop(el) {
+  const w = el.dataset.w; const d = DATA.dict[w] || ["", "", "（還沒有中文解釋）", ""];
+  popWord = w; popCtx = el.classList.contains("vc") ? "" : ctxOf(el);
+  if (lastSel) lastSel.classList.remove("sel"); lastSel = el; el.classList.add("sel");
+  $("#pw").textContent = el.classList.contains("vc") ? w : el.textContent;
+  $("#pk").textContent = d[0] ? "KK [" + d[0] + "]" : "";
+  $("#pp").textContent = d[1]; $("#pp").hidden = !d[1]; $("#pz").textContent = d[2]; $("#pn").textContent = d[3];
+  popPhrase = phraseFor(w, popCtx);
+  const phEl = $("#pph"); phEl.hidden = !popPhrase; phEl.textContent = popPhrase ? "🔊 這種小字要跟旁邊的字一起唸才準，所以會唸「" + popPhrase + "」。" : "";
+  $("#pctx").textContent = popCtx; $("#pctxBox").hidden = !popCtx;
+  $("#pSave").textContent = st.book.includes(w) ? "✓ 已在單字本" : "⭐ 加入單字本";
+  pop.hidden = false;
+  const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let left = Math.min(Math.max(16, r.left), window.innerWidth - pw - 16);
+  let top = r.bottom + 8; if (top + ph > window.innerHeight - 12) top = Math.max(12, r.top - ph - 8);
+  pop.style.left = left + "px"; pop.style.top = top + "px";
+  say([{ text: popPhrase || sayText(w, el.textContent), id: "" }]);
+}
+function sayText(w, shown) { return (DATA.say || {})[w] || FALLBACK_ALONE(w) || shown || w; }
+function FALLBACK_ALONE(w) { return SMALL.has(w) ? FALLBACK[w] : ""; }
+function closePop() { pop.hidden = true; if (lastSel) lastSel.classList.remove("sel"); }
+document.addEventListener("click", e => {
+  const w = e.target.closest(".w"); if (w) { e.stopPropagation(); openPop(w); return; }
+  if (!pop.hidden && !e.target.closest("#pop")) closePop();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !pop.hidden) { e.preventDefault(); closePop(); } });
+$("#popX").onclick = closePop;
+$("#pSay").onclick = () => say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]);
+$("#pSlow").onclick = () => { const s = st.slow; st.slow = true; say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]); st.slow = s; };
+$("#pCtxSay").onclick = () => say([{ text: popCtx, id: "" }]);
+$("#pSave").onclick = () => { if (!st.book.includes(popWord)) { st.book.push(popWord); save(); renderBook(); toast("已加入單字本 ⭐"); } $("#pSave").textContent = "✓ 已在單字本"; };
+
+/* ---------- word book ---------- */
+function renderBook() {
+  const b = $("#book"); b.textContent = "";
+  st.book.forEach(w => { const d = DATA.dict[w] || ["", "", "", ""]; const el = document.createElement("span"); el.className = "bk";
+    const bw = document.createElement("b"); bw.textContent = w; const z = document.createElement("span"); z.textContent = d[2];
+    const p = document.createElement("button"); p.type = "button"; p.textContent = "🔊"; p.setAttribute("aria-label", "聽 " + w); p.onclick = () => say([{ text: sayText(w), id: "" }]);
+    const x = document.createElement("button"); x.type = "button"; x.textContent = "×"; x.setAttribute("aria-label", "移除 " + w); x.onclick = () => { st.book = st.book.filter(k => k !== w); save(); renderBook(); };
+    el.append(bw, z, p, x); b.append(el); });
+  $("#bookEmpty").hidden = st.book.length > 0;
+}
+$("#bookPlay").onclick = () => { if (st.book.length) say(st.book.map(w => ({ text: sayText(w), id: "" }))); };
+$("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
+
+/* ---------- follow-read (dictation) ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
+const NUM = { one: "1", seventeen: "17", hundred: "100" };
+function norm(s) { return s.toLowerCase().replace(/[’']/g, "'").split(/[^a-z0-9'-]+/).filter(Boolean).flatMap(t => t.split("-")); }
+function scoreLine(target, got) {
+  const g = norm(got).map(t => NUM[t] || t); const bag = {}; g.forEach(t => bag[t] = (bag[t] || 0) + 1);
+  if (bag["nineteen"] || bag["seventy"]) bag["1977"] = 1;
+  const html = []; let ok = 0, n = 0; const re = /[A-Za-z0-9][A-Za-z0-9'\-]*/g; let m, i = 0;
+  const frag = document.createDocumentFragment();
+  while ((m = re.exec(target))) { frag.append(target.slice(i, m.index)); const parts = m[0].toLowerCase().split("-"); const hit = parts.every(p => bag[p] > 0); parts.forEach(p => { if (bag[p] > 0) bag[p]--; });
+    const sp = document.createElement("span"); sp.className = hit ? "ok" : "miss"; sp.textContent = m[0]; frag.append(sp); n++; if (hit) ok++; i = m.index + m[0].length; }
+  frag.append(target.slice(i)); return { frag, ok, n };
+}
+function showHeard(li) { const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + ((heard + " " + partial).trim() || "…"); fb.append(h); }
+function finishMic() {
+  if (!active) return; const { li, target, key } = active; active = null; clearTimeout(finTimer);
+  $$(".mic[data-on],#likeMic[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = b.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; });
+  const got = heard.trim(); const fb = $(".fb", li); fb.textContent = "";
+  if (!got) { fb.textContent = micErr || "沒有聽到聲音，再試一次，靠近一點說喔。"; return; }
+  if (key === "like") { checkLike(got); return; }
+  const r = scoreLine(target, got); const pct = Math.round(100 * r.ok / r.n); const s = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
+  const line = document.createElement("div"); line.append(r.frag);
+  const sc = document.createElement("div"); sc.className = "score"; sc.textContent = `唸對 ${r.ok} / ${r.n} 個字　${"⭐".repeat(s) || "加油！再試一次"}`;
+  const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got;
+  fb.append(line, sc, h); if (s) award("read-" + key, s);
+}
+function startMic(btn, li, target, key) {
+  if (!SR) return;
+  if (active) { try { rec && rec.stop(); } catch (e) {} return; }
+  stopAll(); heard = ""; partial = ""; micErr = ""; active = { li, target, key };
+  btn.setAttribute("data-on", ""); btn.textContent = "✋ 唸完了";
+  rec = new SR(); rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+  rec.onresult = e => { let fin = "", part = ""; for (let i = 0; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + " "; else part += r[0].transcript; } heard = fin; partial = part; showHeard(li); };
+  rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") micErr = "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。"; else if (e.error === "no-speech") micErr = ""; else if (e.error !== "aborted") micErr = "現在沒辦法聽，等一下再試。"; };
+  rec.onend = () => { if (!heard.trim() && partial) heard = partial; finishMic(); };
+  try { rec.start(); } catch (err) { active = null; btn.removeAttribute("data-on"); btn.textContent = btn.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; return; }
+  showHeard(li);
+}
+$$(".mic").forEach(b => b.addEventListener("click", () => startMic(b, b.closest(".sent"), b.dataset.target, b.dataset.id)));
+
+/* ---------- activity 1: match ---------- */
+let pickL = null, pickR = null;
+function renderMatch() {
+  $$(".mL").forEach(b => { const i = b.dataset.i; const done = st.match[i]; b.classList.toggle("done", !!done); let p = $(".pair", b); if (done) { if (!p) { p = document.createElement("span"); p.className = "pair"; b.append(p); } p.textContent = "→ " + done; } else if (p) p.remove(); });
+  const used = Object.values(st.match).map(String); $$(".mR").forEach(b => b.classList.toggle("done", used.includes(b.dataset.n)));
+}
+function tryMatch() {
+  if (pickL == null || pickR == null) return;
+  const L = $(`.mL[data-i="${pickL}"]`), R = $(`.mR[data-n="${pickR}"]`);
+  if (DATA.matchAns[pickL] === +pickR) { st.match[pickL] = +pickR; save(); award("m" + pickL); renderMatch(); say([{ text: L.textContent.replace(/^[A-D]/, "").replace(/→.*/, "").trim(), id: "" }]); }
+  else { [L, R].forEach(e => { e.classList.remove("shake"); void e.offsetWidth; e.classList.add("shake"); }); }
+  L.classList.remove("pick"); R.classList.remove("pick"); pickL = pickR = null;
+}
+$$(".mL").forEach(b => b.addEventListener("click", () => { if (st.match[b.dataset.i]) return; $$(".mL").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickL = b.dataset.i; tryMatch(); }));
+$$(".mR").forEach(b => b.addEventListener("click", () => { if (b.classList.contains("done")) return; $$(".mR").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickR = b.dataset.n; tryMatch(); }));
+
+/* ---------- activity 2: word hunt ---------- */
+let start = null;
+const G = DATA.grid;
+function cellsBetween(a, b) { if (a.r !== b.r && a.c !== b.c) return null; const dr = Math.sign(b.r - a.r), dc = Math.sign(b.c - a.c); const out = []; let r = a.r, c = a.c; while (true) { out.push({ r, c }); if (r === b.r && c === b.c) break; r += dr; c += dc; } return out; }
+function renderHunt() {
+  $$(".cell").forEach(x => x.classList.remove("found"));
+  st.found.forEach(f => f.cells.forEach(([r, c]) => $(`.cell[data-r="${r}"][data-c="${c}"]`).classList.add("found")));
+  $$(".wlw").forEach(w => w.classList.toggle("got", st.found.some(f => f.w === w.dataset.w)));
+}
+$$(".cell").forEach(b => b.addEventListener("click", () => {
+  const p = { r: +b.dataset.r, c: +b.dataset.c };
+  if (!start) { start = p; b.classList.add("start"); return; }
+  $(".cell.start") && $(".cell.start").classList.remove("start");
+  const cs = cellsBetween(start, p); start = null; if (!cs || cs.length < 2) return;
+  const s = cs.map(q => G[q.r][q.c]).join(""); const w = DATA.wsWords.find(x => x === s || x === [...s].reverse().join(""));
+  if (w && !st.found.some(f => f.w === w)) { st.found.push({ w, cells: cs.map(q => [q.r, q.c]) }); save(); award("ws-" + w); renderHunt(); say([{ text: w.toLowerCase(), id: "" }]); if (st.found.length === DATA.wsWords.length) toast("全部找到了！太棒了 ⭐"); }
+  else if (!w) toast("不是單字表裡的字，再找找看");
+}));
+
+/* ---------- activity 3: yes / no ---------- */
+$$(".ynq").forEach((q, i) => {
+  const bs = $$(".ynb button", q);
+  function paint() { const v = st.yn[i]; bs.forEach(b => { b.classList.remove("right", "wrong"); if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }
+  bs.forEach(b => b.addEventListener("click", () => { const v = +b.dataset.v; st.yn[i] = v; save(); paint();
+    const f = $(".ynf", q); if (v === +q.dataset.a) { f.textContent = "答對了！"; award("yn" + i); } else { f.textContent = "再讀一次文章找找看喔。"; } }));
+  paint(); if (st.yn[i] != null) $(".ynf", q).textContent = st.yn[i] === +q.dataset.a ? "答對了！" : "";
+});
+
+/* ---------- activity 4: choose & write ---------- */
+let choice = st.like || "";
+function renderChoice() { $$(".ch").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === choice)); }
+$$(".ch").forEach(b => b.addEventListener("click", () => { choice = b.dataset.v; st.like = choice; save(); renderChoice(); $("#likeIn").focus(); }));
+function checkLike(spoken) {
+  const fb = $("#likeFb"); const typed = ($("#likeIn").value || "").trim().toLowerCase();
+  if (spoken != null) { const g = norm(spoken); const hit = g.includes("like") && (g.includes(choice) || g.some(t => DATA.choiceWords.some(c => t === c || t + "s" === c || t === c + "s")));
+    fb.textContent = "我聽到：" + spoken + (hit ? "　說得很好！⭐" : "　再試一次：I like the …"); if (hit) award("like-say"); return; }
+  if (!choice) { fb.textContent = "先選一個你喜歡的。"; return; }
+  if (typed === choice) { fb.textContent = "寫對了！⭐"; award("like-write"); }
+  else if (!typed) fb.textContent = "把「" + choice + "」打進格子裡。";
+  else fb.textContent = "拼字再看一次：" + choice;
+}
+$("#likeChk").onclick = () => checkLike();
+$("#likeIn").addEventListener("keydown", e => { if (e.key === "Enter") checkLike(); });
+$("#likeSay").onclick = () => { const t = ($("#likeIn").value || choice || "").trim(); say([{ text: "I like the " + (t || "news") + ".", id: "" }]); };
+$("#likeMic").addEventListener("click", () => { const box = $("#act4"); startMic($("#likeMic"), box, "", "like"); });
+
+/* ---------- reset ---------- */
+$("#resetAll").onclick = () => { st.stars = {}; st.match = {}; st.found = []; st.yn = {}; st.like = ""; choice = ""; save(); renderAll(); $$(".fb,.ynf").forEach(f => f.textContent = ""); $("#likeIn").value = ""; $("#likeFb").textContent = ""; toast("這一期重新開始了"); };
+
+function renderAll() { applySettings(); renderStars(); renderBook(); renderMatch(); renderHunt(); renderChoice(); $$(".ynq").forEach((q, i) => { $$(".ynb button", q).forEach(b => { b.classList.remove("right", "wrong"); const v = st.yn[i]; if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }); }
+renderAll();
+
+/* ---------- device support ---------- */
+if (!synth) hideSound("這個瀏覽器不能播放發音，請換 Chrome、Edge 或 Safari 開啟。");
+else { synth.getVoices(); try { synth.addEventListener("voiceschanged", () => {}); } catch (e) {} }
+if (!SR) { $$(".mic,#likeMic").forEach(b => b.hidden = true); $("#micNote").hidden = false; }
+</script>
+</body></html>

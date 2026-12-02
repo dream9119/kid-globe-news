@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kid Globe News</title>
+<meta name="description" content="給小一、小二的英文世界新聞：每週一出刊，點字聽發音、跟讀、做練習，也能下載 PDF 列印。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;800;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* Layout: masthead + latest-issue banner, then a grid of past issues (newest first), each a little front page. */
+:root {
+  --paper: #fbf8f0; --card: #ffffff; --ink: #1f2d3d; --muted: #5a6678; --line: #e4dccb;
+  --navy: #1d3b6a; --navy-ink: #ffffff; --sun: #fff1bd; --sun-ink: #7a5600;
+  --f-display: "Fredoka", "Nunito", system-ui, sans-serif; --f-body: "Nunito", "Noto Sans TC", system-ui, sans-serif; --f-zh: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root { --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954; --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; color-scheme: dark; } }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: env(safe-area-inset-top, 0px) 48px; }
+.wrap { max-width: 1060px; margin: 0 auto; }
+.mast { display: flex; align-items: center; gap: 14px; padding-block: 26px 14px; border-bottom: 4px double var(--navy); flex-wrap: wrap; }
+.globe { width: 56px; height: 56px; flex: none; }
+h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(32px, 7vw, 52px); line-height: 1; margin: 0; color: var(--navy); }
+.sub { font-size: 12px; letter-spacing: .18em; font-weight: 800; color: var(--muted); margin-top: 4px; }
+.when { margin-left: auto; font-family: var(--f-zh); font-size: 14px; color: var(--muted); text-align: right; }
+.when b { display: block; color: var(--navy); font-size: 16px; }
+.latest { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; background: var(--sun); color: var(--sun-ink); border-radius: 18px; padding: 16px 20px; margin-top: 18px; text-decoration: none; }
+.latest .k { font-family: var(--f-display); font-size: 26px; font-weight: 600; }
+.latest .t { font-family: var(--f-zh); font-size: 15px; flex: 1 1 260px; min-width: 0; }
+.latest .go { font-weight: 900; background: var(--navy); color: var(--navy-ink); border-radius: 999px; padding: 8px 18px; }
+h2 { font-family: var(--f-display); font-weight: 600; color: var(--navy); font-size: 28px; margin: 34px 0 12px; }
+h2 small { font-family: var(--f-zh); font-size: 15px; color: var(--muted); font-weight: 500; margin-left: 8px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.ic { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.cover svg { display: block; width: 100%; height: auto; border-radius: 12px; }
+.meta { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.no { font-family: var(--f-display); font-weight: 700; font-size: 22px; color: var(--navy); }
+.d { font-size: 13px; color: var(--muted); font-weight: 800; }
+.ic ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ic li { font-weight: 800; font-size: 15px; line-height: 1.3; }
+.ic li .t { display: inline-block; background: var(--tc); color: #fff; font-size: 10px; letter-spacing: .1em; padding: 1px 7px; border-radius: 999px; margin-right: 6px; vertical-align: 2px; }
+.ic li small { display: block; font-family: var(--f-zh); font-weight: 400; color: var(--muted); font-size: 13px; margin-left: 2px; }
+.acts { display: flex; gap: 8px; margin-top: auto; flex-wrap: wrap; }
+.btn { border: 2px solid var(--navy); color: var(--navy); background: var(--card); border-radius: 999px; padding: 5px 14px; font-weight: 900; font-size: 14px; text-decoration: none; }
+.btn.solid { background: var(--navy); color: var(--navy-ink); }
+a:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+.how { margin-top: 34px; background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 20px; font-family: var(--f-zh); font-size: 15px; }
+.how b { color: var(--navy); }
+.how ul { margin: 6px 0 0; padding-left: 20px; }
+footer { margin-top: 26px; color: var(--muted); font-size: 13px; font-family: var(--f-zh); }
+</style>
+</head><body>
+<div class="wrap">
+<header class="mast">{{GLOBE}}<div><h1>Kid Globe News</h1><div class="sub">WORLD NEWS FOR LITTLE READERS</div></div>
+<div class="when"><b>每週一出刊</b>已經有 {{COUNT}} 期</div></header>
+
+<a class="latest" href="issues/{{LATEST}}/"><span class="k">最新 Issue {{LATEST}}</span><span class="t">{{LATEST_DATES}}<br>{{LATEST_TITLES}}</span><span class="go">開始讀 →</span></a>
+
+<h2>All Issues<small>所有期數</small></h2>
+<div class="grid">{{CARDS}}</div>
+
+<div class="how"><b>怎麼用</b>
+<ul>
+<li>點任何英文字，看中文、KK 音標，聽發音。</li>
+<li>每一句都能 ▶ 聽、🔁 聽三次、🎤 跟讀（電腦 Chrome / Edge，或 iPad、iPhone 的 Safari）。</li>
+<li>每一期都可以下載 PDF 印出來寫：閱讀頁、活動頁、單字表。</li>
+<li>每則新聞下面都有「📰 原文」連結，家長可以先看完整報導。</li>
+</ul></div>
+<footer>Kid Globe News · 家庭自學使用 · 新聞內容改寫自各期標示的原文報導。</footer>
+</div>
+</body></html>

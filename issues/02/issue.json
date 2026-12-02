@@ -1,0 +1,839 @@
+{
+ "number": 2,
+ "dates": "Nov 23 – Nov 29, 2026",
+ "published": "2026-11-23",
+ "stories": [
+  {
+   "id": "turtle",
+   "tag": "ANIMALS",
+   "tagzh": "動物",
+   "color": "#2f9a57",
+   "title": "Baby Turtles Go Home!",
+   "titlezh": "海龜寶寶回家囉！",
+   "source_name": "LA Mag",
+   "source_url": "https://lamag.com/animals/sea-turtle-hatchlings-released-into-ocean-after-historic-southern-california-nesting/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Baby sea turtles walking to the sea\"><rect width=\"200\" height=\"120\" fill=\"#cdeaf6\"/>\n<circle cx=\"164\" cy=\"24\" r=\"13\" fill=\"#ffd45c\"/>\n<rect y=\"40\" width=\"200\" height=\"34\" fill=\"#3f9fd1\"/><path d=\"M0 40 Q14 35 28 40 T56 40 T84 40 T112 40 T140 40 T168 40 T200 40 V46 H0Z\" fill=\"#6cc0e6\"/>\n<path d=\"M0 70 Q50 62 100 70 T200 66 V120 H0Z\" fill=\"#f2d9a3\"/><path d=\"M0 74 Q50 66 100 74 T200 70 V76 Q150 72 100 80 T0 80Z\" fill=\"#fff\" opacity=\".7\"/>\n<g fill=\"#e3c27e\"><circle cx=\"30\" cy=\"104\" r=\"2\"/><circle cx=\"150\" cy=\"110\" r=\"2\"/><circle cx=\"110\" cy=\"98\" r=\"1.6\"/><circle cx=\"182\" cy=\"96\" r=\"1.6\"/></g>\n<g transform=\"translate(48 92) rotate(-8) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"11\" fill=\"#4f8a3c\"/><path d=\"M-5 -6 L5 -6 L7 3 L0 8 L-7 3Z\" fill=\"#6aa955\" stroke=\"#3f7430\" stroke-width=\".8\"/>\n<circle cx=\"0\" cy=\"-14\" r=\"4.2\" fill=\"#6aa955\"/><circle cx=\"-1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/><circle cx=\"1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/>\n<ellipse cx=\"-10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(-30 -10 -4)\"/><ellipse cx=\"10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(30 10 -4)\"/>\n<ellipse cx=\"-7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(30 -7 9)\"/><ellipse cx=\"7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(-30 7 9)\"/></g><g transform=\"translate(90 100) rotate(4) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"11\" fill=\"#4f8a3c\"/><path d=\"M-5 -6 L5 -6 L7 3 L0 8 L-7 3Z\" fill=\"#6aa955\" stroke=\"#3f7430\" stroke-width=\".8\"/>\n<circle cx=\"0\" cy=\"-14\" r=\"4.2\" fill=\"#6aa955\"/><circle cx=\"-1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/><circle cx=\"1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/>\n<ellipse cx=\"-10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(-30 -10 -4)\"/><ellipse cx=\"10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(30 10 -4)\"/>\n<ellipse cx=\"-7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(30 -7 9)\"/><ellipse cx=\"7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(-30 7 9)\"/></g><g transform=\"translate(132 90) rotate(10) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"11\" fill=\"#4f8a3c\"/><path d=\"M-5 -6 L5 -6 L7 3 L0 8 L-7 3Z\" fill=\"#6aa955\" stroke=\"#3f7430\" stroke-width=\".8\"/>\n<circle cx=\"0\" cy=\"-14\" r=\"4.2\" fill=\"#6aa955\"/><circle cx=\"-1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/><circle cx=\"1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/>\n<ellipse cx=\"-10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(-30 -10 -4)\"/><ellipse cx=\"10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(30 10 -4)\"/>\n<ellipse cx=\"-7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(30 -7 9)\"/><ellipse cx=\"7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(-30 7 9)\"/></g><g transform=\"translate(172 102) rotate(-4) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"11\" fill=\"#4f8a3c\"/><path d=\"M-5 -6 L5 -6 L7 3 L0 8 L-7 3Z\" fill=\"#6aa955\" stroke=\"#3f7430\" stroke-width=\".8\"/>\n<circle cx=\"0\" cy=\"-14\" r=\"4.2\" fill=\"#6aa955\"/><circle cx=\"-1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/><circle cx=\"1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/>\n<ellipse cx=\"-10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(-30 -10 -4)\"/><ellipse cx=\"10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(30 10 -4)\"/>\n<ellipse cx=\"-7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(30 -7 9)\"/><ellipse cx=\"7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(-30 7 9)\"/></g><g transform=\"translate(70 112) rotate(0) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"11\" fill=\"#4f8a3c\"/><path d=\"M-5 -6 L5 -6 L7 3 L0 8 L-7 3Z\" fill=\"#6aa955\" stroke=\"#3f7430\" stroke-width=\".8\"/>\n<circle cx=\"0\" cy=\"-14\" r=\"4.2\" fill=\"#6aa955\"/><circle cx=\"-1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/><circle cx=\"1.6\" cy=\"-15\" r=\".9\" fill=\"#222\"/>\n<ellipse cx=\"-10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(-30 -10 -4)\"/><ellipse cx=\"10\" cy=\"-4\" rx=\"5\" ry=\"2.2\" fill=\"#6aa955\" transform=\"rotate(30 10 -4)\"/>\n<ellipse cx=\"-7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(30 -7 9)\"/><ellipse cx=\"7\" cy=\"9\" rx=\"3\" ry=\"1.6\" fill=\"#6aa955\" transform=\"rotate(-30 7 9)\"/></g>\n<g fill=\"#f7f3e8\" stroke=\"#d9c9a3\" stroke-width=\".8\"><ellipse cx=\"22\" cy=\"90\" rx=\"4\" ry=\"3.2\"/><ellipse cx=\"28\" cy=\"93\" rx=\"4\" ry=\"3.2\"/><ellipse cx=\"18\" cy=\"95\" rx=\"4\" ry=\"3.2\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Sea turtles laid eggs on a beach in California.",
+     "海龜在美國加州的海灘上下蛋。"
+    ],
+    [
+     "This never happened there before!",
+     "這件事以前從來沒在那裡發生過！"
+    ],
+    [
+     "People kept the eggs safe and warm.",
+     "大家把蛋保護好，讓蛋保持溫暖。"
+    ],
+    [
+     "Now the baby turtles swim in the sea.",
+     "現在海龜寶寶在大海裡游泳了。"
+    ]
+   ]
+  },
+  {
+   "id": "space",
+   "tag": "SPACE",
+   "tagzh": "太空",
+   "color": "#5b47b0",
+   "title": "Voyager Is Very Far Away",
+   "titlezh": "航海家號飛得好遠好遠",
+   "source_name": "EarthSky",
+   "source_url": "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Voyager 1 far away from Earth\"><rect width=\"200\" height=\"120\" fill=\"#141d48\"/>\n<g fill=\"#fff\"><circle cx=\"12\" cy=\"14\" r=\"1\"/><circle cx=\"40\" cy=\"30\" r=\"0.8\"/><circle cx=\"70\" cy=\"10\" r=\"1.2\"/><circle cx=\"96\" cy=\"40\" r=\"0.7\"/><circle cx=\"120\" cy=\"18\" r=\"1\"/><circle cx=\"150\" cy=\"60\" r=\"0.8\"/><circle cx=\"180\" cy=\"90\" r=\"1.1\"/><circle cx=\"30\" cy=\"70\" r=\"0.9\"/><circle cx=\"60\" cy=\"96\" r=\"0.7\"/><circle cx=\"110\" cy=\"108\" r=\"1\"/><circle cx=\"176\" cy=\"14\" r=\"0.8\"/><circle cx=\"140\" cy=\"98\" r=\"0.7\"/><circle cx=\"84\" cy=\"76\" r=\"0.6\"/><circle cx=\"20\" cy=\"104\" r=\"1\"/></g>\n<circle cx=\"30\" cy=\"92\" r=\"13\" fill=\"#3f8fd6\"/><path d=\"M22 84 q6 -2 8 4 q-4 6 -10 2z M32 94 q6 -2 8 4 q-3 4 -8 1z\" fill=\"#6cc07a\"/>\n<circle cx=\"30\" cy=\"92\" r=\"13\" fill=\"none\" stroke=\"#9fd0ff\" stroke-width=\"1.5\" opacity=\".6\"/>\n<path d=\"M44 84 Q90 60 138 40\" stroke=\"#ffd45c\" stroke-width=\"1.6\" stroke-dasharray=\"3 4\" fill=\"none\"/>\n<g transform=\"translate(152 34) rotate(-20)\"><line x1=\"-18\" y1=\"2\" x2=\"22\" y2=\"-2\" stroke=\"#c9cfe0\" stroke-width=\"1.6\"/>\n<line x1=\"0\" y1=\"0\" x2=\"2\" y2=\"22\" stroke=\"#c9cfe0\" stroke-width=\"1.4\"/>\n<rect x=\"-5\" y=\"-3\" width=\"10\" height=\"7\" rx=\"1\" fill=\"#d4a94a\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"13\" ry=\"6\" fill=\"#eef1f8\" stroke=\"#9aa3b8\"/><line x1=\"0\" y1=\"-10\" x2=\"0\" y2=\"-3\" stroke=\"#9aa3b8\" stroke-width=\"1.2\"/></g>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#ffd45c\"><text x=\"70\" y=\"62\" transform=\"rotate(-24 70 62)\">1 light-day</text></g>\n</svg>",
+   "sents": [
+    [
+     "Voyager 1 is a spaceship.",
+     "航海家 1 號是一艘太空船。"
+    ],
+    [
+     "It left Earth in 1977.",
+     "它在 1977 年離開地球。"
+    ],
+    [
+     "Now it is so far away that light takes one whole day to get there!",
+     "現在它離我們好遠，連光都要花一整天才能到那裡！"
+    ],
+    [
+     "It is still flying.",
+     "它現在還在飛喔。"
+    ]
+   ]
+  },
+  {
+   "id": "birds",
+   "tag": "TAIWAN",
+   "tagzh": "台灣",
+   "color": "#d4602a",
+   "title": "Birds Come for Winter",
+   "titlezh": "鳥兒來過冬",
+   "source_name": "Focus Taiwan 中央社",
+   "source_url": "https://focustaiwan.tw/photos/20261117ENP0001m",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Black-faced spoonbills by the sea\"><defs><linearGradient id=\"sk2\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f6b979\"/><stop offset=\"1\" stop-color=\"#fbe3b5\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#sk2)\"/><circle cx=\"150\" cy=\"56\" r=\"16\" fill=\"#ff9c55\"/>\n<rect y=\"62\" width=\"200\" height=\"58\" fill=\"#7fb5c9\"/><g stroke=\"#a9d3e0\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"20\" y1=\"76\" x2=\"50\" y2=\"76\"/><line x1=\"120\" y1=\"84\" x2=\"160\" y2=\"84\"/><line x1=\"60\" y1=\"104\" x2=\"96\" y2=\"104\"/></g>\n<path d=\"M0 62 Q30 56 60 62\" fill=\"#8a7a5a\" opacity=\".5\"/>\n<g transform=\"translate(46 76) scale(1,1)\"><g transform=\"scale(1 1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"10\" fill=\"#fff\" stroke=\"#cfcfcf\"/>\n<path d=\"M10 -6 Q16 -26 24 -26\" stroke=\"#fff\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"-27\" r=\"5.5\" fill=\"#fff\"/>\n<path d=\"M23 -31 Q31 -32 31 -26 Q29 -22 24 -23Z\" fill=\"#222\"/><line x1=\"30\" y1=\"-27\" x2=\"44\" y2=\"-22\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><ellipse cx=\"46\" cy=\"-21\" rx=\"4\" ry=\"2.8\" fill=\"#222\" transform=\"rotate(20 46 -21)\"/><circle cx=\"27\" cy=\"-28\" r=\".9\" fill=\"#fff\"/>\n<path d=\"M-16 -2 Q-24 -2 -28 2 Q-20 4 -14 4Z\" fill=\"#f0e6c8\"/>\n<line x1=\"-3\" y1=\"9\" x2=\"-4\" y2=\"26\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"4\" y1=\"9\" x2=\"5\" y2=\"26\" stroke=\"#333\" stroke-width=\"2\"/></g></g><g transform=\"translate(128 86) scale(0.8,1)\"><g transform=\"scale(1 1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"16\" ry=\"10\" fill=\"#fff\" stroke=\"#cfcfcf\"/>\n<path d=\"M10 -6 Q16 -26 24 -26\" stroke=\"#fff\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"26\" cy=\"-27\" r=\"5.5\" fill=\"#fff\"/>\n<path d=\"M23 -31 Q31 -32 31 -26 Q29 -22 24 -23Z\" fill=\"#222\"/><line x1=\"30\" y1=\"-27\" x2=\"44\" y2=\"-22\" stroke=\"#222\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><ellipse cx=\"46\" cy=\"-21\" rx=\"4\" ry=\"2.8\" fill=\"#222\" transform=\"rotate(20 46 -21)\"/><circle cx=\"27\" cy=\"-28\" r=\".9\" fill=\"#fff\"/>\n<path d=\"M-16 -2 Q-24 -2 -28 2 Q-20 4 -14 4Z\" fill=\"#f0e6c8\"/>\n<line x1=\"-3\" y1=\"9\" x2=\"-4\" y2=\"26\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"4\" y1=\"9\" x2=\"5\" y2=\"26\" stroke=\"#333\" stroke-width=\"2\"/></g></g>\n<g stroke=\"#5a4a3a\" stroke-width=\"1.4\" fill=\"none\" stroke-linecap=\"round\"><path d=\"M30 26 q4 -4 8 0 q4 -4 8 0\"/><path d=\"M58 16 q3 -3 6 0 q3 -3 6 0\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Black-faced spoonbills are birds with long, flat bills.",
+     "黑面琵鷺是一種嘴巴又長又扁的鳥。"
+    ],
+    [
+     "They fly to Taiwan for the winter.",
+     "牠們飛到台灣來過冬。"
+    ],
+    [
+     "You can see them by the sea in Chiayi.",
+     "你可以在嘉義的海邊看到牠們。"
+    ]
+   ]
+  },
+  {
+   "id": "ice",
+   "tag": "SPORTS",
+   "tagzh": "運動",
+   "color": "#2a7fbf",
+   "title": "A Long Run on the Ice",
+   "titlezh": "在冰上跑好遠",
+   "source_name": "Marathon Handbook",
+   "source_url": "https://marathonhandbook.com/stephanie-case-first-woman-100-miles-antarctica/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A runner on the ice in Antarctica\"><rect width=\"200\" height=\"120\" fill=\"#d9ecf8\"/>\n<path d=\"M0 64 L30 40 L52 58 L80 30 L110 60 L140 44 L170 62 L200 48 V120 H0Z\" fill=\"#eef6fc\"/><path d=\"M80 30 L92 42 L84 44 L74 38Z\" fill=\"#fff\"/>\n<path d=\"M0 84 Q100 74 200 84 V120 H0Z\" fill=\"#fff\"/>\n<path d=\"M0 98 Q70 90 200 100\" stroke=\"#bcd8ea\" stroke-width=\"2\" fill=\"none\" stroke-dasharray=\"6 6\"/>\n<g transform=\"translate(96 82)\"><circle cx=\"0\" cy=\"-34\" r=\"6\" fill=\"#f2c9a0\"/><path d=\"M-6 -36 Q0 -46 6 -36Z\" fill=\"#e85d75\"/>\n<rect x=\"-6\" y=\"-28\" width=\"13\" height=\"17\" rx=\"4\" fill=\"#e85d75\"/><rect x=\"-4\" y=\"-24\" width=\"9\" height=\"6\" rx=\"1\" fill=\"#fff\"/>\n<path d=\"M-5 -11 L-12 2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -11 L10 0 L16 -2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M-6 -24 L-14 -16\" stroke=\"#e85d75\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M7 -24 L14 -30\" stroke=\"#e85d75\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>\n<g transform=\"translate(160 92)\"><ellipse cx=\"0\" cy=\"0\" rx=\"8\" ry=\"12\" fill=\"#222\"/><ellipse cx=\"0\" cy=\"3\" rx=\"5.5\" ry=\"8.5\" fill=\"#fff\"/><circle cx=\"0\" cy=\"-12\" r=\"6\" fill=\"#222\"/>\n<circle cx=\"-2\" cy=\"-13\" r=\"1.4\" fill=\"#fff\"/><circle cx=\"2\" cy=\"-13\" r=\"1.4\" fill=\"#fff\"/><path d=\"M-2 -10 L2 -10 L0 -7Z\" fill=\"#f4a23c\"/><ellipse cx=\"-3\" cy=\"12\" rx=\"3\" ry=\"1.4\" fill=\"#f4a23c\"/><ellipse cx=\"3\" cy=\"12\" rx=\"3\" ry=\"1.4\" fill=\"#f4a23c\"/></g>\n<g fill=\"#fff\"><circle cx=\"20\" cy=\"20\" r=\"1.6\"/><circle cx=\"50\" cy=\"12\" r=\"1.6\"/><circle cx=\"120\" cy=\"16\" r=\"1.6\"/><circle cx=\"150\" cy=\"26\" r=\"1.6\"/><circle cx=\"184\" cy=\"12\" r=\"1.6\"/><circle cx=\"66\" cy=\"32\" r=\"1.6\"/><circle cx=\"170\" cy=\"40\" r=\"1.6\"/></g>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-weight=\"700\"><rect x=\"10\" y=\"88\" width=\"34\" height=\"14\" rx=\"3\" fill=\"#2f4e6b\"/><text x=\"27\" y=\"98\" font-size=\"8\" fill=\"#fff\" text-anchor=\"middle\">100 mi</text></g>\n</svg>",
+   "sents": [
+    [
+     "Stephanie Case ran 100 miles in Antarctica.",
+     "史蒂芬妮・凱斯在南極洲跑了 100 英里。"
+    ],
+    [
+     "It was very cold!",
+     "那裡非常冷！"
+    ],
+    [
+     "She ran for about 17 hours.",
+     "她跑了大約 17 個小時。"
+    ],
+    [
+     "She is the first woman to do it.",
+     "她是第一個做到的女生。"
+    ]
+   ]
+  }
+ ],
+ "new_words": [
+  [
+   "turtle",
+   "ˋtɝtl",
+   "海龜"
+  ],
+  [
+   "egg",
+   "ɛg",
+   "蛋"
+  ],
+  [
+   "beach",
+   "bitʃ",
+   "海灘"
+  ],
+  [
+   "sea",
+   "si",
+   "海"
+  ],
+  [
+   "spaceship",
+   "ˋspesˌʃɪp",
+   "太空船"
+  ],
+  [
+   "far",
+   "fɑr",
+   "遠的"
+  ],
+  [
+   "light",
+   "laɪt",
+   "光"
+  ],
+  [
+   "bird",
+   "bɝd",
+   "鳥"
+  ],
+  [
+   "winter",
+   "ˋwɪntɚ",
+   "冬天"
+  ],
+  [
+   "run",
+   "rʌn",
+   "跑"
+  ],
+  [
+   "ice",
+   "aɪs",
+   "冰"
+  ],
+  [
+   "cold",
+   "kold",
+   "冷的"
+  ]
+ ],
+ "match": [
+  "Baby turtles swim in the sea.",
+  "A spaceship is very far away.",
+  "Birds fly to Taiwan.",
+  "She ran on the ice."
+ ],
+ "yesno": [
+  [
+   "The baby turtles swim in the sea.",
+   true
+  ],
+  [
+   "Voyager 1 left Earth last year.",
+   false
+  ],
+  [
+   "Spoonbills come to Taiwan in winter.",
+   true
+  ],
+  [
+   "It was hot in Antarctica.",
+   false
+  ]
+ ],
+ "choices": [
+  [
+   "turtles",
+   "Turtles"
+  ],
+  [
+   "spaceship",
+   "Spaceship"
+  ],
+  [
+   "birds",
+   "Birds"
+  ],
+  [
+   "run",
+   "Ice Run"
+  ]
+ ],
+ "ws_words": [
+  "TURTLE",
+  "EGG",
+  "SHIP",
+  "BIRD",
+  "ICE",
+  "COLD",
+  "RUN"
+ ],
+ "plan": [
+  [
+   "週一",
+   "讀「海龜」和「航海家號」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。"
+  ],
+  [
+   "週三",
+   "讀「黑面琵鷺」和「冰上長跑」，把不會的字加進單字本。"
+  ],
+  [
+   "週五",
+   "做練習 1 連連看、練習 2 找單字。"
+  ],
+  [
+   "週日",
+   "做練習 3、4，最後用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。"
+  ]
+ ],
+ "dict": {
+  "a": [
+   "ə",
+   "冠詞",
+   "一個",
+   "在句子裡輕輕唸 [ə]，像「呃」；只有單獨唸或強調時才唸 [e]"
+  ],
+  "about": [
+   "əˋbaʊt",
+   "副詞",
+   "大約",
+   ""
+  ],
+  "and": [
+   "ænd",
+   "連接詞",
+   "和、而且",
+   ""
+  ],
+  "antarctica": [
+   "ænˋtɑrktɪkə",
+   "名詞",
+   "南極洲",
+   "地球最南邊、最冷的地方"
+  ],
+  "are": [
+   "ɑr",
+   "動詞",
+   "是",
+   "they / you 用 are"
+  ],
+  "away": [
+   "əˋwe",
+   "副詞",
+   "在遠處",
+   "far away = 很遠"
+  ],
+  "baby": [
+   "ˋbebɪ",
+   "名詞",
+   "寶寶",
+   ""
+  ],
+  "beach": [
+   "bitʃ",
+   "名詞",
+   "海灘",
+   ""
+  ],
+  "before": [
+   "bɪˋfor",
+   "副詞",
+   "以前",
+   ""
+  ],
+  "bills": [
+   "bɪlz",
+   "名詞",
+   "鳥嘴",
+   "bill 的複數"
+  ],
+  "birds": [
+   "bɝdz",
+   "名詞",
+   "鳥",
+   "bird 的複數"
+  ],
+  "black-faced": [
+   "ˋblækˌfest",
+   "形容詞",
+   "黑臉的",
+   "black 黑 + face 臉"
+  ],
+  "by": [
+   "baɪ",
+   "介系詞",
+   "在…旁邊",
+   "by the sea = 在海邊"
+  ],
+  "california": [
+   "ˌkæləˋfɔrnjə",
+   "名詞",
+   "加州",
+   "美國西邊的一個州"
+  ],
+  "can": [
+   "kæn",
+   "助動詞",
+   "可以、能",
+   ""
+  ],
+  "case": [
+   "kes",
+   "名詞",
+   "凱斯（姓）",
+   "人名"
+  ],
+  "chiayi": [
+   "dʒɑˋi",
+   "名詞",
+   "嘉義",
+   "台灣的縣市"
+  ],
+  "cold": [
+   "kold",
+   "形容詞",
+   "冷的",
+   ""
+  ],
+  "come": [
+   "kʌm",
+   "動詞",
+   "來",
+   ""
+  ],
+  "day": [
+   "de",
+   "名詞",
+   "天、一天",
+   ""
+  ],
+  "do": [
+   "du",
+   "動詞",
+   "做",
+   ""
+  ],
+  "earth": [
+   "ɝθ",
+   "名詞",
+   "地球",
+   ""
+  ],
+  "eggs": [
+   "ɛgz",
+   "名詞",
+   "蛋",
+   "egg 的複數"
+  ],
+  "far": [
+   "fɑr",
+   "形容詞",
+   "遠的",
+   ""
+  ],
+  "first": [
+   "fɝst",
+   "形容詞",
+   "第一個的",
+   ""
+  ],
+  "flat": [
+   "flæt",
+   "形容詞",
+   "扁平的",
+   ""
+  ],
+  "fly": [
+   "flaɪ",
+   "動詞",
+   "飛",
+   ""
+  ],
+  "flying": [
+   "ˋflaɪɪŋ",
+   "動詞",
+   "正在飛",
+   "fly + ing"
+  ],
+  "for": [
+   "fɔr",
+   "介系詞",
+   "為了；持續（多久）",
+   "for the winter = 為了過冬；在句子裡常輕輕唸 [fɚ]"
+  ],
+  "get": [
+   "gɛt",
+   "動詞",
+   "到達",
+   "get there = 到那裡"
+  ],
+  "go": [
+   "go",
+   "動詞",
+   "去",
+   ""
+  ],
+  "happened": [
+   "ˋhæpənd",
+   "動詞",
+   "發生了",
+   "happen 的過去式"
+  ],
+  "home": [
+   "hom",
+   "名詞",
+   "家",
+   ""
+  ],
+  "hot": [
+   "hɑt",
+   "形容詞",
+   "熱的",
+   ""
+  ],
+  "hours": [
+   "aʊrz",
+   "名詞",
+   "小時",
+   "hour 的複數，h 不發音"
+  ],
+  "i": [
+   "aɪ",
+   "代名詞",
+   "我",
+   ""
+  ],
+  "ice": [
+   "aɪs",
+   "名詞",
+   "冰",
+   ""
+  ],
+  "in": [
+   "ɪn",
+   "介系詞",
+   "在…裡面",
+   ""
+  ],
+  "is": [
+   "ɪz",
+   "動詞",
+   "是",
+   ""
+  ],
+  "it": [
+   "ɪt",
+   "代名詞",
+   "它",
+   ""
+  ],
+  "kept": [
+   "kɛpt",
+   "動詞",
+   "保持",
+   "keep 的過去式"
+  ],
+  "laid": [
+   "led",
+   "動詞",
+   "下（蛋）",
+   "lay 的過去式；lay eggs = 下蛋"
+  ],
+  "last": [
+   "læst",
+   "形容詞",
+   "上一個的",
+   "last year = 去年"
+  ],
+  "left": [
+   "lɛft",
+   "動詞",
+   "離開了",
+   "leave 的過去式"
+  ],
+  "light": [
+   "laɪt",
+   "名詞",
+   "光",
+   ""
+  ],
+  "like": [
+   "laɪk",
+   "動詞",
+   "喜歡",
+   ""
+  ],
+  "long": [
+   "lɔŋ",
+   "形容詞",
+   "長的",
+   ""
+  ],
+  "miles": [
+   "maɪlz",
+   "名詞",
+   "英里",
+   "1 英里大約 1.6 公里"
+  ],
+  "never": [
+   "ˋnɛvɚ",
+   "副詞",
+   "從來沒有",
+   ""
+  ],
+  "now": [
+   "naʊ",
+   "副詞",
+   "現在",
+   ""
+  ],
+  "on": [
+   "ɑn",
+   "介系詞",
+   "在…上面",
+   ""
+  ],
+  "one": [
+   "wʌn",
+   "數字",
+   "一",
+   ""
+  ],
+  "people": [
+   "ˋpipl",
+   "名詞",
+   "人們",
+   ""
+  ],
+  "ran": [
+   "ræn",
+   "動詞",
+   "跑了",
+   "run 的過去式"
+  ],
+  "run": [
+   "rʌn",
+   "名詞",
+   "跑步",
+   ""
+  ],
+  "safe": [
+   "sef",
+   "形容詞",
+   "安全的",
+   ""
+  ],
+  "sea": [
+   "si",
+   "名詞",
+   "海",
+   ""
+  ],
+  "see": [
+   "si",
+   "動詞",
+   "看見",
+   "和 sea 發音一樣喔"
+  ],
+  "she": [
+   "ʃi",
+   "代名詞",
+   "她",
+   ""
+  ],
+  "so": [
+   "so",
+   "副詞",
+   "這麼、如此",
+   "so far that… = 遠到…"
+  ],
+  "spaceship": [
+   "ˋspesˌʃɪp",
+   "名詞",
+   "太空船",
+   "space 太空 + ship 船"
+  ],
+  "spoonbills": [
+   "ˋspunˌbɪlz",
+   "名詞",
+   "琵鷺",
+   "spoon 湯匙 + bill 鳥嘴；black-faced spoonbill = 黑面琵鷺"
+  ],
+  "stephanie": [
+   "ˋstɛfənɪ",
+   "名詞",
+   "史蒂芬妮",
+   "人名"
+  ],
+  "still": [
+   "stɪl",
+   "副詞",
+   "仍然、還在",
+   ""
+  ],
+  "swim": [
+   "swɪm",
+   "動詞",
+   "游泳",
+   ""
+  ],
+  "taiwan": [
+   "ˌtaɪˋwɑn",
+   "名詞",
+   "台灣",
+   ""
+  ],
+  "takes": [
+   "teks",
+   "動詞",
+   "花（時間）",
+   "take 加 s"
+  ],
+  "that": [
+   "ðæt",
+   "連接詞",
+   "（so…that）以致於",
+   ""
+  ],
+  "the": [
+   "ðə",
+   "冠詞",
+   "這個、那個",
+   "在子音前唸 [ðə]；在母音前（the egg）唸 [ðɪ]"
+  ],
+  "there": [
+   "ðɛr",
+   "副詞",
+   "那裡",
+   ""
+  ],
+  "they": [
+   "ðe",
+   "代名詞",
+   "他們、牠們",
+   ""
+  ],
+  "them": [
+   "ðɛm",
+   "代名詞",
+   "他們、牠們",
+   "they 當受詞時"
+  ],
+  "this": [
+   "ðɪs",
+   "代名詞",
+   "這個",
+   ""
+  ],
+  "to": [
+   "tu",
+   "介系詞",
+   "到、去",
+   "在句子裡常輕輕唸 [tə]"
+  ],
+  "turtles": [
+   "ˋtɝtlz",
+   "名詞",
+   "海龜",
+   "turtle 的複數"
+  ],
+  "very": [
+   "ˋvɛrɪ",
+   "副詞",
+   "非常",
+   ""
+  ],
+  "voyager": [
+   "ˋvɔɪɪdʒɚ",
+   "名詞",
+   "航海家號",
+   "太空船的名字，原意是「旅行者」"
+  ],
+  "warm": [
+   "wɔrm",
+   "形容詞",
+   "溫暖的",
+   ""
+  ],
+  "was": [
+   "wɑz",
+   "動詞",
+   "是（過去）",
+   "is 的過去式"
+  ],
+  "whole": [
+   "hol",
+   "形容詞",
+   "整個的",
+   "w 不發音"
+  ],
+  "winter": [
+   "ˋwɪntɚ",
+   "名詞",
+   "冬天",
+   ""
+  ],
+  "with": [
+   "wɪð",
+   "介系詞",
+   "有、帶著",
+   ""
+  ],
+  "woman": [
+   "ˋwʊmən",
+   "名詞",
+   "女人、女生",
+   ""
+  ],
+  "year": [
+   "jɪr",
+   "名詞",
+   "年",
+   ""
+  ],
+  "you": [
+   "ju",
+   "代名詞",
+   "你",
+   ""
+  ],
+  "1": [
+   "wʌn",
+   "數字",
+   "一",
+   "唸 one"
+  ],
+  "17": [
+   "ˌsɛvənˋtin",
+   "數字",
+   "十七",
+   "唸 seventeen"
+  ],
+  "100": [
+   "wʌn ˋhʌndrəd",
+   "數字",
+   "一百",
+   "唸 one hundred"
+  ],
+  "1977": [
+   "ˋnaɪnˌtin ˌsɛvənˋtɪ ˋsɛvən",
+   "數字",
+   "一九七七（年）",
+   "年份兩位兩位唸：nineteen seventy-seven"
+  ],
+  "turtle": [
+   "ˋtɝtl",
+   "名詞",
+   "海龜",
+   ""
+  ],
+  "egg": [
+   "ɛg",
+   "名詞",
+   "蛋",
+   ""
+  ],
+  "bird": [
+   "bɝd",
+   "名詞",
+   "鳥",
+   ""
+  ],
+  "ship": [
+   "ʃɪp",
+   "名詞",
+   "船",
+   ""
+  ]
+ },
+ "say": {
+  "1": "one",
+  "17": "seventeen",
+  "100": "one hundred",
+  "1977": "nineteen seventy-seven",
+  "chiayi": "Jiayi"
+ },
+ "speak": [
+  [
+   "Chiayi",
+   "Jiayi"
+  ],
+  [
+   "Voyager 1",
+   "Voyager One"
+  ],
+  [
+   "1977",
+   "nineteen seventy-seven"
+  ],
+  [
+   "100 miles",
+   "one hundred miles"
+  ],
+  [
+   "17 hours",
+   "seventeen hours"
+  ]
+ ]
+}
