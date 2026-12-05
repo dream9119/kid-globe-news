@@ -3,6 +3,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kid Globe News Issue 01</title>
 <meta name="description" content="Kid Globe News 第 1 期（Nov 2 – Nov 8, 2026）：哈囉，貓熊！、鯨魚寶寶！、抬頭看月亮！、台灣的銀色山坡">
+<meta name="theme-color" content="#1d3b6a">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../../icons/favicon-64.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Globe News">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <style>
@@ -638,6 +645,8 @@ $("#resetAll").onclick = () => { st.stars = {}; st.match = {}; st.found = []; st
 function renderAll() { applySettings(); renderStars(); renderBook(); renderMatch(); renderHunt(); renderChoice(); $$(".ynq").forEach((q, i) => { $$(".ynb button", q).forEach(b => { b.classList.remove("right", "wrong"); const v = st.yn[i]; if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }); }
 renderAll();
 
+/* ---------- app (home screen) ---------- */
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("../../sw.js", { scope: "../../" }).catch(() => {}); }); }
 /* ---------- device support ---------- */
 if (!synth) hideSound("這個瀏覽器不能播放發音，請換 Chrome、Edge 或 Safari 開啟。");
 else { synth.getVoices(); try { synth.addEventListener("voiceschanged", () => {}); } catch (e) {} }

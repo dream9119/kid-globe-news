@@ -9,6 +9,7 @@
 - 互動練習：連連看、找單字、Yes or No、寫句子
 - 每期都有 A4 PDF（閱讀頁、活動頁、單字表）
 - 每則新聞附原文連結
+- 可以安裝到手機、平板、電腦桌面（PWA），看過的期數離線也能打開
 
 ## 結構
 ```
@@ -19,6 +20,7 @@ issues/NN/Kid_Globe_News_NN.pdf
 tools/build.py             產生器
 tools/web.tpl.html  tools/archive.tpl.html  tools/print.css  tools/fonts/
 WEEKLY.md                  每週出刊流程
+manifest.webmanifest  sw.js  icons/   安裝到桌面用的設定、離線快取、圖示
 ```
 
 ## 手動產生
