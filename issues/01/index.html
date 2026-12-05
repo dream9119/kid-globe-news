@@ -558,7 +558,7 @@ function setMode(m) { mode = m; try { localStorage.setItem("kgn-asr", m); } catc
 const NUM = { one: "1", seventeen: "17", hundred: "100" };
 function norm(s) { return s.toLowerCase().replace(/[’']/g, "").split(/[^a-z0-9-]+/).filter(Boolean).flatMap(t => t.split("-")); }
 function scoreLine(target, got) {
-  const g = norm(got).map(t => NUM[t] || t); const bag = {}; g.forEach(t => bag[t] = (bag[t] || 0) + 1);
+  const g = norm(got); const bag = {}; g.forEach(t => { bag[t] = (bag[t] || 0) + 1; if (NUM[t]) bag[NUM[t]] = (bag[NUM[t]] || 0) + 1; }); // "one" also counts as "1"
   for (let k = 0; k < g.length - 1; k++) { const j = g[k] + g[k + 1]; bag[j] = (bag[j] || 0) + 1; } // "pup fish" counts as "pupfish"
   if (bag["nineteen"] || bag["seventy"]) bag["1977"] = 1;
   const html = []; let ok = 0, n = 0; const re = /[A-Za-z0-9][A-Za-z0-9'\-]*/g; let m, i = 0;
@@ -711,7 +711,7 @@ function wav(f, rate) {
   for (let i = 0; i < f.length; i++) { const x = Math.max(-1, Math.min(1, f[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true); }
   return new Blob([buf], { type: "audio/wav" });
 }
-if (mode === "local" && CAN_LOCAL) (window.requestIdleCallback || setTimeout)(() => asrLoad().catch(() => {}), 1500);
+if (mode === "local" && CAN_LOCAL) setTimeout(() => { try { asrLoad().catch(() => {}); } catch (e) {} }, 1500);
 $$(".mic").forEach(b => b.addEventListener("click", () => startMic(b, b.closest(".sent"), b.dataset.target, b.dataset.id)));
 
 /* ---------- activity 1: match ---------- */
