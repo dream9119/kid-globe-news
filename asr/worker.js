@@ -1,9 +1,10 @@
-/* Kid Globe News — on-device English speech recognition (Whisper tiny.en).
+/* Kid Globe News — on-device English speech recognition (Whisper tiny.en, or base.en with ?m=base).
    Used for 🎤 follow-read when the browser has no working speech service (e.g. tablets without Google).
    Everything is loaded from this website: no other site is contacted. */
 import { pipeline, env } from "./transformers.min.js";
 
 const here = new URL("./", import.meta.url).href;
+const MODEL = new URL(import.meta.url).searchParams.get("m") === "base" ? "whisper-base.en" : "whisper-tiny.en"; // worker.js?m=base
 env.allowRemoteModels = false;
 env.allowLocalModels = true;
 env.localModelPath = new URL(here).pathname; // a path, not a full URL: transformers.js skips local-file checks for http(s) URLs
@@ -25,7 +26,7 @@ function progress(p) {
 function load() {
   if (!loading) loading = (async () => {
     const t0 = performance.now();
-    asr = await pipeline("automatic-speech-recognition", "whisper-tiny.en", { dtype: "q8", device: "wasm", progress_callback: progress });
+    asr = await pipeline("automatic-speech-recognition", MODEL, { dtype: "q8", device: "wasm", progress_callback: progress });
     // warm up once so the first real answer is quick
     await asr(new Float32Array(16000));
     postMessage({ type: "ready", ms: Math.round(performance.now() - t0) });

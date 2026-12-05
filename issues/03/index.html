@@ -98,6 +98,7 @@ body.nozh .zh, body.nozh .tzh { display: none; }
 .fb .score { font-weight: 900; }
 .fb .lvl { display: block; height: 8px; width: 0; margin-top: 6px; background: var(--pink); border-radius: 4px; transition: width .08s; }
 .fb .cmp { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.asrpick .ic[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
 .ok { color: var(--good); text-decoration: underline 3px; text-underline-offset: 4px; }
 .miss { color: var(--bad); text-decoration: underline wavy 2px; text-underline-offset: 4px; }
 
@@ -404,7 +405,7 @@ footer a { color: var(--navy); }
 <b>建議這週這樣分（每次 10–15 分鐘）</b>
 <table><tr><td>週一</td><td>讀「小藍魚」和「飛向木星」：先按 ▶ 唸整篇，再一句一句跟讀。</td></tr><tr><td>週三</td><td>讀「企鵝散步」和「垃圾車上的詩」，把不會的字加進單字本。</td></tr><tr><td>週五</td><td>做練習 1 連連看、練習 2 找單字。</td></tr><tr><td>週日</td><td>做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。</td></tr></table>
 <details><summary>看解答</summary><p>1. A→4　B→1　C→2　D→3<br>2. fish（直的）、blue（直的）、push（橫的）、walk（直的）、feet（直的）、poem（橫的）、truck（直的）<br>3. 1. Yes　2. Yes　3. No　4. No</p></details>
-<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。沒有 Google 語音服務的平板（例如大陸版平板），會自動改用網站內建的語音小幫手：在平板上直接聽，聲音不會傳到網路上；第一次使用要下載約 70 MB，之後就不用再下載。每次跟讀後都可以按「▶ 聽我唸的」聽自己的聲音，和正確的唸法比一比。</p></details>
+<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。沒有 Google 語音服務的平板（例如大陸版平板），會自動改用網站內建的語音小幫手：在平板上直接聽，聲音不會傳到網路上；第一次使用要下載約 70 MB，之後就不用再下載。每次跟讀後都可以按「▶ 聽我唸的」聽自己的聲音，和正確的唸法比一比。</p><p class="asrpick">語音小幫手：<button type="button" class="ic" data-model="tiny">標準</button> <button type="button" class="ic" data-model="base">加強</button><br>「加強」聽得比較準，但每句要多等 1～2 秒，第一次要多下載約 80 MB。只有在用語音小幫手時才有差別。</p></details>
 <p style="margin-top:12px">進度、星星和單字本會存在這台裝置的瀏覽器裡。<button type="button" class="btn" id="resetAll">重新開始這一期</button></p>
 </div>
 
@@ -545,7 +546,9 @@ $("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
 const AC = window.AudioContext || window.webkitAudioContext;
 const CAN_LOCAL = !!(window.Worker && window.WebAssembly && AC && window.OfflineAudioContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
-const ASR_URL = "../../asr/worker.js?v=2";
+let asrModel = "tiny"; try { if (localStorage.getItem("kgn-asr-model") === "base") asrModel = "base"; } catch (e) {}
+const ASR_MB = { tiny: "約 70 MB", base: "約 105 MB" }, ASR_NAME = { tiny: "標準", base: "加強" };
+function asrUrl() { return "../../asr/worker.js?v=3" + (asrModel === "base" ? "&m=base" : ""); }
 let micGen = 0, watchdog = null, loc = null;
 let mode = ""; try { mode = localStorage.getItem("kgn-asr") || ""; } catch (e) {}
 if (!SR) mode = "local";
@@ -592,7 +595,7 @@ function finishMic(extra) {
   const r = scoreLine(target, got); const pct = Math.round(100 * r.ok / r.n); const s = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
   const line = document.createElement("div"); line.append(r.frag);
   const sc = document.createElement("div"); sc.className = "score"; sc.textContent = `唸對 ${r.ok} / ${r.n} 個字　${"⭐".repeat(s) || "加油！再試一次"}`;
-  const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got;
+  const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got + (extra && extra.tag ? "　（" + extra.tag + "小幫手）" : "");
   fb.append(line, sc, h); if (url) fb.append(compareRow(target, url)); if (s) award("read-" + key, s);
 }
 function startMic(btn, li, target, key) {
@@ -635,7 +638,7 @@ let asrW = null, asrReady = null, asrPct = 0, asrIds = 0; const asrWait = {};
 function asrLoad() {
   if (asrReady) return asrReady;
   asrReady = new Promise((res, rej) => {
-    try { asrW = new Worker(ASR_URL, { type: "module" }); } catch (e) { rej(e); return; }
+    try { asrW = new Worker(asrUrl(), { type: "module" }); } catch (e) { rej(e); return; }
     asrW.onerror = e => rej(new Error("worker " + (e.message || "")));
     asrW.onmessage = e => { const m = e.data || {};
       if (m.type === "progress") asrPct = m.total ? Math.min(99, Math.round(100 * m.loaded / m.total)) : asrPct;
@@ -647,6 +650,16 @@ function asrLoad() {
   asrReady.catch(() => { asrReady = null; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; }); // allow another try later
   return asrReady;
 }
+function setAsrModel(m) {
+  if (m !== "base") m = "tiny"; try { localStorage.setItem("kgn-asr-model", m); } catch (e) {}
+  if (m !== asrModel) { asrModel = m; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; asrReady = null; asrPct = 0;
+    Object.keys(asrWait).forEach(k => { asrWait[k].rej(new Error("model changed")); delete asrWait[k]; });
+    if (mode === "local" && CAN_LOCAL) asrLoad().catch(() => {}); }
+  renderAsrPick();
+}
+function renderAsrPick() { $$(".asrpick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.model === asrModel)); }
+$$(".asrpick button").forEach(b => b.addEventListener("click", () => { setAsrModel(b.dataset.model); toast("語音小幫手：" + ASR_NAME[asrModel]); }));
+renderAsrPick();
 function asrRun(audio, ms) {
   return new Promise((res, rej) => { const id = ++asrIds; asrWait[id] = { res, rej }; asrW.postMessage({ type: "run", id, audio }, [audio.buffer]);
     setTimeout(() => { if (asrWait[id]) { delete asrWait[id]; rej(new Error("timeout")); } }, ms); });
@@ -667,10 +680,11 @@ function liveLine(li, L) { // "🎙️ 我聽到：…" while recording, keeps t
 }
 function livePreview(L, li) { // recognise what was said so far, one run at a time
   if (L.busy || asrPct < 100 || !asrW || L.spoke < 0.3 || L.t - L.lastRun < 0.5) return;
-  L.busy = true; L.lastRun = L.t;
-  asrRun(quick16k(joinPcm(L.chunks), L.ctx.sampleRate), 15000)
-    .then(t => { if (loc === L) { L.live = cleanText(t); liveLine(li, L); } })
-    .catch(() => {}).then(() => { L.busy = false; });
+  L.busy = true; L.lastRun = L.t; const upto = L.t;
+  L.pending = asrRun(quick16k(joinPcm(L.chunks), L.ctx.sampleRate), 15000)
+    .then(t => { const c = cleanText(t); L.done = { text: c, upto }; if (loc === L) { L.live = c; liveLine(li, L); } return c; });
+  L.pendingUpto = upto;
+  L.pending.catch(() => {}).then(() => { L.busy = false; });
 }
 function startLocal() {
   const gen = ++micGen; const { li } = active;
@@ -710,11 +724,18 @@ async function stopLocal() {
   if (!a16) { micErr = "錄音失敗，再試一次。"; finishMic(); return; }
   const url = URL.createObjectURL(wav(a16, 16000));
   if (L.spoke < 0.2) { heard = ""; finishMic({ url }); return; }
-  const showWait = () => fbMsg(li, asrPct >= 100 ? (L.live ? "🤖 我聽到：" + L.live + " …（再確認一次）" : "🤖 正在聽你唸了什麼…") : "🤖 第一次使用要下載語音小幫手（約 70 MB），請等一下… " + asrPct + "%");
+  const showWait = () => fbMsg(li, asrPct >= 100 ? (L.live ? "🤖 我聽到：" + L.live + " …（再確認一次）" : "🤖 正在聽你唸了什麼…") : "🤖 第一次使用要下載語音小幫手（" + ASR_MB[asrModel] + "），請等一下… " + asrPct + "%");
   showWait(); const tick = setInterval(showWait, 500);
   const ready = await until(asrLoad(), 60000);
   if (!ready) { clearInterval(tick); finishMic({ url, compare: asrReady ? "語音小幫手還在下載（" + asrPct + "%），先自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？好了以後再按 🎤 就會打分數。" : "這台裝置沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); return; }
-  try { const text = await asrRun(a16, 20000); clearInterval(tick); heard = cleanText(text); finishMic({ url }); }
+  try {
+    // if a live run already heard everything up to the end of the speech, use it instead of waiting for another run
+    const end = L.t - L.quiet - 0.05; let text = null;
+    if (L.busy && L.pendingUpto >= end) text = await L.pending.catch(() => null);
+    else if (!L.busy && L.done && L.done.upto >= end) text = L.done.text;
+    if (text == null) text = cleanText(await asrRun(a16, 20000));
+    clearInterval(tick); heard = text; finishMic({ url, tag: ASR_NAME[asrModel] });
+  }
   catch (e) { clearInterval(tick); if (L.live) { heard = L.live; finishMic({ url }); return; } finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
 }
 async function resample(pcm, from, to) {
