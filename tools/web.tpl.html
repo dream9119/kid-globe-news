@@ -381,7 +381,7 @@ $("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
 const AC = window.AudioContext || window.webkitAudioContext;
 const CAN_LOCAL = !!(window.Worker && window.WebAssembly && AC && window.OfflineAudioContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
-const ASR_URL = "../../asr/worker.js?v=1";
+const ASR_URL = "../../asr/worker.js?v=2";
 let micGen = 0, watchdog = null, loc = null;
 let mode = ""; try { mode = localStorage.getItem("kgn-asr") || ""; } catch (e) {}
 if (!SR) mode = "local";
@@ -488,20 +488,45 @@ function asrRun(audio, ms) {
     setTimeout(() => { if (asrWait[id]) { delete asrWait[id]; rej(new Error("timeout")); } }, ms); });
 }
 function until(p, ms) { return Promise.race([p.then(() => true, () => false), new Promise(r => setTimeout(() => r(false), ms))]); }
+function cleanText(t) { return (t || "").replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*/g, " ").replace(/\s+/g, " ").trim(); }
+function joinPcm(chunks) { let len = 0; chunks.forEach(c => len += c.length); const out = new Float32Array(len); let o = 0; chunks.forEach(c => { out.set(c, o); o += c.length; }); return out; }
+function quick16k(pcm, rate) { // fast linear resample, only for the live preview
+  if (rate === 16000) return pcm.slice();
+  const n = Math.floor(pcm.length * 16000 / rate), out = new Float32Array(n), k = rate / 16000;
+  for (let i = 0; i < n; i++) { const x = i * k, j = Math.floor(x), f = x - j; out[i] = pcm[j] * (1 - f) + (pcm[j + 1] || 0) * f; }
+  return out;
+}
+function liveLine(li, L) { // "🎙️ 我聽到：…" while recording, keeps the level bar
+  const h = $(".fb .heard", li); if (!h) return;
+  const ready = asrPct >= 100;
+  h.textContent = L.live ? "🎙️ 我聽到：" + L.live + " …" : ready || !asrReady ? "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）" : "🎙️ 請說…（語音小幫手下載中 " + asrPct + "%，說完會一起聽）";
+}
+function livePreview(L, li) { // recognise what was said so far, one run at a time
+  if (L.busy || asrPct < 100 || !asrW || L.spoke < 0.3 || L.t - L.lastRun < 0.5) return;
+  L.busy = true; L.lastRun = L.t;
+  asrRun(quick16k(joinPcm(L.chunks), L.ctx.sampleRate), 15000)
+    .then(t => { if (loc === L) { L.live = cleanText(t); liveLine(li, L); } })
+    .catch(() => {}).then(() => { L.busy = false; });
+}
 function startLocal() {
   const gen = ++micGen; const { li } = active;
   asrLoad().catch(() => {});
   fbMsg(li, "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）", true);
   navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
     if (gen !== micGen || !active) { stream.getTracks().forEach(t => t.stop()); return; }
-    const ctx = new AC(); const src = ctx.createMediaStreamSource(stream); const proc = ctx.createScriptProcessor(4096, 1, 1);
-    const L = { gen, stream, ctx, proc, chunks: [], spoke: 0, quiet: 0, t: 0 }; loc = L;
+    let ctx, src; // record at 16 kHz when the browser allows it (what the model wants)
+    try { ctx = new AC({ sampleRate: 16000 }); src = ctx.createMediaStreamSource(stream); }
+    catch (e) { try { ctx && ctx.close(); } catch (e2) {} ctx = new AC(); src = ctx.createMediaStreamSource(stream); }
+    const proc = ctx.createScriptProcessor(4096, 1, 1);
+    const L = { gen, stream, ctx, proc, chunks: [], spoke: 0, quiet: 0, t: 0, lastRun: 0, lastLine: 0, busy: false, live: "" }; loc = L;
     proc.onaudioprocess = e => {
       if (loc !== L) return;
       const d = e.inputBuffer.getChannelData(0); L.chunks.push(new Float32Array(d));
       let s = 0; for (let i = 0; i < d.length; i++) s += d[i] * d[i]; const rms = Math.sqrt(s / d.length); const dt = d.length / ctx.sampleRate; L.t += dt;
       const bar = $(".fb .lvl", li); if (bar) bar.style.width = Math.min(100, Math.round(rms * 900)) + "%";
       if (rms > 0.015) { L.spoke += dt; L.quiet = 0; } else if (L.spoke > 0.2) L.quiet += dt;
+      if (L.t - L.lastLine > 0.5) { L.lastLine = L.t; liveLine(li, L); }
+      livePreview(L, li);
       if ((L.spoke > 0.2 && L.quiet > 1.4) || L.t > 15 || (L.spoke < 0.2 && L.t > 7)) stopLocal();
     };
     src.connect(proc); proc.connect(ctx.destination);
@@ -516,17 +541,17 @@ async function stopLocal() {
   const L = loc; if (!L) return; loc = null;
   try { L.proc.disconnect(); } catch (e) {} L.stream.getTracks().forEach(t => t.stop()); const rate = L.ctx.sampleRate; L.ctx.close().catch(() => {});
   if (!active || L.gen !== micGen) return; const { li } = active;
-  let len = 0; L.chunks.forEach(c => len += c.length); const pcm = new Float32Array(len); let o = 0; L.chunks.forEach(c => { pcm.set(c, o); o += c.length; });
+  const pcm = joinPcm(L.chunks);
   let a16; try { a16 = await resample(pcm, rate, 16000); } catch (e) { a16 = null; }
   if (!a16) { micErr = "錄音失敗，再試一次。"; finishMic(); return; }
   const url = URL.createObjectURL(wav(a16, 16000));
   if (L.spoke < 0.2) { heard = ""; finishMic({ url }); return; }
-  const showWait = () => fbMsg(li, asrPct >= 100 ? "🤖 正在聽你唸了什麼…" : "🤖 第一次使用要下載語音小幫手（約 70 MB），請等一下… " + asrPct + "%");
+  const showWait = () => fbMsg(li, asrPct >= 100 ? (L.live ? "🤖 我聽到：" + L.live + " …（再確認一次）" : "🤖 正在聽你唸了什麼…") : "🤖 第一次使用要下載語音小幫手（約 70 MB），請等一下… " + asrPct + "%");
   showWait(); const tick = setInterval(showWait, 500);
   const ready = await until(asrLoad(), 60000);
   if (!ready) { clearInterval(tick); finishMic({ url, compare: asrReady ? "語音小幫手還在下載（" + asrPct + "%），先自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？好了以後再按 🎤 就會打分數。" : "這台裝置沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); return; }
-  try { const text = await asrRun(a16, 20000); clearInterval(tick); heard = text.replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*/g, " ").trim(); finishMic({ url }); }
-  catch (e) { clearInterval(tick); finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
+  try { const text = await asrRun(a16, 20000); clearInterval(tick); heard = cleanText(text); finishMic({ url }); }
+  catch (e) { clearInterval(tick); if (L.live) { heard = L.live; finishMic({ url }); return; } finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
 }
 async function resample(pcm, from, to) {
   if (from === to) return pcm;

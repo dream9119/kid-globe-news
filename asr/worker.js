@@ -32,15 +32,18 @@ function load() {
   })().catch(err => { loading = null; postMessage({ type: "error", where: "load", message: String(err && err.message || err) }); throw err; });
   return loading;
 }
-self.onmessage = async e => {
+let queue = Promise.resolve(); // one recognition at a time (live preview + final answer share the model)
+self.onmessage = e => {
   const m = e.data || {};
   if (m.type === "load") { load().catch(() => {}); return; }
   if (m.type === "run") {
-    try {
-      await load();
-      const t0 = performance.now();
-      const out = await asr(m.audio, { return_timestamps: false });
-      postMessage({ type: "result", id: m.id, text: (out && out.text || "").trim(), ms: Math.round(performance.now() - t0) });
-    } catch (err) { postMessage({ type: "error", where: "run", id: m.id, message: String(err && err.message || err) }); }
+    queue = queue.then(async () => {
+      try {
+        await load();
+        const t0 = performance.now();
+        const out = await asr(m.audio, { return_timestamps: false });
+        postMessage({ type: "result", id: m.id, text: (out && out.text || "").trim(), ms: Math.round(performance.now() - t0) });
+      } catch (err) { postMessage({ type: "error", where: "run", id: m.id, message: String(err && err.message || err) }); }
+    });
   }
 };
