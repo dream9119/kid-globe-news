@@ -31,4 +31,4 @@ python3 tools/build.py --check  # 檢查內容檔
 ```
 需要 Python 3 和 Google Chrome / Chromium（或 Playwright）來輸出 PDF。
 
-字型 Fredoka、Nunito 採 SIL Open Font License。
+字型 Fredoka、Nunito 採 SIL Open Font License，放在 fonts/（網頁用）和 tools/fonts/（PDF 用），不從 Google 載入。
