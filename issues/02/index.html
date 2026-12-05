@@ -96,6 +96,8 @@ body.nozh .zh, body.nozh .tzh { display: none; }
 .fb:empty { display: none; }
 .fb .heard { color: var(--muted); font-family: var(--f-body); }
 .fb .score { font-weight: 900; }
+.fb .lvl { display: block; height: 8px; width: 0; margin-top: 6px; background: var(--pink); border-radius: 4px; transition: width .08s; }
+.fb .cmp { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 .ok { color: var(--good); text-decoration: underline 3px; text-underline-offset: 4px; }
 .miss { color: var(--bad); text-decoration: underline wavy 2px; text-underline-offset: 4px; }
 
@@ -423,7 +425,7 @@ footer a { color: var(--navy); }
 <b>建議這週這樣分（每次 10–15 分鐘）</b>
 <table><tr><td>週一</td><td>讀「海龜」和「航海家號」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。</td></tr><tr><td>週三</td><td>讀「黑面琵鷺」和「冰上長跑」，把不會的字加進單字本。</td></tr><tr><td>週五</td><td>做練習 1 連連看、練習 2 找單字。</td></tr><tr><td>週日</td><td>做練習 3、4，最後用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。</td></tr></table>
 <details><summary>看解答</summary><p>1. A→3　B→4　C→1　D→2<br>2. turtle（橫的）、egg（直的）、ship（橫的）、bird（直的）、ice（橫的）、cold（橫的）、run（橫的）<br>3. 1. Yes　2. No　3. Yes　4. No</p></details>
-<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。</p></details>
+<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。沒有 Google 語音服務的平板（例如大陸版平板），會自動改用網站內建的語音小幫手：在平板上直接聽，聲音不會傳到網路上；第一次使用要下載約 70 MB，之後就不用再下載。每次跟讀後都可以按「▶ 聽我唸的」聽自己的聲音，和正確的唸法比一比。</p></details>
 <p style="margin-top:12px">進度、星星和單字本會存在這台裝置的瀏覽器裡。<button type="button" class="btn" id="resetAll">重新開始這一期</button></p>
 </div>
 
@@ -555,44 +557,177 @@ function renderBook() {
 $("#bookPlay").onclick = () => { if (st.book.length) say(st.book.map(w => ({ text: sayText(w), id: "" }))); };
 $("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
 
-/* ---------- follow-read (dictation) ---------- */
+/* ---------- follow-read (dictation) ----------
+   Two ways to listen:
+   1. "native": the browser's speech recognition (works on devices with Google's speech service, iPad / iPhone).
+   2. "local":  record here, then recognise on this device with the site's own Whisper model (../../asr/).
+      Used when the browser has no recognition, or its speech service never starts (tablets without Google).
+   If the local model cannot be used, the child can still compare: play the sentence, then their own recording. */
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
+const AC = window.AudioContext || window.webkitAudioContext;
+const CAN_LOCAL = !!(window.Worker && window.WebAssembly && AC && window.OfflineAudioContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+const ASR_URL = "../../asr/worker.js?v=1";
+let micGen = 0, watchdog = null, loc = null;
+let mode = ""; try { mode = localStorage.getItem("kgn-asr") || ""; } catch (e) {}
+if (!SR) mode = "local";
+function setMode(m) { mode = m; try { localStorage.setItem("kgn-asr", m); } catch (e) {} }
 const NUM = { one: "1", seventeen: "17", hundred: "100" };
-function norm(s) { return s.toLowerCase().replace(/[’']/g, "'").split(/[^a-z0-9'-]+/).filter(Boolean).flatMap(t => t.split("-")); }
+function norm(s) { return s.toLowerCase().replace(/[’']/g, "").split(/[^a-z0-9-]+/).filter(Boolean).flatMap(t => t.split("-")); }
 function scoreLine(target, got) {
   const g = norm(got).map(t => NUM[t] || t); const bag = {}; g.forEach(t => bag[t] = (bag[t] || 0) + 1);
+  for (let k = 0; k < g.length - 1; k++) { const j = g[k] + g[k + 1]; bag[j] = (bag[j] || 0) + 1; } // "pup fish" counts as "pupfish"
   if (bag["nineteen"] || bag["seventy"]) bag["1977"] = 1;
   const html = []; let ok = 0, n = 0; const re = /[A-Za-z0-9][A-Za-z0-9'\-]*/g; let m, i = 0;
   const frag = document.createDocumentFragment();
-  while ((m = re.exec(target))) { frag.append(target.slice(i, m.index)); const parts = m[0].toLowerCase().split("-"); const hit = parts.every(p => bag[p] > 0); parts.forEach(p => { if (bag[p] > 0) bag[p]--; });
+  while ((m = re.exec(target))) { frag.append(target.slice(i, m.index)); const parts = m[0].toLowerCase().replace(/[’']/g, "").split("-"); const hit = parts.every(p => bag[p] > 0); parts.forEach(p => { if (bag[p] > 0) bag[p]--; });
     const sp = document.createElement("span"); sp.className = hit ? "ok" : "miss"; sp.textContent = m[0]; frag.append(sp); n++; if (hit) ok++; i = m.index + m[0].length; }
   frag.append(target.slice(i)); return { frag, ok, n };
 }
 function showHeard(li) { const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + ((heard + " " + partial).trim() || "…"); fb.append(h); }
-function finishMic() {
-  if (!active) return; const { li, target, key } = active; active = null; clearTimeout(finTimer);
-  $$(".mic[data-on],#likeMic[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = b.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; });
+function fbMsg(li, msg, level) {
+  const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = msg; fb.append(h);
+  if (level) { const bar = document.createElement("span"); bar.className = "lvl"; fb.append(bar); }
+}
+function micLabel(b) { return b.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; }
+function resetMicBtns() { $$(".mic[data-on],#likeMic[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = micLabel(b); }); }
+let mineAudio = null;
+function compareRow(target, url) { // ▶ the sentence, then ▶ my own voice
+  const row = document.createElement("div"); row.className = "cmp";
+  if (target) { const a = document.createElement("button"); a.type = "button"; a.className = "ic"; a.textContent = "▶ 聽正確的"; a.onclick = () => say([{ text: target, id: "" }]); if (ttsOff) a.hidden = true; row.append(a); }
+  const b = document.createElement("button"); b.type = "button"; b.className = "ic"; b.textContent = "▶ 聽我唸的";
+  b.onclick = () => { stopAll(); if (mineAudio) mineAudio.pause(); mineAudio = new Audio(url); mineAudio.play().catch(() => {}); }; row.append(b);
+  return row;
+}
+function finishMic(extra) {
+  if (!active) return; const { li, target, key } = active; active = null; clearTimeout(finTimer); clearTimeout(watchdog);
+  resetMicBtns();
   const got = heard.trim(); const fb = $(".fb", li); fb.textContent = "";
+  const url = extra && extra.url;
+  if (extra && extra.compare) { // no recognition available: compare by ear
+    const h = document.createElement("div"); h.className = "heard"; h.textContent = extra.compare; fb.append(h);
+    if (url) fb.append(compareRow(target, url));
+    if (key !== "like") award("read-" + key, 1); return;
+  }
   if (!got) { fb.textContent = micErr || "沒有聽到聲音，再試一次，靠近一點說喔。"; return; }
-  if (key === "like") { checkLike(got); return; }
+  if (key === "like") { checkLike(got); if (url) fb.append(compareRow("", url)); return; }
   const r = scoreLine(target, got); const pct = Math.round(100 * r.ok / r.n); const s = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
   const line = document.createElement("div"); line.append(r.frag);
   const sc = document.createElement("div"); sc.className = "score"; sc.textContent = `唸對 ${r.ok} / ${r.n} 個字　${"⭐".repeat(s) || "加油！再試一次"}`;
   const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got;
-  fb.append(line, sc, h); if (s) award("read-" + key, s);
+  fb.append(line, sc, h); if (url) fb.append(compareRow(target, url)); if (s) award("read-" + key, s);
 }
 function startMic(btn, li, target, key) {
-  if (!SR) return;
-  if (active) { try { rec && rec.stop(); } catch (e) {} return; }
-  stopAll(); heard = ""; partial = ""; micErr = ""; active = { li, target, key };
+  if (active) { // second tap = "I'm done"
+    if (loc) stopLocal(); else if (rec && !active.local) { try { rec.stop(); } catch (e) {} }
+    return;
+  }
+  stopAll(); heard = ""; partial = ""; micErr = ""; active = { btn, li, target, key };
   btn.setAttribute("data-on", ""); btn.textContent = "✋ 唸完了";
-  rec = new SR(); rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
-  rec.onresult = e => { let fin = "", part = ""; for (let i = 0; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + " "; else part += r[0].transcript; } heard = fin; partial = part; showHeard(li); };
-  rec.onerror = e => { if (e.error === "not-allowed" || e.error === "service-not-allowed") micErr = "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。"; else if (e.error === "no-speech") micErr = ""; else if (e.error !== "aborted") micErr = "現在沒辦法聽，等一下再試。"; };
-  rec.onend = () => { if (!heard.trim() && partial) heard = partial; finishMic(); };
-  try { rec.start(); } catch (err) { active = null; btn.removeAttribute("data-on"); btn.textContent = btn.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; return; }
-  showHeard(li);
+  if (mode === "local" || !SR) { if (CAN_LOCAL) startLocal(); else { micErr = "這個瀏覽器不支援跟讀。"; finishMic(); } return; }
+  startNative();
 }
+
+/* 1. browser speech recognition, with a watchdog: some tablets accept start() but their speech service never answers */
+function startNative() {
+  const gen = ++micGen; const { li } = active; let alive = false;
+  rec = new SR(); rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+  rec.onaudiostart = () => { alive = true; };
+  rec.onresult = e => { if (gen !== micGen) return; alive = true; let fin = "", part = ""; for (let i = 0; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + " "; else part += r[0].transcript; } heard = fin; partial = part; showHeard(li); };
+  rec.onerror = e => {
+    if (gen !== micGen) return;
+    if (e.error === "not-allowed") micErr = "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。";
+    else if (["network", "service-not-allowed", "language-not-supported"].includes(e.error) && CAN_LOCAL) { toLocal(); return; }
+    else if (e.error === "no-speech") micErr = "";
+    else if (e.error !== "aborted") micErr = "現在沒辦法聽，等一下再試。";
+  };
+  rec.onend = () => { if (gen !== micGen) return; if (!heard.trim() && partial) heard = partial; finishMic(); };
+  try { rec.start(); } catch (err) { if (CAN_LOCAL) { toLocal(); return; } active = null; resetMicBtns(); return; }
+  showHeard(li);
+  clearTimeout(watchdog); watchdog = setTimeout(() => { if (gen === micGen && active && !alive && CAN_LOCAL) toLocal(); }, 3000);
+}
+function toLocal() { // the browser's speech service does not work here: use the site's own recogniser from now on
+  micGen++; clearTimeout(watchdog); const r = rec; rec = null; try { r && r.abort(); } catch (e) {}
+  setMode("local"); toast("改用網站內建的語音小幫手");
+  if (active) startLocal();
+}
+
+/* 2. record here, recognise with the site's own Whisper model */
+let asrW = null, asrReady = null, asrPct = 0, asrIds = 0; const asrWait = {};
+function asrLoad() {
+  if (asrReady) return asrReady;
+  asrReady = new Promise((res, rej) => {
+    try { asrW = new Worker(ASR_URL, { type: "module" }); } catch (e) { rej(e); return; }
+    asrW.onerror = e => rej(new Error("worker " + (e.message || "")));
+    asrW.onmessage = e => { const m = e.data || {};
+      if (m.type === "progress") asrPct = m.total ? Math.min(99, Math.round(100 * m.loaded / m.total)) : asrPct;
+      else if (m.type === "ready") { asrPct = 100; res(); }
+      else if (m.type === "error" && m.where === "load") rej(new Error(m.message));
+      else if ((m.type === "result" || m.type === "error") && asrWait[m.id]) { const w = asrWait[m.id]; delete asrWait[m.id]; m.type === "result" ? w.res(m.text) : w.rej(new Error(m.message)); } };
+    asrW.postMessage({ type: "load" });
+  });
+  asrReady.catch(() => { asrReady = null; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; }); // allow another try later
+  return asrReady;
+}
+function asrRun(audio, ms) {
+  return new Promise((res, rej) => { const id = ++asrIds; asrWait[id] = { res, rej }; asrW.postMessage({ type: "run", id, audio }, [audio.buffer]);
+    setTimeout(() => { if (asrWait[id]) { delete asrWait[id]; rej(new Error("timeout")); } }, ms); });
+}
+function until(p, ms) { return Promise.race([p.then(() => true, () => false), new Promise(r => setTimeout(() => r(false), ms))]); }
+function startLocal() {
+  const gen = ++micGen; const { li } = active;
+  asrLoad().catch(() => {});
+  fbMsg(li, "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）", true);
+  navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
+    if (gen !== micGen || !active) { stream.getTracks().forEach(t => t.stop()); return; }
+    const ctx = new AC(); const src = ctx.createMediaStreamSource(stream); const proc = ctx.createScriptProcessor(4096, 1, 1);
+    const L = { gen, stream, ctx, proc, chunks: [], spoke: 0, quiet: 0, t: 0 }; loc = L;
+    proc.onaudioprocess = e => {
+      if (loc !== L) return;
+      const d = e.inputBuffer.getChannelData(0); L.chunks.push(new Float32Array(d));
+      let s = 0; for (let i = 0; i < d.length; i++) s += d[i] * d[i]; const rms = Math.sqrt(s / d.length); const dt = d.length / ctx.sampleRate; L.t += dt;
+      const bar = $(".fb .lvl", li); if (bar) bar.style.width = Math.min(100, Math.round(rms * 900)) + "%";
+      if (rms > 0.015) { L.spoke += dt; L.quiet = 0; } else if (L.spoke > 0.2) L.quiet += dt;
+      if ((L.spoke > 0.2 && L.quiet > 1.4) || L.t > 15 || (L.spoke < 0.2 && L.t > 7)) stopLocal();
+    };
+    src.connect(proc); proc.connect(ctx.destination);
+    if (ctx.state === "suspended") ctx.resume().catch(() => {});
+  }).catch(err => {
+    if (gen !== micGen) return;
+    micErr = err && (err.name === "NotAllowedError" || err.name === "SecurityError") ? "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。" : "打不開麥克風，等一下再試。";
+    finishMic();
+  });
+}
+async function stopLocal() {
+  const L = loc; if (!L) return; loc = null;
+  try { L.proc.disconnect(); } catch (e) {} L.stream.getTracks().forEach(t => t.stop()); const rate = L.ctx.sampleRate; L.ctx.close().catch(() => {});
+  if (!active || L.gen !== micGen) return; const { li } = active;
+  let len = 0; L.chunks.forEach(c => len += c.length); const pcm = new Float32Array(len); let o = 0; L.chunks.forEach(c => { pcm.set(c, o); o += c.length; });
+  let a16; try { a16 = await resample(pcm, rate, 16000); } catch (e) { a16 = null; }
+  if (!a16) { micErr = "錄音失敗，再試一次。"; finishMic(); return; }
+  const url = URL.createObjectURL(wav(a16, 16000));
+  if (L.spoke < 0.2) { heard = ""; finishMic({ url }); return; }
+  const showWait = () => fbMsg(li, asrPct >= 100 ? "🤖 正在聽你唸了什麼…" : "🤖 第一次使用要下載語音小幫手（約 70 MB），請等一下… " + asrPct + "%");
+  showWait(); const tick = setInterval(showWait, 500);
+  const ready = await until(asrLoad(), 60000);
+  if (!ready) { clearInterval(tick); finishMic({ url, compare: asrReady ? "語音小幫手還在下載（" + asrPct + "%），先自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？好了以後再按 🎤 就會打分數。" : "這台裝置沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); return; }
+  try { const text = await asrRun(a16, 20000); clearInterval(tick); heard = text.replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*/g, " ").trim(); finishMic({ url }); }
+  catch (e) { clearInterval(tick); finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
+}
+async function resample(pcm, from, to) {
+  if (from === to) return pcm;
+  const n = Math.max(1, Math.ceil(pcm.length * to / from)); const off = new OfflineAudioContext(1, n, to);
+  const b = off.createBuffer(1, pcm.length, from); b.copyToChannel(pcm, 0);
+  const s = off.createBufferSource(); s.buffer = b; s.connect(off.destination); s.start();
+  return (await off.startRendering()).getChannelData(0).slice();
+}
+function wav(f, rate) {
+  const buf = new ArrayBuffer(44 + f.length * 2); const v = new DataView(buf); const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  w(0, "RIFF"); v.setUint32(4, 36 + f.length * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, f.length * 2, true);
+  for (let i = 0; i < f.length; i++) { const x = Math.max(-1, Math.min(1, f[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true); }
+  return new Blob([buf], { type: "audio/wav" });
+}
+if (mode === "local" && CAN_LOCAL) (window.requestIdleCallback || setTimeout)(() => asrLoad().catch(() => {}), 1500);
 $$(".mic").forEach(b => b.addEventListener("click", () => startMic(b, b.closest(".sent"), b.dataset.target, b.dataset.id)));
 
 /* ---------- activity 1: match ---------- */
@@ -668,6 +803,6 @@ if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navi
 /* ---------- device support ---------- */
 if (!synth) hideSound("這個瀏覽器不能播放發音，請換 Chrome、Edge 或 Safari 開啟。");
 else { synth.getVoices(); try { synth.addEventListener("voiceschanged", () => {}); } catch (e) {} }
-if (!SR) { $$(".mic,#likeMic").forEach(b => b.hidden = true); $("#micNote").hidden = false; }
+if (!SR && !CAN_LOCAL) { $$(".mic,#likeMic").forEach(b => b.hidden = true); $("#micNote").hidden = false; }
 </script>
 </body></html>
