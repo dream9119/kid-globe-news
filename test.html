@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跟讀檢測 · Kid Globe News</title>
+<meta name="robots" content="noindex">
+<style>
+:root { --paper:#fbf8f0; --card:#fff; --ink:#1f2d3d; --muted:#5a6678; --line:#e4dccb; --navy:#1d3b6a; --ok:#2f9a57; --bad:#c8434f; --warn:#b7791f; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.5 "Noto Sans CJK TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif; padding:16px max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left)); }
+.wrap { max-width:760px; margin:0 auto; }
+h1 { color:var(--navy); font-size:24px; margin:8px 0 4px; }
+.card { background:var(--card); border:1.5px solid var(--line); border-radius:14px; padding:14px 16px; margin-top:14px; }
+.card h2 { margin:0 0 8px; font-size:18px; color:var(--navy); }
+button { font:inherit; font-weight:800; border:0; background:var(--navy); color:#fff; border-radius:999px; padding:8px 16px; margin:4px 6px 4px 0; cursor:pointer; }
+button:disabled { opacity:.5; }
+table { border-collapse:collapse; width:100%; font-size:14px; }
+td { border-top:1px solid var(--line); padding:6px 4px; vertical-align:top; word-break:break-word; }
+td:first-child { width:42%; color:var(--muted); }
+.ok { color:var(--ok); font-weight:800; } .bad { color:var(--bad); font-weight:800; } .warn { color:var(--warn); font-weight:800; }
+.meter { height:16px; background:#eee; border-radius:8px; overflow:hidden; margin:8px 0; }
+.meter i { display:block; height:100%; width:0; background:var(--ok); transition:width .08s; }
+pre { background:#f3f1ea; border-radius:10px; padding:10px; font-size:13px; white-space:pre-wrap; word-break:break-word; max-height:320px; overflow:auto; margin:8px 0 0; }
+.hint { color:var(--muted); font-size:14px; }
+</style></head><body><div class="wrap">
+<h1>🎤 跟讀檢測</h1>
+<p class="hint">照順序按 1、2、3，每一步都說一句英文，例如「I like the fish」。做完後把整頁截圖傳給 Claude。</p>
+
+<div class="card"><h2>裝置資訊</h2><table id="info"></table></div>
+
+<div class="card"><h2>1. 麥克風有沒有收到聲音</h2>
+<button id="micBtn">開始測麥克風（5 秒）</button>
+<div class="meter"><i id="lvl"></i></div><div id="micRes" class="hint">按下後說話，綠色條會跳動。</div></div>
+
+<div class="card"><h2>2. 語音辨識（跟讀用的功能）</h2>
+<button id="srBtn">開始辨識，說一句英文</button>
+<div id="srRes" class="hint">還沒測試。</div><pre id="srLog"></pre></div>
+
+<div class="card"><h2>3. 錄音再播放</h2>
+<button id="recBtn">錄 4 秒</button><button id="playBtn" disabled>▶ 播放錄音</button>
+<div id="recRes" class="hint">還沒測試。</div></div>
+
+<div class="card"><h2>結果摘要</h2><pre id="sum">做完上面三步後，這裡會整理結果。</pre>
+<button id="copyBtn">複製結果文字</button></div>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const R = {};
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+function row(k, v, cls) { const tr = document.createElement("tr"); const a = document.createElement("td"); a.textContent = k; const b = document.createElement("td"); b.textContent = v; if (cls) b.className = cls; tr.append(a, b); $("info").append(tr); }
+function summary() {
+  const lines = Object.entries(R).map(([k, v]) => k + "：" + v);
+  $("sum").textContent = lines.join("\n");
+}
+(async () => {
+  const ua = navigator.userAgent; R["瀏覽器"] = ua;
+  row("瀏覽器 (User Agent)", ua);
+  row("從桌面 App 打開", (matchMedia("(display-mode: standalone)").matches ? "是" : "否"));
+  const sec = window.isSecureContext; row("安全連線 (https)", sec ? "是" : "否", sec ? "ok" : "bad"); R["https"] = sec;
+  row("語音辨識 API", SR ? "有" : "沒有", SR ? "ok" : "bad"); R["語音辨識API"] = SR ? "有" : "沒有";
+  row("錄音 API (MediaRecorder)", "MediaRecorder" in window ? "有" : "沒有", "MediaRecorder" in window ? "ok" : "bad");
+  row("麥克風 API (getUserMedia)", navigator.mediaDevices && navigator.mediaDevices.getUserMedia ? "有" : "沒有");
+  try { const p = await navigator.permissions.query({ name: "microphone" }); row("麥克風權限", p.state, p.state === "granted" ? "ok" : p.state === "denied" ? "bad" : "warn"); R["麥克風權限"] = p.state; } catch (e) { row("麥克風權限", "無法查詢"); }
+  const voices = () => (window.speechSynthesis ? speechSynthesis.getVoices() : []);
+  setTimeout(() => { const v = voices(); const en = v.filter(x => /^en/i.test(x.lang)); row("朗讀語音", v.length + " 種，英文 " + en.length + " 種", en.length ? "ok" : "warn"); R["英文朗讀語音"] = en.length; summary(); }, 800);
+  summary();
+})();
+
+/* 1. mic level */
+$("micBtn").onclick = async () => {
+  $("micBtn").disabled = true; $("micRes").textContent = "請說話…";
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const ac = new (window.AudioContext || window.webkitAudioContext)(); const src = ac.createMediaStreamSource(s); const an = ac.createAnalyser(); an.fftSize = 512; src.connect(an);
+    const buf = new Uint8Array(an.fftSize); let peak = 0; const t0 = Date.now();
+    (function tick() { an.getByteTimeDomainData(buf); let m = 0; for (const x of buf) m = Math.max(m, Math.abs(x - 128)); peak = Math.max(peak, m); $("lvl").style.width = Math.min(100, m / 1.28) + "%";
+      if (Date.now() - t0 < 5000) requestAnimationFrame(tick); else { s.getTracks().forEach(t => t.stop()); ac.close();
+        const ok = peak > 12; $("micRes").textContent = ok ? "✅ 麥克風有收到聲音（最大音量 " + peak + "）" : "❌ 幾乎沒收到聲音（最大音量 " + peak + "）"; $("micRes").className = ok ? "ok" : "bad"; R["麥克風音量"] = peak + (ok ? "（正常）" : "（太小或沒收到）"); $("micBtn").disabled = false; summary(); } })();
+  } catch (e) { $("micRes").textContent = "❌ 打不開麥克風：" + e.name + " " + e.message; $("micRes").className = "bad"; R["麥克風"] = "錯誤 " + e.name; $("micBtn").disabled = false; summary(); }
+};
+
+/* 2. speech recognition */
+$("srBtn").onclick = () => {
+  const log = $("srLog"); log.textContent = ""; const t0 = Date.now();
+  const L = m => { log.textContent += ((Date.now() - t0) / 1000).toFixed(1) + "s  " + m + "\n"; };
+  if (!SR) { $("srRes").textContent = "❌ 這個瀏覽器沒有語音辨識功能"; $("srRes").className = "bad"; R["語音辨識"] = "沒有 API"; summary(); return; }
+  let rec; try { rec = new SR(); } catch (e) { L("建立失敗 " + e.message); return; }
+  rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false;
+  let got = "", err = "";
+  ["start", "audiostart", "soundstart", "speechstart", "speechend", "soundend", "audioend", "nomatch"].forEach(ev => rec.addEventListener(ev, () => L(ev)));
+  rec.onresult = e => { let t = ""; for (const r of e.results) t += r[0].transcript; got = t; L("result: " + t); };
+  rec.onerror = e => { err = e.error + (e.message ? " " + e.message : ""); L("error: " + err); };
+  rec.onend = () => { L("end"); $("srBtn").disabled = false;
+    if (got) { $("srRes").textContent = "✅ 辨識成功：「" + got + "」"; $("srRes").className = "ok"; R["語音辨識"] = "成功：" + got; }
+    else { $("srRes").textContent = "❌ 沒有辨識結果" + (err ? "，錯誤：" + err : ""); $("srRes").className = "bad"; R["語音辨識"] = "失敗 " + (err || "沒有結果"); }
+    R["辨識過程"] = log.textContent.trim().split("\n").join(" | "); summary(); };
+  $("srBtn").disabled = true; $("srRes").textContent = "請說一句英文…"; $("srRes").className = "hint";
+  try { rec.start(); L("start() 已呼叫"); } catch (e) { L("start 失敗 " + e.message); $("srBtn").disabled = false; }
+  setTimeout(() => { try { rec.stop(); } catch (e) {} }, 9000);
+};
+
+/* 3. record + playback */
+let blobUrl = null;
+$("recBtn").onclick = async () => {
+  if (!("MediaRecorder" in window)) { $("recRes").textContent = "❌ 不支援錄音"; R["錄音"] = "不支援"; summary(); return; }
+  try {
+    const s = await navigator.mediaDevices.getUserMedia({ audio: true }); const mr = new MediaRecorder(s); const parts = [];
+    mr.ondataavailable = e => e.data.size && parts.push(e.data);
+    mr.onstop = () => { s.getTracks().forEach(t => t.stop()); const b = new Blob(parts, { type: mr.mimeType || "audio/webm" }); if (blobUrl) URL.revokeObjectURL(blobUrl); blobUrl = URL.createObjectURL(b);
+      $("recRes").textContent = "✅ 錄好了（" + Math.round(b.size / 1024) + " KB，" + (mr.mimeType || "預設格式") + "），按播放聽聽看。"; $("recRes").className = "ok"; $("playBtn").disabled = false; $("recBtn").disabled = false; R["錄音"] = "成功 " + Math.round(b.size / 1024) + "KB " + (mr.mimeType || ""); summary(); };
+    mr.start(); $("recBtn").disabled = true; $("recRes").textContent = "錄音中，請說話…"; setTimeout(() => mr.stop(), 4000);
+  } catch (e) { $("recRes").textContent = "❌ 錄音失敗：" + e.name; $("recRes").className = "bad"; R["錄音"] = "失敗 " + e.name; summary(); }
+};
+$("playBtn").onclick = () => { if (blobUrl) new Audio(blobUrl).play().catch(e => { $("recRes").textContent = "播放失敗：" + e.name; }); };
+$("copyBtn").onclick = () => { const t = $("sum").textContent; (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(() => { $("copyBtn").textContent = "已複製"; }).catch(() => { const r = document.createRange(); r.selectNodeContents($("sum")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }); };
+</script>
+</body></html>
