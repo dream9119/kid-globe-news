@@ -1,0 +1,869 @@
+{
+ "number": 4,
+ "dates": "Dec 7 – Dec 13, 2026",
+ "published": "2026-12-07",
+ "stories": [
+  {
+   "id": "giraffe",
+   "tag": "ANIMALS",
+   "tagzh": "動物",
+   "color": "#2f9a57",
+   "title": "A Tall Baby Giraffe!",
+   "titlezh": "好高的長頸鹿寶寶！",
+   "source_name": "WFTV 9 News",
+   "source_url": "https://www.wftv.com/news/local/brevard-zoo-welcomes-second-baby-giraffe-2026/VS4CTPOILNBTDOBXITNYJNDXMU/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A mother giraffe and her tall baby giraffe at a zoo\"><defs><linearGradient id=\"sky04g\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#bfe4f7\"/><stop offset=\"1\" stop-color=\"#eaf6ee\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#sky04g)\"/><circle cx=\"26\" cy=\"22\" r=\"11\" fill=\"#ffd45c\"/>\n<g fill=\"#fff\" opacity=\".9\"><ellipse cx=\"80\" cy=\"18\" rx=\"14\" ry=\"5\"/><ellipse cx=\"90\" cy=\"15\" rx=\"9\" ry=\"5\"/><ellipse cx=\"158\" cy=\"26\" rx=\"12\" ry=\"4\"/></g>\n<path d=\"M0 88 Q50 78 100 86 T200 82 V120 H0Z\" fill=\"#a8d27a\"/><path d=\"M0 98 Q60 90 120 98 T200 96 V120 H0Z\" fill=\"#8cc263\"/>\n<g fill=\"#6b9a3c\"><circle cx=\"176\" cy=\"60\" r=\"14\"/><circle cx=\"190\" cy=\"66\" r=\"10\"/><circle cx=\"164\" cy=\"68\" r=\"9\"/></g><rect x=\"174\" y=\"70\" width=\"5\" height=\"18\" fill=\"#8a5a36\"/>\n<g transform=\"translate(70 0)\"><rect x=\"-14\" y=\"66\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#e6a94a\"/><rect x=\"-4\" y=\"66\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#e6a94a\"/><rect x=\"10\" y=\"66\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#e6a94a\"/><rect x=\"20\" y=\"66\" width=\"5\" height=\"32\" rx=\"2\" fill=\"#e6a94a\"/>\n<ellipse cx=\"5\" cy=\"62\" rx=\"22\" ry=\"11\" fill=\"#f2bb5a\"/><path d=\"M14 58 L26 18 L34 20 L26 60Z\" fill=\"#f2bb5a\"/><ellipse cx=\"34\" cy=\"16\" rx=\"11\" ry=\"6\" fill=\"#f2bb5a\" transform=\"rotate(-12 34 16)\"/>\n<rect x=\"28\" y=\"4\" width=\"2\" height=\"7\" fill=\"#b9772f\"/><rect x=\"33\" y=\"3\" width=\"2\" height=\"7\" fill=\"#b9772f\"/><circle cx=\"29\" cy=\"4\" r=\"2\" fill=\"#b9772f\"/><circle cx=\"34\" cy=\"3\" r=\"2\" fill=\"#b9772f\"/><circle cx=\"36\" cy=\"14\" r=\"1.4\" fill=\"#222\"/>\n<g fill=\"#c47a2c\"><circle cx=\"-4\" cy=\"58\" r=\"3.5\"/><circle cx=\"8\" cy=\"64\" r=\"3\"/><circle cx=\"16\" cy=\"56\" r=\"3\"/><circle cx=\"-10\" cy=\"66\" r=\"2.5\"/><circle cx=\"24\" cy=\"40\" r=\"2.4\"/><circle cx=\"21\" cy=\"50\" r=\"2\"/><circle cx=\"27\" cy=\"30\" r=\"2\"/></g></g>\n<g transform=\"translate(118 30)\"><rect x=\"-9\" y=\"52\" width=\"3.6\" height=\"22\" rx=\"1.6\" fill=\"#e6a94a\"/><rect x=\"-2\" y=\"52\" width=\"3.6\" height=\"22\" rx=\"1.6\" fill=\"#e6a94a\"/><rect x=\"7\" y=\"52\" width=\"3.6\" height=\"22\" rx=\"1.6\" fill=\"#e6a94a\"/><rect x=\"13\" y=\"52\" width=\"3.6\" height=\"22\" rx=\"1.6\" fill=\"#e6a94a\"/>\n<ellipse cx=\"4\" cy=\"50\" rx=\"14\" ry=\"7.5\" fill=\"#f6c873\"/><path d=\"M10 47 L17 20 L22 21 L17 49Z\" fill=\"#f6c873\"/><ellipse cx=\"22\" cy=\"18\" rx=\"8\" ry=\"4.6\" fill=\"#f6c873\" transform=\"rotate(-12 22 18)\"/>\n<rect x=\"17\" y=\"9\" width=\"1.6\" height=\"5\" fill=\"#b9772f\"/><rect x=\"21\" y=\"8\" width=\"1.6\" height=\"5\" fill=\"#b9772f\"/><circle cx=\"23.5\" cy=\"16.5\" r=\"1.1\" fill=\"#222\"/>\n<g fill=\"#d28a3a\"><circle cx=\"-2\" cy=\"48\" r=\"2.4\"/><circle cx=\"6\" cy=\"52\" r=\"2\"/><circle cx=\"12\" cy=\"46\" r=\"2\"/><circle cx=\"16\" cy=\"34\" r=\"1.6\"/></g></g>\n<g fill=\"#ff8fa3\"><path d=\"M150 40 q-4 -6 0 -8 q4 2 0 8z\"/><path d=\"M150 40 q4 -6 8 -3 q-2 4 -8 3z\"/></g>\n</svg>",
+   "sents": [
+    [
+     "A baby giraffe was born at a zoo in Florida.",
+     "一隻長頸鹿寶寶在美國佛州的動物園出生了。"
+    ],
+    [
+     "She is almost six feet tall!",
+     "她差不多有六英尺高（大約 180 公分）！"
+    ],
+    [
+     "She stood up about one hour after she was born.",
+     "她出生後大約一個小時就站起來了。"
+    ],
+    [
+     "Now she is learning to drink milk from her mom.",
+     "現在她正在學喝媽媽的奶。"
+    ]
+   ]
+  },
+  {
+   "id": "mercury",
+   "tag": "SPACE",
+   "tagzh": "太空",
+   "color": "#5b47b0",
+   "title": "Hello, Mercury!",
+   "titlezh": "哈囉，水星！",
+   "source_name": "Behind The Black",
+   "source_url": "https://behindtheblack.com/behind-the-black/points-of-information/esa-confirms-bepicolombos-two-orbiters-will-separate-on-december-9th-as-scheduled/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A spaceship near Mercury splitting into two spaceships\"><defs><radialGradient id=\"sun04\" cx=\"0\" cy=\".5\" r=\"1\"><stop offset=\"0\" stop-color=\"#fff2a8\"/><stop offset=\".5\" stop-color=\"#ffc94a\"/><stop offset=\"1\" stop-color=\"#ff9c3a\"/></radialGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"#141d48\"/>\n<g fill=\"#fff\"><circle cx=\"70\" cy=\"12\" r=\"1\"/><circle cx=\"100\" cy=\"30\" r=\".8\"/><circle cx=\"160\" cy=\"10\" r=\"1.1\"/><circle cx=\"186\" cy=\"40\" r=\".8\"/><circle cx=\"124\" cy=\"108\" r=\"1\"/><circle cx=\"84\" cy=\"96\" r=\".7\"/><circle cx=\"190\" cy=\"104\" r=\"1\"/><circle cx=\"58\" cy=\"60\" r=\".7\"/><circle cx=\"140\" cy=\"62\" r=\".6\"/></g>\n<circle cx=\"-20\" cy=\"60\" r=\"52\" fill=\"url(#sun04)\"/>\n<circle cx=\"88\" cy=\"70\" r=\"28\" fill=\"#a9a2a0\"/><path d=\"M60 70 A28 28 0 0 0 116 70 A28 20 0 0 1 60 70Z\" fill=\"#8e8784\" opacity=\".5\"/>\n<g fill=\"#8a8380\"><circle cx=\"78\" cy=\"58\" r=\"5\"/><circle cx=\"96\" cy=\"80\" r=\"6\"/><circle cx=\"100\" cy=\"60\" r=\"3\"/><circle cx=\"76\" cy=\"84\" r=\"3.5\"/><circle cx=\"90\" cy=\"48\" r=\"2.4\"/></g>\n<ellipse cx=\"88\" cy=\"70\" rx=\"46\" ry=\"12\" fill=\"none\" stroke=\"#9fd0ff\" stroke-width=\"1\" stroke-dasharray=\"3 3\" opacity=\".7\"/>\n<g transform=\"translate(150 44) rotate(-12)\"><rect x=\"-6\" y=\"-5\" width=\"12\" height=\"10\" rx=\"1.5\" fill=\"#d4a94a\"/><rect x=\"-24\" y=\"-3\" width=\"16\" height=\"6\" fill=\"#4a72c8\" stroke=\"#9fb8ef\" stroke-width=\".6\"/><rect x=\"8\" y=\"-3\" width=\"10\" height=\"6\" fill=\"#4a72c8\" stroke=\"#9fb8ef\" stroke-width=\".6\"/></g>\n<g transform=\"translate(166 80) rotate(10)\"><path d=\"M0 -8 L8 -4 L8 4 L0 8 L-8 4 L-8 -4Z\" fill=\"#e9ecf4\" stroke=\"#9aa3b8\"/><circle cx=\"0\" cy=\"0\" r=\"2.6\" fill=\"#ff7a59\"/></g>\n<path d=\"M152 54 Q160 64 162 70\" stroke=\"#ffd45c\" stroke-width=\"1.4\" stroke-dasharray=\"2 3\" fill=\"none\"/>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-size=\"8\" font-weight=\"700\" fill=\"#ffd45c\"><text x=\"128\" y=\"26\">1</text><text x=\"182\" y=\"80\">2</text></g>\n</svg>",
+   "sents": [
+    [
+     "Mercury is the planet closest to the Sun.",
+     "水星是離太陽最近的行星。"
+    ],
+    [
+     "A spaceship flew for eight years to get there.",
+     "一艘太空船飛了八年才到那裡。"
+    ],
+    [
+     "Now it goes around Mercury.",
+     "現在它繞著水星轉。"
+    ],
+    [
+     "On Dec. 9, it will split into two spaceships!",
+     "12 月 9 日，它會分開，變成兩艘太空船！"
+    ]
+   ]
+  },
+  {
+   "id": "tree",
+   "tag": "TAIWAN",
+   "tagzh": "台灣",
+   "color": "#d4602a",
+   "title": "A Very Old Tree!",
+   "titlezh": "好老好老的大樹！",
+   "source_name": "Focus Taiwan 中央社",
+   "source_url": "https://focustaiwan.tw/photos/20261205ENP0001m",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A very big old tree at a school with children in front of it\"><rect width=\"200\" height=\"120\" fill=\"#cdeaf6\"/>\n<circle cx=\"178\" cy=\"18\" r=\"10\" fill=\"#ffd45c\"/>\n<rect x=\"132\" y=\"50\" width=\"62\" height=\"44\" fill=\"#f4e1c1\"/><path d=\"M128 52 L163 34 L198 52Z\" fill=\"#d4602a\"/>\n<g fill=\"#7fb5c9\"><rect x=\"138\" y=\"58\" width=\"10\" height=\"9\" rx=\"1\"/><rect x=\"156\" y=\"58\" width=\"10\" height=\"9\" rx=\"1\"/><rect x=\"174\" y=\"58\" width=\"10\" height=\"9\" rx=\"1\"/><rect x=\"138\" y=\"74\" width=\"10\" height=\"9\" rx=\"1\"/><rect x=\"174\" y=\"74\" width=\"10\" height=\"9\" rx=\"1\"/></g><rect x=\"157\" y=\"74\" width=\"9\" height=\"20\" fill=\"#a0603a\"/>\n<rect x=\"0\" y=\"92\" width=\"200\" height=\"28\" fill=\"#8cc263\"/><path d=\"M0 92 Q100 86 200 92 V96 H0Z\" fill=\"#a8d27a\"/>\n<path d=\"M66 94 Q62 72 56 60 L64 58 Q70 70 72 60 L78 60 Q76 72 82 58 L90 60 Q82 74 84 94Z\" fill=\"#8a5a36\"/>\n<g fill=\"#4f8a3c\"><ellipse cx=\"72\" cy=\"40\" rx=\"66\" ry=\"20\"/></g><g fill=\"#6aa955\"><ellipse cx=\"44\" cy=\"34\" rx=\"30\" ry=\"14\"/><ellipse cx=\"96\" cy=\"32\" rx=\"32\" ry=\"14\"/><ellipse cx=\"72\" cy=\"26\" rx=\"28\" ry=\"12\"/></g>\n<g fill=\"#ff9fb3\" opacity=\".9\"><circle cx=\"40\" cy=\"30\" r=\"1.8\"/><circle cx=\"60\" cy=\"22\" r=\"1.8\"/><circle cx=\"88\" cy=\"26\" r=\"1.8\"/><circle cx=\"110\" cy=\"34\" r=\"1.8\"/><circle cx=\"26\" cy=\"40\" r=\"1.6\"/><circle cx=\"76\" cy=\"40\" r=\"1.6\"/><circle cx=\"122\" cy=\"42\" r=\"1.6\"/></g>\n<g transform=\"translate(0 0)\"><g fill=\"#ffd3a8\"><circle cx=\"30\" cy=\"96\" r=\"3.2\"/><circle cx=\"42\" cy=\"97\" r=\"3.2\"/><circle cx=\"100\" cy=\"96\" r=\"3.2\"/><circle cx=\"112\" cy=\"97\" r=\"3.2\"/><circle cx=\"124\" cy=\"96\" r=\"3.2\"/></g>\n<rect x=\"27\" y=\"100\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#ff7a59\"/><rect x=\"39\" y=\"101\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#4aa8ff\"/><rect x=\"97\" y=\"100\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#ffc94a\"/><rect x=\"109\" y=\"101\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#5b47b0\"/><rect x=\"121\" y=\"100\" width=\"6\" height=\"9\" rx=\"2\" fill=\"#2f9a57\"/>\n<g fill=\"#3a2a1e\"><path d=\"M26.8 95 a3.2 3.2 0 0 1 6.4 0 z\"/><path d=\"M38.8 96 a3.2 3.2 0 0 1 6.4 0 z\"/><path d=\"M96.8 95 a3.2 3.2 0 0 1 6.4 0 z\"/><path d=\"M108.8 96 a3.2 3.2 0 0 1 6.4 0 z\"/><path d=\"M120.8 95 a3.2 3.2 0 0 1 6.4 0 z\"/></g></g>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#d4602a\"><text x=\"60\" y=\"116\">130 years!</text></g>\n</svg>",
+   "sents": [
+    [
+     "A big tree grows at a school in Kaohsiung.",
+     "高雄有一所學校裡長著一棵大樹。"
+    ],
+    [
+     "It is about 130 years old!",
+     "它大約 130 歲了！"
+    ],
+    [
+     "Now it is a protected tree.",
+     "現在它是一棵受保護的老樹。"
+    ],
+    [
+     "Students took a big photo in front of it.",
+     "學生們在樹的前面拍了一張大合照。"
+    ]
+   ]
+  },
+  {
+   "id": "bridge",
+   "tag": "WORLD",
+   "tagzh": "世界",
+   "color": "#b5487e",
+   "title": "A Bridge for Animals!",
+   "titlezh": "動物專用的橋！",
+   "source_name": "KTLA 5",
+   "source_url": "https://ktla.com/news/california/wallis-annenberg-wildlife-crossing-opens-2/amp/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Animals walking on a green bridge over a busy road with cars\"><defs><linearGradient id=\"sky04b\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#ffd9a8\"/><stop offset=\"1\" stop-color=\"#fdf0d8\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#sky04b)\"/><circle cx=\"168\" cy=\"20\" r=\"11\" fill=\"#ffb347\"/>\n<path d=\"M0 60 Q30 30 70 46 T140 40 T200 50 V90 H0Z\" fill=\"#c9b37a\"/><path d=\"M0 70 Q40 52 90 62 T200 60 V90 H0Z\" fill=\"#a9a463\"/>\n<rect x=\"0\" y=\"88\" width=\"200\" height=\"32\" fill=\"#5c6270\"/><g stroke=\"#fff\" stroke-width=\"1.4\" stroke-dasharray=\"8 6\"><line x1=\"0\" y1=\"98\" x2=\"200\" y2=\"98\"/><line x1=\"0\" y1=\"110\" x2=\"200\" y2=\"110\"/></g>\n<g><rect x=\"14\" y=\"90\" width=\"18\" height=\"7\" rx=\"2.5\" fill=\"#ff7a59\"/><circle cx=\"18\" cy=\"97\" r=\"2\" fill=\"#222\"/><circle cx=\"28\" cy=\"97\" r=\"2\" fill=\"#222\"/>\n<rect x=\"150\" y=\"101\" width=\"18\" height=\"7\" rx=\"2.5\" fill=\"#4aa8ff\"/><circle cx=\"154\" cy=\"108\" r=\"2\" fill=\"#222\"/><circle cx=\"164\" cy=\"108\" r=\"2\" fill=\"#222\"/>\n<rect x=\"104\" y=\"112\" width=\"18\" height=\"7\" rx=\"2.5\" fill=\"#ffc94a\"/><circle cx=\"108\" cy=\"119\" r=\"1.6\" fill=\"#222\"/><circle cx=\"118\" cy=\"119\" r=\"1.6\" fill=\"#222\"/></g>\n<path d=\"M44 92 L44 64 L156 64 L156 92 L146 92 Q100 72 54 92Z\" fill=\"#b8aa8e\"/>\n<path d=\"M38 66 Q100 56 162 66 L162 70 Q100 62 38 70Z\" fill=\"#6aa955\"/>\n<g fill=\"#4f8a3c\"><circle cx=\"50\" cy=\"60\" r=\"7\"/><circle cx=\"62\" cy=\"57\" r=\"5\"/><circle cx=\"140\" cy=\"57\" r=\"6\"/><circle cx=\"152\" cy=\"60\" r=\"7\"/><circle cx=\"128\" cy=\"58\" r=\"4\"/></g>\n<g transform=\"translate(84 52)\"><ellipse cx=\"0\" cy=\"0\" rx=\"11\" ry=\"4.6\" fill=\"#d9a35b\"/><circle cx=\"12\" cy=\"-4\" r=\"4.4\" fill=\"#d9a35b\"/><path d=\"M10 -8 l1.5 -3 l2 3z M14 -8 l1.5 -3 l1.6 3.2z\" fill=\"#c48a44\"/><circle cx=\"13.6\" cy=\"-4.6\" r=\".8\" fill=\"#222\"/>\n<rect x=\"-9\" y=\"2\" width=\"2.6\" height=\"7\" fill=\"#d9a35b\"/><rect x=\"-3\" y=\"2\" width=\"2.6\" height=\"7\" fill=\"#d9a35b\"/><rect x=\"4\" y=\"2\" width=\"2.6\" height=\"7\" fill=\"#d9a35b\"/><rect x=\"8\" y=\"2\" width=\"2.6\" height=\"7\" fill=\"#d9a35b\"/><path d=\"M-11 0 Q-18 -2 -17 -8\" stroke=\"#d9a35b\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\"/></g>\n<g transform=\"translate(116 55) scale(.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"9\" ry=\"4\" fill=\"#a7988a\"/><path d=\"M8 -2 L16 -6 L18 -2 L10 2Z\" fill=\"#a7988a\"/><path d=\"M9 -4 l1 -5 l3 4z\" fill=\"#8f8172\"/><circle cx=\"14\" cy=\"-4\" r=\".8\" fill=\"#222\"/>\n<rect x=\"-7\" y=\"2\" width=\"2.4\" height=\"7\" fill=\"#a7988a\"/><rect x=\"-2\" y=\"2\" width=\"2.4\" height=\"7\" fill=\"#a7988a\"/><rect x=\"3\" y=\"2\" width=\"2.4\" height=\"7\" fill=\"#a7988a\"/><rect x=\"6\" y=\"2\" width=\"2.4\" height=\"7\" fill=\"#a7988a\"/><path d=\"M-9 0 Q-15 3 -16 8\" stroke=\"#a7988a\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></g>\n</svg>",
+   "sents": [
+    [
+     "A big new bridge opened in California.",
+     "加州有一座很大的新橋開通了。"
+    ],
+    [
+     "It goes over a busy road with 10 lanes.",
+     "它跨過一條有 10 個車道、車很多的馬路。"
+    ],
+    [
+     "Cars go under it, and animals go over it!",
+     "車子從橋下開過，動物從橋上走過！"
+    ],
+    [
+     "Mountain lions and coyotes can now cross the road safely.",
+     "美洲獅和郊狼現在可以安全地過馬路了。"
+    ]
+   ]
+  }
+ ],
+ "new_words": [
+  [
+   "giraffe",
+   "dʒəˋræf",
+   "長頸鹿"
+  ],
+  [
+   "tall",
+   "tɔl",
+   "高的"
+  ],
+  [
+   "milk",
+   "mɪlk",
+   "牛奶、奶"
+  ],
+  [
+   "planet",
+   "ˋplænɪt",
+   "行星"
+  ],
+  [
+   "sun",
+   "sʌn",
+   "太陽"
+  ],
+  [
+   "two",
+   "tu",
+   "二"
+  ],
+  [
+   "tree",
+   "tri",
+   "樹"
+  ],
+  [
+   "old",
+   "old",
+   "老的"
+  ],
+  [
+   "school",
+   "skul",
+   "學校"
+  ],
+  [
+   "bridge",
+   "brɪdʒ",
+   "橋"
+  ],
+  [
+   "road",
+   "rod",
+   "馬路"
+  ],
+  [
+   "cross",
+   "krɔs",
+   "穿越"
+  ]
+ ],
+ "match": [
+  "A baby giraffe drinks milk.",
+  "A spaceship goes around a planet.",
+  "Kids stand by an old tree.",
+  "Animals walk over a bridge."
+ ],
+ "yesno": [
+  [
+   "The baby giraffe is very small.",
+   false
+  ],
+  [
+   "Mercury is the planet closest to the Sun.",
+   true
+  ],
+  [
+   "The tree is about 130 years old.",
+   true
+  ],
+  [
+   "The bridge is for boats.",
+   false
+  ]
+ ],
+ "choices": [
+  [
+   "giraffe",
+   "Baby Giraffe"
+  ],
+  [
+   "spaceship",
+   "Spaceship"
+  ],
+  [
+   "tree",
+   "Old Tree"
+  ],
+  [
+   "bridge",
+   "Animal Bridge"
+  ]
+ ],
+ "ws_words": [
+  "TALL",
+  "MILK",
+  "TREE",
+  "ROAD",
+  "PLANET",
+  "SCHOOL",
+  "BRIDGE"
+ ],
+ "plan": [
+  [
+   "週一",
+   "讀「長頸鹿寶寶」和「哈囉，水星」：先按 ▶ 唸整篇，再一句一句跟讀。"
+  ],
+  [
+   "週三",
+   "讀「好老的大樹」和「動物專用的橋」，把不會的字加進單字本。"
+  ],
+  [
+   "週五",
+   "做練習 1 連連看、練習 2 找單字。"
+  ],
+  [
+   "週日",
+   "做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。"
+  ]
+ ],
+ "say": {
+  "9": "nine",
+  "dec": "December",
+  "130": "one hundred thirty",
+  "10": "ten",
+  "kaohsiung": "Gaoshiung"
+ },
+ "speak": [
+  [
+   "Dec. 9",
+   "December ninth"
+  ],
+  [
+   "130 years",
+   "one hundred thirty years"
+  ],
+  [
+   "10 lanes",
+   "ten lanes"
+  ],
+  [
+   "Kaohsiung",
+   "Gaoshiung"
+  ]
+ ],
+ "dict": {
+  "a": [
+   "ə",
+   "冠詞",
+   "一個",
+   "在句子裡輕輕唸 [ə]；單獨唸或強調時才唸 [e]"
+  ],
+  "tall": [
+   "tɔl",
+   "形容詞",
+   "高的",
+   ""
+  ],
+  "baby": [
+   "ˋbebɪ",
+   "名詞",
+   "寶寶",
+   ""
+  ],
+  "giraffe": [
+   "dʒəˋræf",
+   "名詞",
+   "長頸鹿",
+   "字尾 ffe 只唸 [f]"
+  ],
+  "was": [
+   "wɑz",
+   "動詞",
+   "是（過去）",
+   "is 的過去式"
+  ],
+  "born": [
+   "bɔrn",
+   "動詞",
+   "出生",
+   "was born = 出生了"
+  ],
+  "at": [
+   "æt",
+   "介系詞",
+   "在",
+   ""
+  ],
+  "zoo": [
+   "zu",
+   "名詞",
+   "動物園",
+   ""
+  ],
+  "in": [
+   "ɪn",
+   "介系詞",
+   "在…裡面",
+   ""
+  ],
+  "florida": [
+   "ˋflɔrədə",
+   "名詞",
+   "佛羅里達州",
+   "美國東南邊的一個州，簡稱佛州"
+  ],
+  "she": [
+   "ʃi",
+   "代名詞",
+   "她",
+   ""
+  ],
+  "is": [
+   "ɪz",
+   "動詞",
+   "是",
+   ""
+  ],
+  "almost": [
+   "ˋɔlmost",
+   "副詞",
+   "差不多、幾乎",
+   ""
+  ],
+  "six": [
+   "sɪks",
+   "數詞",
+   "六",
+   "six feet 大約 180 公分"
+  ],
+  "feet": [
+   "fit",
+   "名詞",
+   "腳",
+   "foot 的複數"
+  ],
+  "stood": [
+   "stʊd",
+   "動詞",
+   "站",
+   "stand 的過去式；stood up = 站起來了"
+  ],
+  "up": [
+   "ʌp",
+   "副詞",
+   "向上",
+   ""
+  ],
+  "about": [
+   "əˋbaʊt",
+   "副詞",
+   "大約",
+   ""
+  ],
+  "one": [
+   "wʌn",
+   "數字",
+   "一",
+   ""
+  ],
+  "hour": [
+   "aʊr",
+   "名詞",
+   "小時",
+   "h 不發音喔"
+  ],
+  "after": [
+   "ˋæftɚ",
+   "介系詞",
+   "在…之後",
+   ""
+  ],
+  "now": [
+   "naʊ",
+   "副詞",
+   "現在",
+   ""
+  ],
+  "learning": [
+   "ˋlɝnɪŋ",
+   "動詞",
+   "正在學",
+   "learn（學）加 ing，表示正在做"
+  ],
+  "to": [
+   "tu",
+   "介系詞",
+   "到、去",
+   "在句子裡常輕輕唸 [tə]"
+  ],
+  "drink": [
+   "drɪŋk",
+   "動詞",
+   "喝",
+   ""
+  ],
+  "milk": [
+   "mɪlk",
+   "名詞",
+   "牛奶、奶",
+   ""
+  ],
+  "from": [
+   "frʌm",
+   "介系詞",
+   "從",
+   ""
+  ],
+  "her": [
+   "hɝ",
+   "代名詞",
+   "她的、她",
+   "she 的所有格和受詞"
+  ],
+  "mom": [
+   "mɑm",
+   "名詞",
+   "媽媽",
+   ""
+  ],
+  "hello": [
+   "həˋlo",
+   "感嘆詞",
+   "你好",
+   ""
+  ],
+  "mercury": [
+   "ˋmɝkjərɪ",
+   "名詞",
+   "水星",
+   "離太陽最近的行星"
+  ],
+  "the": [
+   "ðə",
+   "冠詞",
+   "這個、那個",
+   "在子音前唸 [ðə]；在母音前唸 [ðɪ]"
+  ],
+  "planet": [
+   "ˋplænɪt",
+   "名詞",
+   "行星",
+   "地球也是一顆行星"
+  ],
+  "closest": [
+   "ˋklosɪst",
+   "形容詞",
+   "最近的",
+   "close（近的）→ closer → closest"
+  ],
+  "sun": [
+   "sʌn",
+   "名詞",
+   "太陽",
+   "和 son（兒子）發音一樣"
+  ],
+  "spaceship": [
+   "ˋspesˌʃɪp",
+   "名詞",
+   "太空船",
+   "space 太空 + ship 船"
+  ],
+  "flew": [
+   "flu",
+   "動詞",
+   "飛了",
+   "fly 的過去式"
+  ],
+  "for": [
+   "fɔr",
+   "介系詞",
+   "為了",
+   "go for a walk = 去散步"
+  ],
+  "eight": [
+   "et",
+   "數詞",
+   "八",
+   "gh 不發音喔"
+  ],
+  "years": [
+   "jɪrz",
+   "名詞",
+   "年",
+   "year 的複數；6 years old = 6 歲"
+  ],
+  "get": [
+   "gɛt",
+   "動詞",
+   "到達",
+   "get to = 到達"
+  ],
+  "there": [
+   "ðɛr",
+   "副詞",
+   "那裡",
+   "there are / there were = 有"
+  ],
+  "it": [
+   "ɪt",
+   "代名詞",
+   "它",
+   ""
+  ],
+  "goes": [
+   "goz",
+   "動詞",
+   "走、去",
+   "go 遇到 it、she、he 要加 es；goes around = 繞著轉"
+  ],
+  "around": [
+   "əˋraʊnd",
+   "介系詞",
+   "大約、在…左右",
+   ""
+  ],
+  "on": [
+   "ɑn",
+   "介系詞",
+   "在…上面",
+   ""
+  ],
+  "dec": [
+   "dɪˋsɛmbɚ",
+   "名詞",
+   "十二月",
+   "Dec. 是 December 的縮寫"
+  ],
+  "9": [
+   "naɪn",
+   "數詞",
+   "九",
+   "Dec. 9 = 12 月 9 日"
+  ],
+  "will": [
+   "wɪl",
+   "助動詞",
+   "將會",
+   ""
+  ],
+  "split": [
+   "splɪt",
+   "動詞",
+   "分開",
+   "split into two = 分成兩個"
+  ],
+  "into": [
+   "ˋɪntu",
+   "介系詞",
+   "進入、變成",
+   ""
+  ],
+  "two": [
+   "tu",
+   "數字",
+   "二",
+   ""
+  ],
+  "spaceships": [
+   "ˋspesˌʃɪps",
+   "名詞",
+   "太空船",
+   "spaceship 的複數"
+  ],
+  "very": [
+   "ˋvɛrɪ",
+   "副詞",
+   "非常",
+   ""
+  ],
+  "old": [
+   "old",
+   "形容詞",
+   "…歲的；老的",
+   ""
+  ],
+  "tree": [
+   "tri",
+   "名詞",
+   "樹",
+   ""
+  ],
+  "big": [
+   "bɪg",
+   "形容詞",
+   "大的",
+   ""
+  ],
+  "grows": [
+   "groz",
+   "動詞",
+   "生長",
+   "grow 加 s"
+  ],
+  "school": [
+   "skul",
+   "名詞",
+   "學校",
+   "ch 在這裡唸 [k]"
+  ],
+  "kaohsiung": [
+   "ˋgaʊˋʃjʊŋ",
+   "名詞",
+   "高雄",
+   "台灣南部的大城市"
+  ],
+  "130": [
+   "wʌn ˋhʌndrəd ˋθɝtɪ",
+   "數詞",
+   "一百三十",
+   ""
+  ],
+  "protected": [
+   "prəˋtɛktɪd",
+   "形容詞",
+   "受保護的",
+   "protect（保護）加 ed"
+  ],
+  "students": [
+   "ˋstjudn̩ts",
+   "名詞",
+   "學生",
+   "student 的複數"
+  ],
+  "took": [
+   "tʊk",
+   "動詞",
+   "拿、拍",
+   "take 的過去式；took a photo = 拍了照片"
+  ],
+  "photo": [
+   "ˋfoto",
+   "名詞",
+   "照片",
+   "ph 唸 [f]"
+  ],
+  "front": [
+   "frʌnt",
+   "名詞",
+   "前面",
+   "in front of = 在…前面"
+  ],
+  "of": [
+   "əv",
+   "介系詞",
+   "…的",
+   ""
+  ],
+  "bridge": [
+   "brɪdʒ",
+   "名詞",
+   "橋",
+   "d 幾乎不發音"
+  ],
+  "animals": [
+   "ˋænəml̩z",
+   "名詞",
+   "動物",
+   "animal 的複數"
+  ],
+  "new": [
+   "nju",
+   "形容詞",
+   "新的",
+   ""
+  ],
+  "opened": [
+   "ˋopənd",
+   "動詞",
+   "打開、開通",
+   "open 的過去式"
+  ],
+  "california": [
+   "ˌkæləˋfɔrnjə",
+   "名詞",
+   "加州",
+   "美國西邊的一個州"
+  ],
+  "over": [
+   "ˋovɚ",
+   "介系詞",
+   "在…上方、越過",
+   ""
+  ],
+  "busy": [
+   "ˋbɪzɪ",
+   "形容詞",
+   "忙碌的、車很多的",
+   "u 唸 [ɪ] 喔"
+  ],
+  "road": [
+   "rod",
+   "名詞",
+   "馬路",
+   ""
+  ],
+  "with": [
+   "wɪð",
+   "介系詞",
+   "有、帶著",
+   ""
+  ],
+  "10": [
+   "tɛn",
+   "數詞",
+   "十",
+   ""
+  ],
+  "lanes": [
+   "lenz",
+   "名詞",
+   "車道",
+   "lane 的複數"
+  ],
+  "cars": [
+   "kɑrz",
+   "名詞",
+   "汽車",
+   "car 的複數"
+  ],
+  "go": [
+   "go",
+   "動詞",
+   "去",
+   "go for a walk = 去散步"
+  ],
+  "under": [
+   "ˋʌndɚ",
+   "介系詞",
+   "在…下面",
+   ""
+  ],
+  "and": [
+   "ænd",
+   "連接詞",
+   "和",
+   ""
+  ],
+  "mountain": [
+   "ˋmaʊntn̩",
+   "名詞",
+   "山",
+   "mountain lion = 美洲獅"
+  ],
+  "lions": [
+   "ˋlaɪənz",
+   "名詞",
+   "獅子",
+   "lion 的複數；mountain lions = 美洲獅"
+  ],
+  "coyotes": [
+   "kaɪˋotɪz",
+   "名詞",
+   "郊狼",
+   "coyote 的複數，長得像小狼"
+  ],
+  "can": [
+   "kæn",
+   "助動詞",
+   "可以、能",
+   ""
+  ],
+  "cross": [
+   "krɔs",
+   "動詞",
+   "穿越、過（馬路）",
+   ""
+  ],
+  "safely": [
+   "ˋseflɪ",
+   "副詞",
+   "安全地",
+   "safe（安全的）加 ly"
+  ],
+  "drinks": [
+   "drɪŋks",
+   "動詞",
+   "喝",
+   "drink 遇到 it、she、he 要加 s"
+  ],
+  "kids": [
+   "kɪdz",
+   "名詞",
+   "小孩們",
+   "kid 的複數"
+  ],
+  "stand": [
+   "stænd",
+   "動詞",
+   "站",
+   ""
+  ],
+  "by": [
+   "baɪ",
+   "介系詞",
+   "在…旁邊",
+   "by the sea = 在海邊"
+  ],
+  "an": [
+   "ən",
+   "冠詞",
+   "一個",
+   "用在母音開頭的字前面：an old tree"
+  ],
+  "walk": [
+   "wɔk",
+   "名詞／動詞",
+   "散步；走路",
+   "l 不發音"
+  ],
+  "small": [
+   "smɔl",
+   "形容詞",
+   "小的",
+   ""
+  ],
+  "boats": [
+   "bots",
+   "名詞",
+   "船",
+   "boat 的複數"
+  ],
+  "i": [
+   "aɪ",
+   "代名詞",
+   "我",
+   ""
+  ],
+  "like": [
+   "laɪk",
+   "動詞",
+   "喜歡",
+   ""
+  ]
+ }
+}
