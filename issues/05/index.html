@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kid Globe News Issue 05</title>
+<meta name="description" content="Kid Globe News 第 5 期（Dec 14 – Dec 20, 2026）：水獺回來了！、天空中的流星！、台灣拿到六面金牌！、好好笑的動物照片！">
+<meta name="theme-color" content="#1d3b6a">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../../icons/favicon-64.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Globe News">
+<style>
+@font-face { font-family: "Fredoka"; src: url("../../fonts/fredoka.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("../../fonts/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+</style>
+<style>
+/* Layout: a newspaper sheet for small readers — masthead, story cards with sentence-by-sentence lines, then the play sheet. */
+:root {
+  --paper: #fbf8f0; --card: #ffffff; --ink: #1f2d3d; --muted: #5a6678; --line: #e4dccb;
+  --navy: #1d3b6a; --navy-ink: #ffffff; --sun: #fff1bd; --sun-ink: #7a5600; --chip: #eef3fa;
+  --good: #2f9a57; --good-bg: #e3f4e8; --bad: #c8434f; --bad-bg: #fbe5e7; --hl: #fff3a6; --pink: #e85d75;
+  --f-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --f-body: "Nunito", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --f-zh: "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+a.btn { text-decoration: none; display: inline-block; }
+.src { display: inline-block; margin: 8px 0 4px 10px; font-size: 13px; font-weight: 800; color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--muted); font-family: var(--f-zh); }
+.src:hover { color: var(--navy); border-color: var(--navy); }
+.toplink { font-weight: 800; color: var(--navy); text-decoration: none; font-size: 14px; }
+body { background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+.wrap { max-width: 1060px; margin: 0 auto; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+/* masthead */
+.mast { display: flex; align-items: center; gap: 14px; padding-block: 22px 14px; border-bottom: 4px double var(--navy); flex-wrap: wrap; }
+.globe { width: 52px; height: 52px; flex: none; }
+.mast h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(30px, 6vw, 46px); line-height: 1; margin: 0; color: var(--navy); }
+.mast .sub { font-size: 12px; letter-spacing: .18em; font-weight: 800; color: var(--muted); margin-top: 4px; }
+.issue { margin-left: auto; border: 2px solid var(--navy); border-radius: 12px; padding: 6px 14px; text-align: center; color: var(--navy); font-size: 13px; }
+.issue b { display: block; font-family: var(--f-display); font-size: 19px; }
+
+/* toolbar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.seg { display: inline-flex; border: 2px solid var(--navy); border-radius: 999px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 5px 12px; font-weight: 800; font-size: 14px; color: var(--navy); }
+.seg button[aria-pressed="true"] { background: var(--navy); color: var(--navy-ink); }
+.btn { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
+.btn.solid { background: var(--navy); color: var(--navy-ink); }
+.stars { margin-left: auto; font-family: var(--f-display); font-weight: 600; font-size: 20px; color: var(--sun-ink); background: var(--sun); border-radius: 999px; padding: 3px 14px; white-space: nowrap; }
+.stopbtn { border: 0; background: var(--pink); color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 900; font-size: 14px; }
+.tip { margin: 14px 0 0; background: var(--sun); color: var(--sun-ink); border-radius: 12px; padding: 10px 14px; font-size: 15px; font-weight: 700; }
+.note { color: var(--muted); font-size: 14px; }
+
+h2.sec { font-family: var(--f-display); font-weight: 600; color: var(--navy); font-size: 28px; margin: 34px 0 6px; display: flex; align-items: center; gap: 10px; text-wrap: balance; }
+h2.sec small { font-family: var(--f-zh); font-size: 15px; color: var(--muted); font-weight: 500; }
+
+/* stories */
+.stories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; margin-top: 12px; }
+.story { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px 12px; min-width: 0; }
+.shead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tag { background: var(--tc); color: #fff; font-weight: 900; font-size: 12px; letter-spacing: .12em; padding: 3px 10px; border-radius: 999px; }
+.readall { border: 2px solid var(--tc); color: var(--tc); background: transparent; border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 14px; }
+.readall[data-on] { background: var(--tc); color: #fff; }
+.story h3 { font-family: var(--f-display); font-weight: 600; font-size: 27px; line-height: 1.15; margin: 10px 0 0; color: var(--tc); text-wrap: balance; }
+.story h3 .w { color: var(--tc); }
+.tzh { margin: 2px 0 10px; font-family: var(--f-zh); color: var(--muted); font-size: 15px; }
+.art svg { width: 100%; height: auto; display: block; border-radius: 14px; max-width: 100%; }
+.sents { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; }
+.sent { border-radius: 12px; padding: 8px 10px; transition: background .2s; }
+.sent.now { background: var(--hl); }
+.sent .en { font-size: 21px; line-height: 1.45; font-weight: 700; }
+.sent .zh { font-family: var(--f-zh); color: var(--muted); font-size: 15px; margin-top: 1px; }
+body.nozh .zh, body.nozh .tzh { display: none; }
+.tools { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+.ic { border: 1.5px solid var(--line); background: var(--paper); border-radius: 999px; padding: 5px 12px; min-height: 32px; font-size: 13px; font-weight: 800; color: var(--muted); }
+.ic:hover { border-color: var(--navy); color: var(--navy); }
+.ic.mic[data-on] { background: var(--pink); border-color: var(--pink); color: #fff; }
+.fb { font-size: 14px; }
+.fb:empty { display: none; }
+.fb .heard { color: var(--muted); font-family: var(--f-body); }
+.fb .score { font-weight: 900; }
+.fb .lvl { display: block; height: 8px; width: 0; margin-top: 6px; background: var(--pink); border-radius: 4px; transition: width .08s; }
+.fb .cmp { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.asrpick .ic[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.ok { color: var(--good); text-decoration: underline 3px; text-underline-offset: 4px; }
+.miss { color: var(--bad); text-decoration: underline wavy 2px; text-underline-offset: 4px; }
+
+/* clickable words */
+.w { border: 0; background: none; padding: 0 1px; margin: 0; font: inherit; color: inherit; border-radius: 5px; cursor: pointer; }
+.w:hover { background: var(--chip); box-shadow: 0 2px 0 var(--navy); }
+.w.sel { background: var(--hl); }
+
+/* vocab */
+.vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.vc { display: flex; flex-direction: column; align-items: flex-start; gap: 0; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; text-align: left; }
+.vc b { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); }
+.vc .kk { color: var(--muted); font-size: 14px; }
+.vc span:last-child { font-family: var(--f-zh); font-size: 15px; }
+.vc:hover { box-shadow: none; border-color: var(--navy); }
+
+/* popover */
+.pop { position: fixed; z-index: 20; width: min(340px, calc(100vw - 32px)); background: var(--card); border: 2px solid var(--navy); border-radius: 16px; padding: 14px 16px; box-shadow: 0 12px 30px rgba(10, 20, 40, .25); }
+.pop .x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 22px; color: var(--muted); }
+.pop .pw { font-family: var(--f-display); font-weight: 700; font-size: 34px; color: var(--navy); line-height: 1.1; }
+.pop .pk { color: var(--muted); font-size: 16px; }
+.pop .pz { font-family: var(--f-zh); font-size: 21px; font-weight: 700; margin-top: 6px; }
+.pop .pp { display: inline-block; font-family: var(--f-zh); font-size: 12px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-right: 6px; vertical-align: 3px; font-weight: 500; }
+.pop .pn { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin-top: 4px; }
+.pop .pb { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.pop .pctx { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 15px; }
+.pop .pctx .lbl { font-family: var(--f-zh); font-size: 12px; color: var(--muted); display: block; }
+@media (max-width: 560px) { .pop { left: max(16px, env(safe-area-inset-left, 0px)) !important; right: max(16px, env(safe-area-inset-right, 0px)); top: auto !important; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: auto; } }
+
+/* activities */
+.act { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 14px; min-width: 0; }
+.act h3 { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); margin: 0; display: flex; gap: 10px; align-items: center; }
+.act h3 .n { background: var(--navy); color: var(--navy-ink); width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; flex: none; }
+.act .ins { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin: 2px 0 12px 42px; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; align-items: start; }
+.mcol { display: grid; gap: 8px; }
+.mL { display: flex; gap: 10px; align-items: center; text-align: left; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 10px 12px; font-weight: 700; font-size: 17px; }
+.mL b { font-family: var(--f-display); color: var(--navy); }
+.mR { position: relative; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 4px; }
+.mR svg { display: block; width: 100%; height: auto; border-radius: 8px; max-height: 90px; object-fit: cover; }
+.mR .num { position: absolute; top: -8px; left: -8px; background: var(--pink); color: #fff; width: 26px; height: 26px; border-radius: 50%; font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.mL.pick, .mR.pick { border-color: var(--navy); box-shadow: 0 0 0 3px var(--chip); }
+.mL.done, .mR.done { border-color: var(--good); background: var(--good-bg); }
+.mL .pair { margin-left: auto; font-family: var(--f-display); color: var(--good); }
+.shake { animation: shake .35s; border-color: var(--bad) !important; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.ws { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.grid { display: grid; grid-template-columns: repeat(8, minmax(30px, 44px)); gap: 3px; }
+.cell { aspect-ratio: 1; min-height: 34px; max-width: 100%; border: 1.5px solid var(--line); background: var(--paper); border-radius: 8px; font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-weight: 900; font-size: 19px; padding: 0; }
+.cell.start { background: var(--navy); color: var(--navy-ink); border-color: var(--navy); }
+.cell.found { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+.wl { display: flex; flex-wrap: wrap; gap: 6px; max-width: 260px; align-content: flex-start; }
+.wlw { background: var(--sun); color: var(--sun-ink); border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 16px; }
+.wlw.got { background: var(--good-bg); color: var(--good); text-decoration: line-through; }
+.yn { display: grid; gap: 8px; }
+.ynq { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; }
+.ynq .q { font-weight: 700; font-size: 18px; flex: 1 1 260px; }
+.ynb button { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 2px 14px; font-weight: 900; margin-left: 4px; }
+.ynb button.right { background: var(--good); border-color: var(--good); color: #fff; }
+.ynb button.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.ynf { font-family: var(--f-zh); font-size: 14px; width: 100%; }
+.ynf:empty { display: none; }
+.chs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ch { border: 2px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 14px; font-weight: 800; }
+.ch[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--navy-ink); }
+.ilike { background: var(--sun); color: var(--sun-ink); border-radius: 14px; padding: 12px 16px; font-size: 24px; font-weight: 900; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ilike .w { color: var(--sun-ink); }
+.ilike input { font: inherit; font-size: 22px; width: 180px; max-width: 100%; border: 0; border-bottom: 3px solid var(--sun-ink); background: transparent; color: var(--ink); padding: 0 4px; }
+.ilike input:focus { outline: none; border-bottom-color: var(--navy); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+
+/* word book + parents */
+.book { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.bk { display: inline-flex; align-items: center; gap: 6px; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 6px 4px 12px; }
+.bk b { font-family: var(--f-display); color: var(--navy); font-weight: 600; font-size: 18px; }
+.bk span { font-family: var(--f-zh); font-size: 14px; color: var(--muted); }
+.bk button { border: 0; background: var(--chip); border-radius: 999px; width: 28px; height: 28px; }
+.parent { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 12px; font-family: var(--f-zh); font-size: 15px; }
+.parent table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+.parent td { border-top: 1px solid var(--line); padding: 7px 6px; vertical-align: top; }
+.parent td:first-child { font-weight: 700; white-space: nowrap; color: var(--navy); }
+.parent details { margin-top: 12px; }
+.parent summary { cursor: pointer; font-weight: 700; color: var(--navy); }
+footer { margin-top: 30px; color: var(--muted); font-size: 13px; font-family: var(--f-zh); }
+footer a { color: var(--navy); }
+.dlmsg { font-family: var(--f-zh); font-size: 14px; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--navy); color: var(--navy-ink); border-radius: 999px; padding: 8px 18px; font-weight: 800; z-index: 30; font-family: var(--f-zh); }
+@media (max-width: 640px) {
+  .match { grid-template-columns: 1fr 112px; }
+  .sent .en { font-size: 19px; }
+  .stars { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .shake { animation: none; } .sent { transition: none; } }
+</style>
+</head><body>
+
+<div class="wrap">
+<header class="mast"><svg viewBox="0 0 40 40" class="globe" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#e8f3fb" stroke="#1d3b6a" stroke-width="2.5"/>
+<ellipse cx="20" cy="20" rx="8" ry="17" fill="none" stroke="#1d3b6a" stroke-width="2"/><line x1="3" y1="20" x2="37" y2="20" stroke="#1d3b6a" stroke-width="2"/>
+<path d="M6 12 H34 M6 28 H34" stroke="#1d3b6a" stroke-width="1.5"/></svg><div><h1>Kid Globe News</h1><div class="sub">WORLD NEWS FOR LITTLE READERS</div></div>
+<div class="issue"><b>Issue 05</b>Dec 14 – Dec 20, 2026</div></header>
+
+<div class="bar" role="toolbar" aria-label="設定">
+  <span class="seg" aria-label="語速"><button type="button" id="spdN" aria-pressed="true">🔊 正常</button><button type="button" id="spdS" aria-pressed="false">🐢 慢速</button></span>
+  <span class="seg" aria-label="中文字幕"><button type="button" id="zhOn" aria-pressed="true">中文 開</button><button type="button" id="zhOff" aria-pressed="false">關</button></span>
+  <a class="btn solid" id="dlBtn" href="Kid_Globe_News_05.pdf" download>⬇ 下載 PDF 列印</a>
+  <a class="btn" href="../../">📚 所有期數</a>
+  <button type="button" class="stopbtn" id="stopBtn" hidden>⏹ 停止</button>
+  <span class="stars" id="stars" aria-live="polite">⭐ 0</span>
+</div>
+<p class="tip">👆 點任何一個英文字，就會跳出中文、音標，還能聽發音。每一句都可以「▶ 聽」、「🔁 聽三次」、「🎤 跟讀」。</p>
+<p class="note" id="sndNote" hidden></p>
+<p class="note" id="micNote" hidden>🎤 這個瀏覽器不支援跟讀。請用 Chrome、Edge，或 iPad / iPhone 的 Safari 開啟。</p>
+
+<h2 class="sec">Read <small>本週 4 則新聞</small></h2>
+<div class="stories"><article class="story" id="otter" style="--tc:#2f9a57">
+<div class="shead"><span class="tag">ANIMALS · 動物</span>
+<button type="button" class="readall" data-story="otter">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="otters">Otters</button> <button type="button" class="w" data-w="are">Are</button> <button type="button" class="w" data-w="back">Back</button>!</h3><p class="tzh">水獺回來了！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="An otter swimming in a river"><rect width="200" height="120" fill="#d6effa"/>
+<circle cx="30" cy="22" r="11" fill="#ffd45c"/>
+<g fill="#fff"><ellipse cx="120" cy="20" rx="16" ry="6"/><ellipse cx="132" cy="16" rx="10" ry="6"/><ellipse cx="170" cy="28" rx="12" ry="4"/></g>
+<path d="M0 44 Q40 36 80 46 T160 42 T200 44 V60 H0Z" fill="#7cc46a"/>
+<g fill="#4f9a45"><circle cx="20" cy="42" r="9"/><circle cx="34" cy="38" r="11"/><circle cx="176" cy="38" r="10"/><circle cx="190" cy="42" r="8"/></g>
+<rect x="31" y="44" width="5" height="12" fill="#8a6440"/><rect x="179" y="44" width="4" height="10" fill="#8a6440"/>
+<path d="M0 56 Q50 50 100 56 T200 54 V104 Q150 98 100 104 T0 102Z" fill="#4aa3d8"/>
+<g stroke="#8fd0f0" stroke-width="2" stroke-linecap="round" fill="none"><path d="M14 70 q6 -3 12 0"/><path d="M150 66 q6 -3 12 0"/><path d="M40 92 q6 -3 12 0"/><path d="M168 90 q6 -3 12 0"/></g>
+<path d="M0 102 Q50 96 100 104 T200 100 V120 H0Z" fill="#c9a774"/>
+<g fill="#8a6440"><g transform="translate(150 112)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g><g transform="translate(166 108)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g><g transform="translate(182 113)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g></g>
+<g transform="translate(96 78)"><ellipse cx="0" cy="4" rx="40" ry="6" fill="#3b8fc4"/>
+<path d="M28 2 Q46 -2 52 6 Q42 6 30 8Z" fill="#8a5a34"/>
+<ellipse cx="2" cy="0" rx="30" ry="10" fill="#8a5a34"/><ellipse cx="2" cy="-2" rx="20" ry="6" fill="#d9b48a"/>
+<circle cx="-30" cy="-6" r="12" fill="#8a5a34"/><ellipse cx="-30" cy="-2" rx="8" ry="6" fill="#d9b48a"/>
+<circle cx="-38" cy="-15" r="3.2" fill="#8a5a34"/><circle cx="-22" cy="-15" r="3.2" fill="#8a5a34"/>
+<circle cx="-34" cy="-8" r="1.6" fill="#222"/><circle cx="-26" cy="-8" r="1.6" fill="#222"/><ellipse cx="-30" cy="-4" rx="2.2" ry="1.5" fill="#3a2a1e"/>
+<path d="M-32 -1 q2 2 4 0" stroke="#3a2a1e" stroke-width=".9" fill="none"/>
+<ellipse cx="-12" cy="-8" rx="4" ry="2.6" fill="#8a5a34" transform="rotate(-30 -12 -8)"/><ellipse cx="-2" cy="-8" rx="4" ry="2.6" fill="#8a5a34" transform="rotate(30 -2 -8)"/>
+<circle cx="-7" cy="-10" r="4" fill="#9b8a7a"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-otter-0" data-story="otter" data-i="0">
+<div class="en"><button type="button" class="w" data-w="otters">Otters</button> <button type="button" class="w" data-w="are">are</button> <button type="button" class="w" data-w="cute">cute</button> <button type="button" class="w" data-w="animals">animals</button> <button type="button" class="w" data-w="that">that</button> <button type="button" class="w" data-w="swim">swim</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="rivers">rivers</button>.</div><div class="zh">水獺是會在河裡游泳的可愛動物。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Otters are cute animals that swim in rivers." data-id="otter-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Otters are cute animals that swim in rivers." data-id="otter-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Otters are cute animals that swim in rivers." data-id="otter-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-otter-1" data-story="otter" data-i="1">
+<div class="en"><button type="button" class="w" data-w="long">Long</button> <button type="button" class="w" data-w="ago">ago</button>, <button type="button" class="w" data-w="there">there</button> <button type="button" class="w" data-w="were">were</button> <button type="button" class="w" data-w="very">very</button> <button type="button" class="w" data-w="few">few</button> <button type="button" class="w" data-w="otters">otters</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="wales">Wales</button>.</div><div class="zh">很久以前，威爾斯的水獺非常少。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Long ago, there were very few otters in Wales." data-id="otter-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Long ago, there were very few otters in Wales." data-id="otter-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Long ago, there were very few otters in Wales." data-id="otter-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-otter-2" data-story="otter" data-i="2">
+<div class="en"><button type="button" class="w" data-w="now">Now</button> <button type="button" class="w" data-w="people">people</button> <button type="button" class="w" data-w="find">find</button> <button type="button" class="w" data-w="otter">otter</button> <button type="button" class="w" data-w="signs">signs</button> <button type="button" class="w" data-w="almost">almost</button> <button type="button" class="w" data-w="everywhere">everywhere</button> <button type="button" class="w" data-w="they">they</button> <button type="button" class="w" data-w="look">look</button>!</div><div class="zh">現在，大家幾乎到處都找得到水獺留下的痕跡！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Now people find otter signs almost everywhere they look!" data-id="otter-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Now people find otter signs almost everywhere they look!" data-id="otter-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Now people find otter signs almost everywhere they look!" data-id="otter-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-otter-3" data-story="otter" data-i="3">
+<div class="en"><button type="button" class="w" data-w="nature">Nature</button> <button type="button" class="w" data-w="can">can</button> <button type="button" class="w" data-w="get">get</button> <button type="button" class="w" data-w="better">better</button>!</div><div class="zh">大自然是可以變好的！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Nature can get better!" data-id="otter-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Nature can get better!" data-id="otter-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Nature can get better!" data-id="otter-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://nation.cymru/news/otters-make-a-comeback-across-wales/" target="_blank" rel="noopener">📰 原文：Nation.Cymru</a></article><article class="story" id="stars" style="--tc:#5b47b0">
+<div class="shead"><span class="tag">SPACE · 太空</span>
+<button type="button" class="readall" data-story="stars">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="shooting">Shooting</button> <button type="button" class="w" data-w="stars">Stars</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="sky">Sky</button>!</h3><p class="tzh">天空中的流星！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="Shooting stars in the night sky"><defs><linearGradient id="sky05" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101848"/><stop offset="1" stop-color="#3b3f8f"/></linearGradient><linearGradient id="tail05" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff6c8"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#sky05)"/>
+<g fill="#fff"><circle cx="14" cy="12" r="1"/><circle cx="44" cy="30" r=".8"/><circle cx="62" cy="8" r="1.2"/><circle cx="100" cy="22" r=".8"/><circle cx="126" cy="10" r="1"/><circle cx="160" cy="34" r=".9"/><circle cx="186" cy="16" r="1.1"/><circle cx="24" cy="54" r=".8"/><circle cx="84" cy="48" r=".7"/><circle cx="140" cy="58" r=".8"/><circle cx="178" cy="60" r=".7"/><circle cx="112" cy="40" r=".6"/></g>
+<circle cx="172" cy="22" r="8" fill="#fff6c8"/><circle cx="176" cy="19" r="7.5" fill="#101848"/>
+<g stroke-linecap="round"><line x1="20" y1="6" x2="62" y2="36" stroke="url(#tail05)" stroke-width="2.4"/><line x1="78" y1="4" x2="112" y2="28" stroke="url(#tail05)" stroke-width="2"/><line x1="120" y1="30" x2="150" y2="52" stroke="url(#tail05)" stroke-width="2.2"/><line x1="40" y1="44" x2="66" y2="62" stroke="url(#tail05)" stroke-width="1.6"/></g>
+<g fill="#fff6c8"><circle cx="62" cy="36" r="2.4"/><circle cx="112" cy="28" r="2"/><circle cx="150" cy="52" r="2.2"/><circle cx="66" cy="62" r="1.6"/></g>
+<path d="M0 92 Q40 74 80 88 T160 84 T200 86 V120 H0Z" fill="#1f2a5a"/>
+<path d="M0 104 Q60 92 120 102 T200 100 V120 H0Z" fill="#152044"/>
+<g transform="translate(150 84)"><rect x="-12" y="-10" width="24" height="16" fill="#2c3a70"/><path d="M-15 -10 L0 -22 L15 -10Z" fill="#2c3a70"/><rect x="-4" y="-5" width="7" height="6" fill="#ffd45c"/></g>
+<g fill="#152044"><path d="M30 96 L38 72 L46 96Z"/><path d="M44 96 L50 80 L56 96Z"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-stars-0" data-story="stars" data-i="0">
+<div class="en"><button type="button" class="w" data-w="shooting">Shooting</button> <button type="button" class="w" data-w="stars">stars</button> <button type="button" class="w" data-w="are">are</button> <button type="button" class="w" data-w="tiny">tiny</button> <button type="button" class="w" data-w="bits">bits</button> <button type="button" class="w" data-w="of">of</button> <button type="button" class="w" data-w="space">space</button> <button type="button" class="w" data-w="rock">rock</button>.</div><div class="zh">流星其實是太空中小小的岩石碎片。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Shooting stars are tiny bits of space rock." data-id="stars-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Shooting stars are tiny bits of space rock." data-id="stars-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Shooting stars are tiny bits of space rock." data-id="stars-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-stars-1" data-story="stars" data-i="1">
+<div class="en"><button type="button" class="w" data-w="every">Every</button> <button type="button" class="w" data-w="december">December</button>, <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="geminids">Geminids</button> <button type="button" class="w" data-w="light">light</button> <button type="button" class="w" data-w="up">up</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="night">night</button> <button type="button" class="w" data-w="sky">sky</button>.</div><div class="zh">每年十二月，雙子座流星雨都會照亮夜空。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Every December, the Geminids light up the night sky." data-id="stars-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Every December, the Geminids light up the night sky." data-id="stars-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Every December, the Geminids light up the night sky." data-id="stars-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-stars-2" data-story="stars" data-i="2">
+<div class="en"><button type="button" class="w" data-w="at">At</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="best">best</button> <button type="button" class="w" data-w="time">time</button>, <button type="button" class="w" data-w="you">you</button> <button type="button" class="w" data-w="can">can</button> <button type="button" class="w" data-w="see">see</button> <button type="button" class="w" data-w="about">about</button> <button type="button" class="w" data-w="50">50</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="one">one</button> <button type="button" class="w" data-w="hour">hour</button>!</div><div class="zh">在最好的時候，一個小時大約可以看到 50 顆！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="At the best time, you can see about 50 in one hour!" data-id="stars-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="At the best time, you can see about 50 in one hour!" data-id="stars-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="At the best time, you can see about 50 in one hour!" data-id="stars-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-stars-3" data-story="stars" data-i="3">
+<div class="en"><button type="button" class="w" data-w="they">They</button> <button type="button" class="w" data-w="come">come</button> <button type="button" class="w" data-w="from">from</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="big">big</button> <button type="button" class="w" data-w="space">space</button> <button type="button" class="w" data-w="rock">rock</button>.</div><div class="zh">它們來自一顆很大的太空岩石。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="They come from a big space rock." data-id="stars-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="They come from a big space rock." data-id="stars-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="They come from a big space rock." data-id="stars-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://abc7.com/story/geminid-meteor-shower-peaks-weekend-what-know/20147787/" target="_blank" rel="noopener">📰 原文：ABC7</a></article><article class="story" id="medals" style="--tc:#d4602a">
+<div class="shead"><span class="tag">TAIWAN · 台灣</span>
+<button type="button" class="readall" data-story="medals">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="six">Six</button> <button type="button" class="w" data-w="gold">Gold</button> <button type="button" class="w" data-w="medals">Medals</button> <button type="button" class="w" data-w="for">for</button> <button type="button" class="w" data-w="taiwan">Taiwan</button>!</h3><p class="tzh">台灣拿到六面金牌！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="Six gold medals for science"><rect width="200" height="120" fill="#fff1dc"/>
+<g fill="#ffe3bb"><circle cx="20" cy="20" r="16"/><circle cx="184" cy="102" r="20"/></g>
+<rect x="0" y="96" width="200" height="24" fill="#e7c391"/><rect x="0" y="96" width="200" height="4" fill="#d4a86e"/>
+<g transform="translate(26 82)"><path d="M-5 -26 H5 V-12 L14 8 Q16 14 10 14 H-10 Q-16 14 -14 8 L-5 -12Z" fill="#e8f4fb" stroke="#4a7aa8" stroke-width="1.6"/><path d="M-10 2 H10 L13 8 Q14 12 10 12 H-10 Q-14 12 -13 8Z" fill="#6cc07a"/><circle cx="-2" cy="-4" r="1.6" fill="#6cc07a"/><circle cx="3" cy="-10" r="1.2" fill="#6cc07a"/></g>
+<g transform="translate(176 40)" fill="none" stroke="#5b47b0" stroke-width="1.6"><ellipse rx="16" ry="6"/><ellipse rx="16" ry="6" transform="rotate(60)"/><ellipse rx="16" ry="6" transform="rotate(-60)"/><circle r="2.6" fill="#5b47b0"/></g>
+<g transform="translate(60 44)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(100 40)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(140 44)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(60 80)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(100 76)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(140 80)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g>
+<g fill="#ffd45c"><path d="M30 30 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2Z"/><path d="M170 74 l1.6 4 l4 1.6 l-4 1.6 l-1.6 4 l-1.6 -4 l-4 -1.6 l4 -1.6Z"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-medals-0" data-story="medals" data-i="0">
+<div class="en"><button type="button" class="w" data-w="six">Six</button> <button type="button" class="w" data-w="students">students</button> <button type="button" class="w" data-w="from">from</button> <button type="button" class="w" data-w="taiwan">Taiwan</button> <button type="button" class="w" data-w="went">went</button> <button type="button" class="w" data-w="to">to</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="big">big</button> <button type="button" class="w" data-w="science">science</button> <button type="button" class="w" data-w="contest">contest</button>.</div><div class="zh">六位台灣學生去參加一場很大的科學比賽。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Six students from Taiwan went to a big science contest." data-id="medals-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Six students from Taiwan went to a big science contest." data-id="medals-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Six students from Taiwan went to a big science contest." data-id="medals-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-medals-1" data-story="medals" data-i="1">
+<div class="en"><button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="bulgaria">Bulgaria</button>, <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="country">country</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="europe">Europe</button>.</div><div class="zh">比賽在歐洲的國家保加利亞舉行。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="It was in Bulgaria, a country in Europe." data-id="medals-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="It was in Bulgaria, a country in Europe." data-id="medals-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="It was in Bulgaria, a country in Europe." data-id="medals-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-medals-2" data-story="medals" data-i="2">
+<div class="en"><button type="button" class="w" data-w="kids">Kids</button> <button type="button" class="w" data-w="from">from</button> <button type="button" class="w" data-w="39">39</button> <button type="button" class="w" data-w="countries">countries</button> <button type="button" class="w" data-w="were">were</button> <button type="button" class="w" data-w="there">there</button>.</div><div class="zh">有來自 39 個國家的孩子參加。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Kids from 39 countries were there." data-id="medals-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Kids from 39 countries were there." data-id="medals-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Kids from 39 countries were there." data-id="medals-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-medals-3" data-story="medals" data-i="3">
+<div class="en"><button type="button" class="w" data-w="all">All</button> <button type="button" class="w" data-w="six">six</button> <button type="button" class="w" data-w="taiwan">Taiwan</button> <button type="button" class="w" data-w="students">students</button> <button type="button" class="w" data-w="won">won</button> <button type="button" class="w" data-w="gold">gold</button> <button type="button" class="w" data-w="medals">medals</button>!</div><div class="zh">六位台灣學生全都拿到金牌！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="All six Taiwan students won gold medals!" data-id="medals-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="All six Taiwan students won gold medals!" data-id="medals-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="All six Taiwan students won gold medals!" data-id="medals-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://focustaiwan.tw/culture/202612090020" target="_blank" rel="noopener">📰 原文：Focus Taiwan 中央社</a></article><article class="story" id="owl" style="--tc:#b5487e">
+<div class="shead"><span class="tag">WORLD · 世界</span>
+<button type="button" class="readall" data-story="owl">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="funny">Funny</button> <button type="button" class="w" data-w="animal">Animal</button> <button type="button" class="w" data-w="photo">Photo</button>!</h3><p class="tzh">好好笑的動物照片！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="A squirrel jumping at a surprised young owl"><rect width="200" height="120" fill="#e3f2d9"/>
+<g fill="#cfe7bf"><circle cx="30" cy="16" r="24"/><circle cx="64" cy="6" r="18"/><circle cx="180" cy="12" r="22"/></g>
+<path d="M200 66 L96 74 Q90 75 90 80 L200 78Z" fill="#8a6440"/><path d="M150 70 Q160 58 172 56" stroke="#8a6440" stroke-width="3" fill="none"/>
+<g fill="#6aa955"><ellipse cx="174" cy="54" rx="7" ry="4" transform="rotate(-20 174 54)"/><ellipse cx="110" cy="84" rx="6" ry="3.5" transform="rotate(20 110 84)"/></g>
+<g transform="translate(140 50)"><ellipse cx="0" cy="4" rx="17" ry="20" fill="#b98d62"/><ellipse cx="0" cy="9" rx="11" ry="13" fill="#eedbbf"/>
+<g fill="#d7b48a"><circle cx="-4" cy="6" r="1.4"/><circle cx="4" cy="10" r="1.4"/><circle cx="-2" cy="14" r="1.4"/><circle cx="4" cy="2" r="1.2"/></g>
+<path d="M-15 -12 L-12 -24 L-5 -15Z M15 -12 L12 -24 L5 -15Z" fill="#9a7048"/>
+<circle cx="-7" cy="-8" r="8" fill="#fff"/><circle cx="7" cy="-8" r="8" fill="#fff"/><circle cx="-7" cy="-8" r="8" fill="none" stroke="#f2b632" stroke-width="2"/><circle cx="7" cy="-8" r="8" fill="none" stroke="#f2b632" stroke-width="2"/>
+<circle cx="-7" cy="-8" r="3.4" fill="#222"/><circle cx="7" cy="-8" r="3.4" fill="#222"/><circle cx="-6" cy="-9.4" r="1" fill="#fff"/><circle cx="8" cy="-9.4" r="1" fill="#fff"/>
+<path d="M-3 -1 L3 -1 L0 4Z" fill="#555"/>
+<g stroke="#f2b632" stroke-width="2" stroke-linecap="round"><line x1="-4" y1="24" x2="-4" y2="28"/><line x1="4" y1="24" x2="4" y2="28"/></g></g>
+<g transform="translate(64 64) rotate(-18)"><path d="M-22 6 Q-44 -4 -38 -26 Q-30 -36 -24 -24 Q-30 -10 -16 0Z" fill="#c96f3a"/>
+<ellipse cx="0" cy="0" rx="18" ry="9" fill="#d98448"/><ellipse cx="2" cy="3" rx="11" ry="4.5" fill="#f3d2ad"/>
+<circle cx="20" cy="-4" r="8" fill="#d98448"/><path d="M16 -11 L18 -17 L21 -11Z" fill="#c96f3a"/><circle cx="23" cy="-5" r="1.6" fill="#222"/><circle cx="28" cy="-2" r="1.3" fill="#3a2a1e"/>
+<path d="M12 4 L22 8 M12 6 L20 12" stroke="#c96f3a" stroke-width="3" stroke-linecap="round"/><path d="M-12 6 L-20 14 M-8 7 L-14 15" stroke="#c96f3a" stroke-width="3" stroke-linecap="round"/></g>
+<g stroke="#9bb98a" stroke-width="1.6" stroke-linecap="round"><line x1="20" y1="82" x2="34" y2="78"/><line x1="18" y1="92" x2="32" y2="88"/><line x1="24" y1="102" x2="36" y2="96"/></g>
+<g fill="none" stroke="#5a4a3a" stroke-width="2.2" stroke-linecap="round"><path d="M8 20 V8 H20"/><path d="M192 20 V8 H180"/><path d="M8 100 V112 H20"/><path d="M192 100 V112 H180"/></g>
+<g font-family="Fredoka,Nunito,sans-serif" font-weight="700" fill="#b5487e" font-size="12"><text x="160" y="24">!</text><text x="166" y="20">!</text></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-owl-0" data-story="owl" data-i="0">
+<div class="en"><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="man">man</button> <button type="button" class="w" data-w="took">took</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="funny">funny</button> <button type="button" class="w" data-w="photo">photo</button> <button type="button" class="w" data-w="of">of</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="squirrel">squirrel</button> <button type="button" class="w" data-w="and">and</button> <button type="button" class="w" data-w="an">an</button> <button type="button" class="w" data-w="owl">owl</button>.</div><div class="zh">一位先生拍了一張松鼠和貓頭鷹的好笑照片。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="A man took a funny photo of a squirrel and an owl." data-id="owl-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="A man took a funny photo of a squirrel and an owl." data-id="owl-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="A man took a funny photo of a squirrel and an owl." data-id="owl-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-owl-1" data-story="owl" data-i="1">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="squirrel">squirrel</button> <button type="button" class="w" data-w="jumped">jumped</button> <button type="button" class="w" data-w="at">at</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="young">young</button> <button type="button" class="w" data-w="owl">owl</button>!</div><div class="zh">松鼠朝著一隻小貓頭鷹跳過去！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The squirrel jumped at a young owl!" data-id="owl-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The squirrel jumped at a young owl!" data-id="owl-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The squirrel jumped at a young owl!" data-id="owl-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-owl-2" data-story="owl" data-i="2">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="owl">owl</button> <button type="button" class="w" data-w="looked">looked</button> <button type="button" class="w" data-w="very">very</button> <button type="button" class="w" data-w="surprised">surprised</button>.</div><div class="zh">貓頭鷹看起來非常驚訝。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The owl looked very surprised." data-id="owl-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The owl looked very surprised." data-id="owl-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The owl looked very surprised." data-id="owl-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-owl-3" data-story="owl" data-i="3">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="photo">photo</button> <button type="button" class="w" data-w="won">won</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="contest">contest</button> <button type="button" class="w" data-w="for">for</button> <button type="button" class="w" data-w="funny">funny</button> <button type="button" class="w" data-w="animal">animal</button> <button type="button" class="w" data-w="pictures">pictures</button>.</div><div class="zh">這張照片在好笑動物照片比賽中得獎了。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The photo won a contest for funny animal pictures." data-id="owl-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The photo won a contest for funny animal pictures." data-id="owl-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The photo won a contest for funny animal pictures." data-id="owl-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.digitalcameraworld.com/photography/awards-and-competitions/are-you-kidding-me-says-owl-as-small-but-mighty-squirrel-lunges-toward-it-the-photo-is-now-the-winner-of-the-nikon-comedy-wildlife-awards-2026" target="_blank" rel="noopener">📰 原文：Digital Camera World</a></article></div>
+
+<h2 class="sec">New Words <small>本週單字（點一下聽發音）</small></h2>
+<div class="vocab"><button type="button" class="vc w" data-w="otter"><b>otter</b><span class="kk">[ˋɑtɚ]</span><span>水獺</span></button><button type="button" class="vc w" data-w="river"><b>river</b><span class="kk">[ˋrɪvɚ]</span><span>河</span></button><button type="button" class="vc w" data-w="nature"><b>nature</b><span class="kk">[ˋnetʃɚ]</span><span>大自然</span></button><button type="button" class="vc w" data-w="star"><b>star</b><span class="kk">[stɑr]</span><span>星星</span></button><button type="button" class="vc w" data-w="sky"><b>sky</b><span class="kk">[skaɪ]</span><span>天空</span></button><button type="button" class="vc w" data-w="night"><b>night</b><span class="kk">[naɪt]</span><span>晚上</span></button><button type="button" class="vc w" data-w="science"><b>science</b><span class="kk">[ˋsaɪəns]</span><span>科學</span></button><button type="button" class="vc w" data-w="gold"><b>gold</b><span class="kk">[gold]</span><span>金</span></button><button type="button" class="vc w" data-w="medal"><b>medal</b><span class="kk">[ˋmɛdl]</span><span>獎牌</span></button><button type="button" class="vc w" data-w="squirrel"><b>squirrel</b><span class="kk">[ˋskwɝəl]</span><span>松鼠</span></button><button type="button" class="vc w" data-w="owl"><b>owl</b><span class="kk">[aʊl]</span><span>貓頭鷹</span></button><button type="button" class="vc w" data-w="photo"><b>photo</b><span class="kk">[ˋfoto]</span><span>照片</span></button></div>
+
+<h2 class="sec">Play <small>做練習、拿星星</small></h2>
+<section class="act" id="act1"><h3><span class="n">1</span>Match the News</h3><p class="ins">先點左邊的句子，再點右邊對應的圖。</p>
+<div class="match"><div class="mcol"><button type="button" class="mL" data-i="0"><b>A</b><span>Otters swim in a river.</span></button><button type="button" class="mL" data-i="1"><b>B</b><span>Shooting stars light up the sky.</span></button><button type="button" class="mL" data-i="2"><b>C</b><span>Kids won gold medals.</span></button><button type="button" class="mL" data-i="3"><b>D</b><span>A squirrel jumped at an owl.</span></button></div><div class="mcol"><button type="button" class="mR" data-n="1" aria-label="圖 1"><span class="num">1</span><svg viewBox="0 0 200 120" role="img" aria-label="Six gold medals for science"><rect width="200" height="120" fill="#fff1dc"/>
+<g fill="#ffe3bb"><circle cx="20" cy="20" r="16"/><circle cx="184" cy="102" r="20"/></g>
+<rect x="0" y="96" width="200" height="24" fill="#e7c391"/><rect x="0" y="96" width="200" height="4" fill="#d4a86e"/>
+<g transform="translate(26 82)"><path d="M-5 -26 H5 V-12 L14 8 Q16 14 10 14 H-10 Q-16 14 -14 8 L-5 -12Z" fill="#e8f4fb" stroke="#4a7aa8" stroke-width="1.6"/><path d="M-10 2 H10 L13 8 Q14 12 10 12 H-10 Q-14 12 -13 8Z" fill="#6cc07a"/><circle cx="-2" cy="-4" r="1.6" fill="#6cc07a"/><circle cx="3" cy="-10" r="1.2" fill="#6cc07a"/></g>
+<g transform="translate(176 40)" fill="none" stroke="#5b47b0" stroke-width="1.6"><ellipse rx="16" ry="6"/><ellipse rx="16" ry="6" transform="rotate(60)"/><ellipse rx="16" ry="6" transform="rotate(-60)"/><circle r="2.6" fill="#5b47b0"/></g>
+<g transform="translate(60 44)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(100 40)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(140 44)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(60 80)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(100 76)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g><g transform="translate(140 80)"><path d="M-6 -24 L-2 -6 L2 -6 L-2 -24Z" fill="#3a78c9"/><path d="M6 -24 L2 -6 L-2 -6 L2 -24Z" fill="#e2524a"/><circle cx="0" cy="2" r="10" fill="#f2b632"/><circle cx="0" cy="2" r="7" fill="#ffd45c"/><path d="M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z" fill="#f29b20"/></g>
+<g fill="#ffd45c"><path d="M30 30 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2Z"/><path d="M170 74 l1.6 4 l4 1.6 l-4 1.6 l-1.6 4 l-1.6 -4 l-4 -1.6 l4 -1.6Z"/></g>
+</svg></button><button type="button" class="mR" data-n="2" aria-label="圖 2"><span class="num">2</span><svg viewBox="0 0 200 120" role="img" aria-label="A squirrel jumping at a surprised young owl"><rect width="200" height="120" fill="#e3f2d9"/>
+<g fill="#cfe7bf"><circle cx="30" cy="16" r="24"/><circle cx="64" cy="6" r="18"/><circle cx="180" cy="12" r="22"/></g>
+<path d="M200 66 L96 74 Q90 75 90 80 L200 78Z" fill="#8a6440"/><path d="M150 70 Q160 58 172 56" stroke="#8a6440" stroke-width="3" fill="none"/>
+<g fill="#6aa955"><ellipse cx="174" cy="54" rx="7" ry="4" transform="rotate(-20 174 54)"/><ellipse cx="110" cy="84" rx="6" ry="3.5" transform="rotate(20 110 84)"/></g>
+<g transform="translate(140 50)"><ellipse cx="0" cy="4" rx="17" ry="20" fill="#b98d62"/><ellipse cx="0" cy="9" rx="11" ry="13" fill="#eedbbf"/>
+<g fill="#d7b48a"><circle cx="-4" cy="6" r="1.4"/><circle cx="4" cy="10" r="1.4"/><circle cx="-2" cy="14" r="1.4"/><circle cx="4" cy="2" r="1.2"/></g>
+<path d="M-15 -12 L-12 -24 L-5 -15Z M15 -12 L12 -24 L5 -15Z" fill="#9a7048"/>
+<circle cx="-7" cy="-8" r="8" fill="#fff"/><circle cx="7" cy="-8" r="8" fill="#fff"/><circle cx="-7" cy="-8" r="8" fill="none" stroke="#f2b632" stroke-width="2"/><circle cx="7" cy="-8" r="8" fill="none" stroke="#f2b632" stroke-width="2"/>
+<circle cx="-7" cy="-8" r="3.4" fill="#222"/><circle cx="7" cy="-8" r="3.4" fill="#222"/><circle cx="-6" cy="-9.4" r="1" fill="#fff"/><circle cx="8" cy="-9.4" r="1" fill="#fff"/>
+<path d="M-3 -1 L3 -1 L0 4Z" fill="#555"/>
+<g stroke="#f2b632" stroke-width="2" stroke-linecap="round"><line x1="-4" y1="24" x2="-4" y2="28"/><line x1="4" y1="24" x2="4" y2="28"/></g></g>
+<g transform="translate(64 64) rotate(-18)"><path d="M-22 6 Q-44 -4 -38 -26 Q-30 -36 -24 -24 Q-30 -10 -16 0Z" fill="#c96f3a"/>
+<ellipse cx="0" cy="0" rx="18" ry="9" fill="#d98448"/><ellipse cx="2" cy="3" rx="11" ry="4.5" fill="#f3d2ad"/>
+<circle cx="20" cy="-4" r="8" fill="#d98448"/><path d="M16 -11 L18 -17 L21 -11Z" fill="#c96f3a"/><circle cx="23" cy="-5" r="1.6" fill="#222"/><circle cx="28" cy="-2" r="1.3" fill="#3a2a1e"/>
+<path d="M12 4 L22 8 M12 6 L20 12" stroke="#c96f3a" stroke-width="3" stroke-linecap="round"/><path d="M-12 6 L-20 14 M-8 7 L-14 15" stroke="#c96f3a" stroke-width="3" stroke-linecap="round"/></g>
+<g stroke="#9bb98a" stroke-width="1.6" stroke-linecap="round"><line x1="20" y1="82" x2="34" y2="78"/><line x1="18" y1="92" x2="32" y2="88"/><line x1="24" y1="102" x2="36" y2="96"/></g>
+<g fill="none" stroke="#5a4a3a" stroke-width="2.2" stroke-linecap="round"><path d="M8 20 V8 H20"/><path d="M192 20 V8 H180"/><path d="M8 100 V112 H20"/><path d="M192 100 V112 H180"/></g>
+<g font-family="Fredoka,Nunito,sans-serif" font-weight="700" fill="#b5487e" font-size="12"><text x="160" y="24">!</text><text x="166" y="20">!</text></g>
+</svg></button><button type="button" class="mR" data-n="3" aria-label="圖 3"><span class="num">3</span><svg viewBox="0 0 200 120" role="img" aria-label="An otter swimming in a river"><rect width="200" height="120" fill="#d6effa"/>
+<circle cx="30" cy="22" r="11" fill="#ffd45c"/>
+<g fill="#fff"><ellipse cx="120" cy="20" rx="16" ry="6"/><ellipse cx="132" cy="16" rx="10" ry="6"/><ellipse cx="170" cy="28" rx="12" ry="4"/></g>
+<path d="M0 44 Q40 36 80 46 T160 42 T200 44 V60 H0Z" fill="#7cc46a"/>
+<g fill="#4f9a45"><circle cx="20" cy="42" r="9"/><circle cx="34" cy="38" r="11"/><circle cx="176" cy="38" r="10"/><circle cx="190" cy="42" r="8"/></g>
+<rect x="31" y="44" width="5" height="12" fill="#8a6440"/><rect x="179" y="44" width="4" height="10" fill="#8a6440"/>
+<path d="M0 56 Q50 50 100 56 T200 54 V104 Q150 98 100 104 T0 102Z" fill="#4aa3d8"/>
+<g stroke="#8fd0f0" stroke-width="2" stroke-linecap="round" fill="none"><path d="M14 70 q6 -3 12 0"/><path d="M150 66 q6 -3 12 0"/><path d="M40 92 q6 -3 12 0"/><path d="M168 90 q6 -3 12 0"/></g>
+<path d="M0 102 Q50 96 100 104 T200 100 V120 H0Z" fill="#c9a774"/>
+<g fill="#8a6440"><g transform="translate(150 112)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g><g transform="translate(166 108)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g><g transform="translate(182 113)"><ellipse cx="0" cy="0" rx="2.6" ry="2"/><circle cx="-2.6" cy="-3" r=".9"/><circle cx="0" cy="-3.6" r=".9"/><circle cx="2.6" cy="-3" r=".9"/></g></g>
+<g transform="translate(96 78)"><ellipse cx="0" cy="4" rx="40" ry="6" fill="#3b8fc4"/>
+<path d="M28 2 Q46 -2 52 6 Q42 6 30 8Z" fill="#8a5a34"/>
+<ellipse cx="2" cy="0" rx="30" ry="10" fill="#8a5a34"/><ellipse cx="2" cy="-2" rx="20" ry="6" fill="#d9b48a"/>
+<circle cx="-30" cy="-6" r="12" fill="#8a5a34"/><ellipse cx="-30" cy="-2" rx="8" ry="6" fill="#d9b48a"/>
+<circle cx="-38" cy="-15" r="3.2" fill="#8a5a34"/><circle cx="-22" cy="-15" r="3.2" fill="#8a5a34"/>
+<circle cx="-34" cy="-8" r="1.6" fill="#222"/><circle cx="-26" cy="-8" r="1.6" fill="#222"/><ellipse cx="-30" cy="-4" rx="2.2" ry="1.5" fill="#3a2a1e"/>
+<path d="M-32 -1 q2 2 4 0" stroke="#3a2a1e" stroke-width=".9" fill="none"/>
+<ellipse cx="-12" cy="-8" rx="4" ry="2.6" fill="#8a5a34" transform="rotate(-30 -12 -8)"/><ellipse cx="-2" cy="-8" rx="4" ry="2.6" fill="#8a5a34" transform="rotate(30 -2 -8)"/>
+<circle cx="-7" cy="-10" r="4" fill="#9b8a7a"/></g>
+</svg></button><button type="button" class="mR" data-n="4" aria-label="圖 4"><span class="num">4</span><svg viewBox="0 0 200 120" role="img" aria-label="Shooting stars in the night sky"><defs><linearGradient id="sky05" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101848"/><stop offset="1" stop-color="#3b3f8f"/></linearGradient><linearGradient id="tail05" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff6c8"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#sky05)"/>
+<g fill="#fff"><circle cx="14" cy="12" r="1"/><circle cx="44" cy="30" r=".8"/><circle cx="62" cy="8" r="1.2"/><circle cx="100" cy="22" r=".8"/><circle cx="126" cy="10" r="1"/><circle cx="160" cy="34" r=".9"/><circle cx="186" cy="16" r="1.1"/><circle cx="24" cy="54" r=".8"/><circle cx="84" cy="48" r=".7"/><circle cx="140" cy="58" r=".8"/><circle cx="178" cy="60" r=".7"/><circle cx="112" cy="40" r=".6"/></g>
+<circle cx="172" cy="22" r="8" fill="#fff6c8"/><circle cx="176" cy="19" r="7.5" fill="#101848"/>
+<g stroke-linecap="round"><line x1="20" y1="6" x2="62" y2="36" stroke="url(#tail05)" stroke-width="2.4"/><line x1="78" y1="4" x2="112" y2="28" stroke="url(#tail05)" stroke-width="2"/><line x1="120" y1="30" x2="150" y2="52" stroke="url(#tail05)" stroke-width="2.2"/><line x1="40" y1="44" x2="66" y2="62" stroke="url(#tail05)" stroke-width="1.6"/></g>
+<g fill="#fff6c8"><circle cx="62" cy="36" r="2.4"/><circle cx="112" cy="28" r="2"/><circle cx="150" cy="52" r="2.2"/><circle cx="66" cy="62" r="1.6"/></g>
+<path d="M0 92 Q40 74 80 88 T160 84 T200 86 V120 H0Z" fill="#1f2a5a"/>
+<path d="M0 104 Q60 92 120 102 T200 100 V120 H0Z" fill="#152044"/>
+<g transform="translate(150 84)"><rect x="-12" y="-10" width="24" height="16" fill="#2c3a70"/><path d="M-15 -10 L0 -22 L15 -10Z" fill="#2c3a70"/><rect x="-4" y="-5" width="7" height="6" fill="#ffd45c"/></g>
+<g fill="#152044"><path d="M30 96 L38 72 L46 96Z"/><path d="M44 96 L50 80 L56 96Z"/></g>
+</svg></button></div></div></section>
+
+<section class="act" id="act2"><h3><span class="n">2</span>Word Hunt</h3><p class="ins">先點單字的第一個字母，再點最後一個字母（橫的 → 或直的 ↓）。</p>
+<div class="ws"><div class="grid" id="grid"><button type="button" class="cell" data-r="0" data-c="0">D</button><button type="button" class="cell" data-r="0" data-c="1">M</button><button type="button" class="cell" data-r="0" data-c="2">E</button><button type="button" class="cell" data-r="0" data-c="3">D</button><button type="button" class="cell" data-r="0" data-c="4">A</button><button type="button" class="cell" data-r="0" data-c="5">L</button><button type="button" class="cell" data-r="0" data-c="6">Y</button><button type="button" class="cell" data-r="0" data-c="7">G</button><button type="button" class="cell" data-r="1" data-c="0">D</button><button type="button" class="cell" data-r="1" data-c="1">J</button><button type="button" class="cell" data-r="1" data-c="2">W</button><button type="button" class="cell" data-r="1" data-c="3">J</button><button type="button" class="cell" data-r="1" data-c="4">B</button><button type="button" class="cell" data-r="1" data-c="5">O</button><button type="button" class="cell" data-r="1" data-c="6">M</button><button type="button" class="cell" data-r="1" data-c="7">F</button><button type="button" class="cell" data-r="2" data-c="0">S</button><button type="button" class="cell" data-r="2" data-c="1">S</button><button type="button" class="cell" data-r="2" data-c="2">J</button><button type="button" class="cell" data-r="2" data-c="3">B</button><button type="button" class="cell" data-r="2" data-c="4">B</button><button type="button" class="cell" data-r="2" data-c="5">T</button><button type="button" class="cell" data-r="2" data-c="6">V</button><button type="button" class="cell" data-r="2" data-c="7">T</button><button type="button" class="cell" data-r="3" data-c="0">G</button><button type="button" class="cell" data-r="3" data-c="1">O</button><button type="button" class="cell" data-r="3" data-c="2">L</button><button type="button" class="cell" data-r="3" data-c="3">D</button><button type="button" class="cell" data-r="3" data-c="4">D</button><button type="button" class="cell" data-r="3" data-c="5">T</button><button type="button" class="cell" data-r="3" data-c="6">M</button><button type="button" class="cell" data-r="3" data-c="7">S</button><button type="button" class="cell" data-r="4" data-c="0">S</button><button type="button" class="cell" data-r="4" data-c="1">T</button><button type="button" class="cell" data-r="4" data-c="2">A</button><button type="button" class="cell" data-r="4" data-c="3">R</button><button type="button" class="cell" data-r="4" data-c="4">Y</button><button type="button" class="cell" data-r="4" data-c="5">E</button><button type="button" class="cell" data-r="4" data-c="6">H</button><button type="button" class="cell" data-r="4" data-c="7">K</button><button type="button" class="cell" data-r="5" data-c="0">P</button><button type="button" class="cell" data-r="5" data-c="1">S</button><button type="button" class="cell" data-r="5" data-c="2">U</button><button type="button" class="cell" data-r="5" data-c="3">B</button><button type="button" class="cell" data-r="5" data-c="4">M</button><button type="button" class="cell" data-r="5" data-c="5">R</button><button type="button" class="cell" data-r="5" data-c="6">O</button><button type="button" class="cell" data-r="5" data-c="7">Y</button><button type="button" class="cell" data-r="6" data-c="0">G</button><button type="button" class="cell" data-r="6" data-c="1">K</button><button type="button" class="cell" data-r="6" data-c="2">U</button><button type="button" class="cell" data-r="6" data-c="3">R</button><button type="button" class="cell" data-r="6" data-c="4">I</button><button type="button" class="cell" data-r="6" data-c="5">V</button><button type="button" class="cell" data-r="6" data-c="6">E</button><button type="button" class="cell" data-r="6" data-c="7">R</button><button type="button" class="cell" data-r="7" data-c="0">K</button><button type="button" class="cell" data-r="7" data-c="1">W</button><button type="button" class="cell" data-r="7" data-c="2">O</button><button type="button" class="cell" data-r="7" data-c="3">W</button><button type="button" class="cell" data-r="7" data-c="4">L</button><button type="button" class="cell" data-r="7" data-c="5">B</button><button type="button" class="cell" data-r="7" data-c="6">B</button><button type="button" class="cell" data-r="7" data-c="7">F</button></div><div class="wl" id="wl"><span class="wlw" data-w="OTTER">otter</span><span class="wlw" data-w="RIVER">river</span><span class="wlw" data-w="STAR">star</span><span class="wlw" data-w="SKY">sky</span><span class="wlw" data-w="GOLD">gold</span><span class="wlw" data-w="MEDAL">medal</span><span class="wlw" data-w="OWL">owl</span></div></div></section>
+
+<section class="act" id="act3"><h3><span class="n">3</span>Yes or No?</h3><p class="ins">讀一讀，對的按 Yes，錯的按 No。</p><div class="yn"><div class="ynq" data-a="1"><span class="q">1. <button type="button" class="w" data-w="otters">Otters</button> <button type="button" class="w" data-w="swim">swim</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="rivers">rivers</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="0"><span class="q">2. <button type="button" class="w" data-w="you">You</button> <button type="button" class="w" data-w="see">see</button> <button type="button" class="w" data-w="shooting">shooting</button> <button type="button" class="w" data-w="stars">stars</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="day">day</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="1"><span class="q">3. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="taiwan">Taiwan</button> <button type="button" class="w" data-w="students">students</button> <button type="button" class="w" data-w="won">won</button> <button type="button" class="w" data-w="gold">gold</button> <button type="button" class="w" data-w="medals">medals</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="0"><span class="q">4. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="owl">owl</button> <button type="button" class="w" data-w="looked">looked</button> <button type="button" class="w" data-w="very">very</button> <button type="button" class="w" data-w="happy">happy</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div></div></section>
+
+<section class="act" id="act4"><h3><span class="n">4</span>Choose and Write</h3><p class="ins">你最喜歡哪一則？先選一個，再自己把字打進去。</p>
+<div class="chs" id="chs"><button type="button" class="ch" data-v="otters">Otters</button><button type="button" class="ch" data-v="stars">Shooting Stars</button><button type="button" class="ch" data-v="medals">Gold Medals</button><button type="button" class="ch" data-v="owl">Funny Owl</button></div>
+<div class="ilike"><span><button type="button" class="w" data-w="i">I</button> <button type="button" class="w" data-w="like">like</button> <button type="button" class="w" data-w="the">the</button></span><input id="likeIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="寫下你喜歡的"><span>.</span></div>
+<div class="row"><button type="button" class="btn" id="likeChk">✔ 完成</button><button type="button" class="btn" id="likeSay">🔊 唸我的句子</button><button type="button" class="btn" id="likeMic">🎤 我自己說</button><span class="dlmsg" id="likeFb" aria-live="polite"></span></div><div class="fb" aria-live="polite"></div></section>
+
+<h2 class="sec">My Word Book <small>我查過的單字（存在這台裝置）</small></h2>
+<div class="book" id="book"></div>
+<p class="note" id="bookEmpty">還沒有單字。在文章裡點一個字，按「⭐ 加入單字本」就會出現在這裡。</p>
+<div class="row"><button type="button" class="btn" id="bookPlay">🔊 全部唸一次</button><button type="button" class="btn" id="bookClear">清空單字本</button></div>
+
+<h2 class="sec">For Parents <small>家長區</small></h2>
+<div class="parent">
+<b>建議這週這樣分（每次 10–15 分鐘）</b>
+<table><tr><td>週一</td><td>讀「水獺回來了」和「天空中的流星」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。</td></tr><tr><td>週三</td><td>讀「台灣拿到六面金牌」和「好好笑的動物照片」，把不會的字加進單字本。</td></tr><tr><td>週五</td><td>做練習 1 連連看、練習 2 找單字。</td></tr><tr><td>週日</td><td>做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。</td></tr></table>
+<details><summary>看解答</summary><p>1. A→3　B→4　C→1　D→2<br>2. otter（直的）、river（橫的）、star（橫的）、sky（直的）、gold（橫的）、medal（橫的）、owl（橫的）<br>3. 1. Yes　2. No　3. Yes　4. No</p></details>
+<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。沒有 Google 語音服務的平板（例如大陸版平板），會自動改用網站內建的語音小幫手：在平板上直接聽，聲音不會傳到網路上；第一次使用要下載約 70 MB，之後就不用再下載。每次跟讀後都可以按「▶ 聽我唸的」聽自己的聲音，和正確的唸法比一比。</p><p class="asrpick">語音小幫手：<button type="button" class="ic" data-model="tiny">標準</button> <button type="button" class="ic" data-model="base">加強</button><br>「加強」聽得比較準，但每句要多等 1～2 秒，第一次要多下載約 80 MB。只有在用語音小幫手時才有差別。</p></details>
+<p style="margin-top:12px">進度、星星和單字本會存在這台裝置的瀏覽器裡。<button type="button" class="btn" id="resetAll">重新開始這一期</button></p>
+</div>
+
+<footer>Kid Globe News Issue 05 · 家庭自學使用 · 新聞來源：<a href="https://nation.cymru/news/otters-make-a-comeback-across-wales/" target="_blank" rel="noopener">Nation.Cymru（水獺回來了！）</a>、<a href="https://abc7.com/story/geminid-meteor-shower-peaks-weekend-what-know/20147787/" target="_blank" rel="noopener">ABC7（天空中的流星！）</a>、<a href="https://focustaiwan.tw/culture/202612090020" target="_blank" rel="noopener">Focus Taiwan 中央社（台灣拿到六面金牌！）</a>、<a href="https://www.digitalcameraworld.com/photography/awards-and-competitions/are-you-kidding-me-says-owl-as-small-but-mighty-squirrel-lunges-toward-it-the-photo-is-now-the-winner-of-the-nikon-comedy-wildlife-awards-2026" target="_blank" rel="noopener">Digital Camera World（好好笑的動物照片！）</a></footer>
+</div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="單字">
+  <button type="button" class="x" id="popX" aria-label="關閉">×</button>
+  <div class="pw" id="pw"></div><div class="pk" id="pk"></div>
+  <div class="pz"><span class="pp" id="pp"></span><span id="pz"></span></div>
+  <div class="pn" id="pn"></div>
+  <div class="pn" id="pph" hidden></div>
+  <div class="pb"><button type="button" class="btn solid" id="pSay">🔊 聽</button><button type="button" class="btn" id="pSlow">🐢 慢慢聽</button><button type="button" class="btn" id="pSave">⭐ 加入單字本</button></div>
+  <div class="pctx" id="pctxBox"><span class="lbl">在文章裡</span><span id="pctx"></span> <button type="button" class="ic" id="pCtxSay">▶ 聽這句</button></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const DATA = {"issue": "05", "dict": {"39": ["ˋθɝtɪ ˋnaɪn", "數字", "三十九", "唸 thirty-nine"], "50": ["ˋfɪftɪ", "數字", "五十", "唸 fifty"], "a": ["ə", "冠詞", "一個", "在句子裡輕輕唸 [ə]；單獨唸或強調時才唸 [e]"], "about": ["əˋbaʊt", "副詞", "大約", ""], "ago": ["əˋgo", "副詞", "以前", "long ago = 很久以前"], "all": ["ɔl", "形容詞", "全部的", "all six = 六個全部"], "almost": ["ˋɔlmost", "副詞", "差不多、幾乎", ""], "an": ["ən", "冠詞", "一個", "用在母音開頭的字前面：an old tree"], "and": ["ænd", "連接詞", "和", ""], "animal": ["ˋænəml̩", "名詞", "動物", ""], "animals": ["ˋænəml̩z", "名詞", "動物", "animal 的複數"], "are": ["ɑr", "動詞", "是", "they / you 用 are"], "at": ["æt", "介系詞", "在；朝著", "at the best time = 在最好的時候；jumped at = 朝…跳過去"], "back": ["bæk", "副詞", "回來", "be back = 回來了"], "best": ["bɛst", "形容詞", "最好的", "good → better → best"], "better": ["ˋbɛtɚ", "形容詞", "更好的", "good 的比較級；get better = 變好"], "big": ["bɪg", "形容詞", "大的", ""], "bits": ["bɪts", "名詞", "小碎片", "bit 的複數"], "bulgaria": ["bʌlˋgɛrɪə", "名詞", "保加利亞", "歐洲的一個國家"], "can": ["kæn", "助動詞", "可以、能", ""], "come": ["kʌm", "動詞", "來", ""], "contest": ["ˋkɑntɛst", "名詞", "比賽", ""], "countries": ["ˋkʌntrɪz", "名詞", "國家", "country 的複數：y 變 i 加 es"], "country": ["ˋkʌntrɪ", "名詞", "國家", ""], "cute": ["kjut", "形容詞", "可愛的", ""], "day": ["de", "名詞", "天、白天", ""], "december": ["dɪˋsɛmbɚ", "名詞", "十二月", ""], "europe": ["ˋjʊrəp", "名詞", "歐洲", ""], "every": ["ˋɛvrɪ", "形容詞", "每一個", "every December = 每年十二月"], "everywhere": ["ˋɛvrɪˌhwɛr", "副詞", "到處", "every 每個 + where 地方"], "few": ["fju", "形容詞", "很少的", "very few = 非常少"], "find": ["faɪnd", "動詞", "找到", ""], "for": ["fɔr", "介系詞", "為了；給", "在句子裡常輕輕唸 [fɚ]；six gold medals for Taiwan = 台灣的六面金牌"], "from": ["frʌm", "介系詞", "從", ""], "funny": ["ˋfʌnɪ", "形容詞", "好笑的", ""], "geminids": ["ˋdʒɛmənɪdz", "名詞", "雙子座流星雨", "每年十二月的流星雨"], "get": ["gɛt", "動詞", "變得", "get better = 變得更好"], "gold": ["gold", "名詞", "金", "gold medal = 金牌"], "happy": ["ˋhæpɪ", "形容詞", "快樂的", ""], "hour": ["aʊr", "名詞", "小時", "h 不發音喔；an hour 用 an"], "i": ["aɪ", "代名詞", "我", ""], "in": ["ɪn", "介系詞", "在…裡面", ""], "it": ["ɪt", "代名詞", "它", ""], "jumped": ["dʒʌmpt", "動詞", "跳了", "jump 的過去式，ed 唸 [t]"], "kids": ["kɪdz", "名詞", "小孩們", "kid 的複數"], "light": ["laɪt", "動詞", "照亮", "light up = 照亮"], "like": ["laɪk", "動詞", "喜歡", ""], "long": ["lɔŋ", "形容詞", "長的", ""], "look": ["lʊk", "動詞", "看、找", "everywhere they look = 他們找的每個地方"], "looked": ["lʊkt", "動詞", "看起來", "look 的過去式，ed 唸 [t]；looked surprised = 看起來很驚訝"], "man": ["mæn", "名詞", "男人、先生", ""], "medal": ["ˋmɛdl̩", "名詞", "獎牌", ""], "medals": ["ˋmɛdl̩z", "名詞", "獎牌", "medal 的複數"], "nature": ["ˋnetʃɚ", "名詞", "大自然", ""], "night": ["naɪt", "名詞", "晚上", "gh 不發音；night sky = 夜空"], "now": ["naʊ", "副詞", "現在", ""], "of": ["əv", "介系詞", "…的", ""], "one": ["wʌn", "數字", "一", ""], "otter": ["ˋɑtɚ", "名詞", "水獺", ""], "otters": ["ˋɑtɚz", "名詞", "水獺", "otter 的複數"], "owl": ["aʊl", "名詞", "貓頭鷹", ""], "people": ["ˋpipl", "名詞", "人們", ""], "photo": ["ˋfoto", "名詞", "照片", "ph 唸 [f]"], "pictures": ["ˋpɪktʃɚz", "名詞", "圖片、照片", "picture 的複數"], "river": ["ˋrɪvɚ", "名詞", "河", ""], "rivers": ["ˋrɪvɚz", "名詞", "河", "river 的複數"], "rock": ["rɑk", "名詞", "岩石", "space rock = 太空岩石"], "science": ["ˋsaɪəns", "名詞", "科學", "c 不發音"], "see": ["si", "動詞", "看見", "和 sea 發音一樣喔"], "shooting": ["ˋʃutɪŋ", "形容詞", "射出去的", "shooting star = 流星"], "signs": ["saɪnz", "名詞", "痕跡", "sign 的複數，g 不發音；這裡指腳印、便便等痕跡"], "six": ["sɪks", "數字", "六", ""], "sky": ["skaɪ", "名詞", "天空", ""], "space": ["spes", "名詞", "太空", ""], "squirrel": ["ˋskwɝəl", "名詞", "松鼠", ""], "star": ["stɑr", "名詞", "星星", ""], "stars": ["stɑrz", "名詞", "星星", "star 的複數"], "students": ["ˋstjudn̩ts", "名詞", "學生", "student 的複數"], "surprised": ["sɚˋpraɪzd", "形容詞", "驚訝的", ""], "swim": ["swɪm", "動詞", "游泳", ""], "taiwan": ["ˌtaɪˋwɑn", "名詞", "台灣", ""], "that": ["ðæt", "代名詞", "（用來接著說明前面的東西）", "animals that swim = 會游泳的動物"], "the": ["ðə", "冠詞", "這個、那個", "在子音前唸 [ðə]；在母音前唸 [ðɪ]"], "there": ["ðɛr", "副詞", "那裡", "there were = 有（過去）；were there = 在那裡"], "they": ["ðe", "代名詞", "他們、牠們", ""], "time": ["taɪm", "名詞", "時間", "the best time = 最好的時間"], "tiny": ["ˋtaɪnɪ", "形容詞", "很小的", ""], "to": ["tu", "介系詞", "到、去", "在句子裡常輕輕唸 [tə]"], "took": ["tʊk", "動詞", "拿、拍", "take 的過去式；took a photo = 拍了照片"], "up": ["ʌp", "副詞", "向上；完全地", "light up = 照亮"], "very": ["ˋvɛrɪ", "副詞", "非常", ""], "wales": ["welz", "名詞", "威爾斯", "英國的一部分"], "was": ["wɑz", "動詞", "是（過去）", "is 的過去式"], "went": ["wɛnt", "動詞", "去了", "go 的過去式"], "were": ["wɝ", "動詞", "是（過去）", "are 的過去式"], "won": ["wʌn", "動詞", "贏得", "win 的過去式，和 one 發音一樣"], "you": ["ju", "代名詞", "你", ""], "young": ["jʌŋ", "形容詞", "年幼的", "a young owl = 小貓頭鷹"]}, "stories": {"otter": ["Otters are cute animals that swim in rivers.", "Long ago, there were very few otters in Wales.", "Now people find otter signs almost everywhere they look!", "Nature can get better!"], "stars": ["Shooting stars are tiny bits of space rock.", "Every December, the Geminids light up the night sky.", "At the best time, you can see about 50 in one hour!", "They come from a big space rock."], "medals": ["Six students from Taiwan went to a big science contest.", "It was in Bulgaria, a country in Europe.", "Kids from 39 countries were there.", "All six Taiwan students won gold medals!"], "owl": ["A man took a funny photo of a squirrel and an owl.", "The squirrel jumped at a young owl!", "The owl looked very surprised.", "The photo won a contest for funny animal pictures."]}, "titles": {"otter": "The Otters Are Back!", "stars": "Shooting Stars in the Sky!", "medals": "Six Gold Medals for Taiwan!", "owl": "A Funny Animal Photo!"}, "matchAns": {"0": 3, "1": 4, "2": 1, "3": 2}, "grid": [["D", "M", "E", "D", "A", "L", "Y", "G"], ["D", "J", "W", "J", "B", "O", "M", "F"], ["S", "S", "J", "B", "B", "T", "V", "T"], ["G", "O", "L", "D", "D", "T", "M", "S"], ["S", "T", "A", "R", "Y", "E", "H", "K"], ["P", "S", "U", "B", "M", "R", "O", "Y"], ["G", "K", "U", "R", "I", "V", "E", "R"], ["K", "W", "O", "W", "L", "B", "B", "F"]], "wsWords": ["OTTER", "RIVER", "STAR", "SKY", "GOLD", "MEDAL", "OWL"], "say": {"39": "thirty-nine", "50": "fifty"}, "speak": [["39 countries", "thirty-nine countries"], ["about 50", "about fifty"]], "choiceWords": ["otters", "stars", "medals", "owl"]};
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const KEY = "kgn-" + DATA.issue;
+let st = { stars: {}, book: [], zh: true, slow: false, match: {}, found: [], yn: {}, like: "" };
+try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); if (v) st = Object.assign(st, v); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
+function award(key, n = 1) { if ((st.stars[key] || 0) >= n) return false; st.stars[key] = n; save(); renderStars(); return true; }
+function renderStars() { const n = Object.values(st.stars).reduce((a, b) => a + b, 0); $("#stars").textContent = "⭐ " + n; }
+
+/* ---------- speech ---------- */
+let ttsOff = false;
+const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+function rate() { return st.slow ? 0.72 : 1; }
+function setStop(on) { $("#stopBtn").hidden = !on; }
+function clearNow() { $$(".sent.now").forEach(e => e.classList.remove("now")); $$(".readall[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = "▶ 唸整篇"; }); }
+function hideSound(msg) { ttsOff = true; $$(".play1,.rep,.readall,#pSay,#pSlow,#pCtxSay,#likeSay,#bookPlay").forEach(b => b.hidden = true); $$(".vc").forEach(b => b.title = ""); const n = $("#sndNote"); n.textContent = msg; n.hidden = false; }
+function enVoice() { const vs = synth.getVoices(); return vs.find(v => /en-US/i.test(v.lang) && /Google|Natural|Microsoft/i.test(v.name)) || vs.find(v => /^en/i.test(v.lang)); }
+/* small words a voice misreads when said alone: say them with the next word of their sentence */
+const SMALL = new Set(["a","an","the","to","for","by","in","on","with","that","was","are","can","them","is","it","and","so","there","this","you","of","at","from","or","as","be","will","may","not","too","up"]);
+const FALLBACK = { a: "a cat", an: "an apple", the: "the sun", to: "go to school", for: "for you", by: "by the sea", in: "in the box", on: "on the bed", with: "with me", that: "that is good", was: "it was", are: "we are", can: "I can", them: "see them", is: "it is", it: "it is", and: "you and me", so: "so big", there: "over there", this: "this is", you: "thank you", of: "a lot of", at: "at home", from: "from here", or: "yes or no", as: "as big as", be: "will be", will: "I will", may: "you may", not: "is not", too: "me too", up: "look up" };
+function phraseFor(w, ctx) {
+  if (!SMALL.has(w)) return "";
+  if (ctx) { const t = ctx.match(/[A-Za-z0-9][A-Za-z0-9'\-]*/g) || []; const i = t.findIndex(x => x.toLowerCase() === w);
+    if (i >= 0 && i < t.length - 1) return t[i] + " " + t[i + 1]; if (i > 0) return t[i - 1] + " " + t[i]; }
+  return FALLBACK[w] || "";
+}
+function spoken(t) { (DATA.speak || []).forEach(([a, b]) => { t = t.split(a).join(b); }); return t; }
+function say(lines) { // lines: [{text,id}]
+  if (ttsOff) return;
+  lines = lines.map(l => ({ text: spoken(l.text), id: l.id }));
+  if (synth) {
+    synth.cancel(); const v = enVoice();
+    lines.forEach((l, i) => { const u = new SpeechSynthesisUtterance(l.text); u.lang = "en-US"; if (v) u.voice = v; u.rate = st.slow ? 0.7 : 0.95;
+      u.onstart = () => { markLine(l.id); setStop(true); };
+      u.onend = () => { if (i === lines.length - 1) { clearNow(); setStop(false); } };
+      synth.speak(u); });
+  }
+}
+function markLine(id) { $$(".sent.now").forEach(e => e.classList.remove("now")); if (!id) return; const el = document.getElementById("s-" + id.replace(/-r\d$/, "")); if (el) el.classList.add("now"); }
+function stopAll() { if (synth) synth.cancel(); clearNow(); setStop(false); }
+$("#stopBtn").addEventListener("click", stopAll);
+
+/* ---------- toolbar ---------- */
+function applySettings() {
+  document.body.classList.toggle("nozh", !st.zh);
+  $("#zhOn").setAttribute("aria-pressed", st.zh); $("#zhOff").setAttribute("aria-pressed", !st.zh);
+  $("#spdN").setAttribute("aria-pressed", !st.slow); $("#spdS").setAttribute("aria-pressed", st.slow);
+}
+$("#zhOn").onclick = () => { st.zh = true; save(); applySettings(); };
+$("#zhOff").onclick = () => { st.zh = false; save(); applySettings(); };
+$("#spdN").onclick = () => { st.slow = false; save(); applySettings(); };
+$("#spdS").onclick = () => { st.slow = true; save(); applySettings(); };
+
+/* ---------- reading ---------- */
+$$(".readall").forEach(b => b.addEventListener("click", () => {
+  if (b.hasAttribute("data-on")) { stopAll(); return; }
+  stopAll(); const id = b.dataset.story;
+  b.setAttribute("data-on", ""); b.textContent = "⏹ 停";
+  say(DATA.stories[id].map((t, i) => ({ text: t, id: id + "-" + i })));
+}));
+$$(".play1").forEach(b => b.addEventListener("click", () => say([{ text: b.dataset.say, id: b.dataset.id }])));
+$$(".rep").forEach(b => b.addEventListener("click", () => say([0, 1, 2].map(k => ({ text: b.dataset.say, id: b.dataset.id + "-r" + k })))));
+
+/* ---------- word popover ---------- */
+const pop = $("#pop"); let popWord = "", popCtx = "", popPhrase = "", lastSel = null;
+function ctxOf(el) { const s = el.closest(".sent"); if (s) return DATA.stories[s.dataset.story][+s.dataset.i]; const h = el.closest("h3"); if (h && h.closest(".story")) return DATA.titles[h.closest(".story").id]; const q = el.closest(".ynq .q"); if (q) return q.textContent.replace(/^\d+\.\s*/, ""); return ""; }
+function openPop(el) {
+  const w = el.dataset.w; const d = DATA.dict[w] || ["", "", "（還沒有中文解釋）", ""];
+  popWord = w; popCtx = el.classList.contains("vc") ? "" : ctxOf(el);
+  if (lastSel) lastSel.classList.remove("sel"); lastSel = el; el.classList.add("sel");
+  $("#pw").textContent = el.classList.contains("vc") ? w : el.textContent;
+  $("#pk").textContent = d[0] ? "KK [" + d[0] + "]" : "";
+  $("#pp").textContent = d[1]; $("#pp").hidden = !d[1]; $("#pz").textContent = d[2]; $("#pn").textContent = d[3];
+  popPhrase = phraseFor(w, popCtx);
+  const phEl = $("#pph"); phEl.hidden = !popPhrase; phEl.textContent = popPhrase ? "🔊 這種小字要跟旁邊的字一起唸才準，所以會唸「" + popPhrase + "」。" : "";
+  $("#pctx").textContent = popCtx; $("#pctxBox").hidden = !popCtx;
+  $("#pSave").textContent = st.book.includes(w) ? "✓ 已在單字本" : "⭐ 加入單字本";
+  pop.hidden = false;
+  const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let left = Math.min(Math.max(16, r.left), window.innerWidth - pw - 16);
+  let top = r.bottom + 8; if (top + ph > window.innerHeight - 12) top = Math.max(12, r.top - ph - 8);
+  pop.style.left = left + "px"; pop.style.top = top + "px";
+  say([{ text: popPhrase || sayText(w, el.textContent), id: "" }]);
+}
+function sayText(w, shown) { return (DATA.say || {})[w] || FALLBACK_ALONE(w) || shown || w; }
+function FALLBACK_ALONE(w) { return SMALL.has(w) ? FALLBACK[w] : ""; }
+function closePop() { pop.hidden = true; if (lastSel) lastSel.classList.remove("sel"); }
+document.addEventListener("click", e => {
+  const w = e.target.closest(".w"); if (w) { e.stopPropagation(); openPop(w); return; }
+  if (!pop.hidden && !e.target.closest("#pop")) closePop();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !pop.hidden) { e.preventDefault(); closePop(); } });
+$("#popX").onclick = closePop;
+$("#pSay").onclick = () => say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]);
+$("#pSlow").onclick = () => { const s = st.slow; st.slow = true; say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]); st.slow = s; };
+$("#pCtxSay").onclick = () => say([{ text: popCtx, id: "" }]);
+$("#pSave").onclick = () => { if (!st.book.includes(popWord)) { st.book.push(popWord); save(); renderBook(); toast("已加入單字本 ⭐"); } $("#pSave").textContent = "✓ 已在單字本"; };
+
+/* ---------- word book ---------- */
+function renderBook() {
+  const b = $("#book"); b.textContent = "";
+  st.book.forEach(w => { const d = DATA.dict[w] || ["", "", "", ""]; const el = document.createElement("span"); el.className = "bk";
+    const bw = document.createElement("b"); bw.textContent = w; const z = document.createElement("span"); z.textContent = d[2];
+    const p = document.createElement("button"); p.type = "button"; p.textContent = "🔊"; p.setAttribute("aria-label", "聽 " + w); p.onclick = () => say([{ text: sayText(w), id: "" }]);
+    const x = document.createElement("button"); x.type = "button"; x.textContent = "×"; x.setAttribute("aria-label", "移除 " + w); x.onclick = () => { st.book = st.book.filter(k => k !== w); save(); renderBook(); };
+    el.append(bw, z, p, x); b.append(el); });
+  $("#bookEmpty").hidden = st.book.length > 0;
+}
+$("#bookPlay").onclick = () => { if (st.book.length) say(st.book.map(w => ({ text: sayText(w), id: "" }))); };
+$("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
+
+/* ---------- follow-read (dictation) ----------
+   Two ways to listen:
+   1. "native": the browser's speech recognition (works on devices with Google's speech service, iPad / iPhone).
+   2. "local":  record here, then recognise on this device with the site's own Whisper model (../../asr/).
+      Used when the browser has no recognition, or its speech service never starts (tablets without Google).
+   If the local model cannot be used, the child can still compare: play the sentence, then their own recording. */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
+const AC = window.AudioContext || window.webkitAudioContext;
+const CAN_LOCAL = !!(window.Worker && window.WebAssembly && AC && window.OfflineAudioContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+let asrModel = "tiny"; try { if (localStorage.getItem("kgn-asr-model") === "base") asrModel = "base"; } catch (e) {}
+const ASR_MB = { tiny: "約 70 MB", base: "約 105 MB" }, ASR_NAME = { tiny: "標準", base: "加強" };
+function asrUrl() { return "../../asr/worker.js?v=3" + (asrModel === "base" ? "&m=base" : ""); }
+let micGen = 0, watchdog = null, loc = null;
+let mode = ""; try { mode = localStorage.getItem("kgn-asr") || ""; } catch (e) {}
+if (!SR) mode = "local";
+function setMode(m) { mode = m; try { localStorage.setItem("kgn-asr", m); } catch (e) {} }
+const NUM = { one: "1", seventeen: "17", hundred: "100" };
+function norm(s) { return s.toLowerCase().replace(/[’']/g, "").split(/[^a-z0-9-]+/).filter(Boolean).flatMap(t => t.split("-")); }
+function scoreLine(target, got) {
+  const g = norm(got); const bag = {}; g.forEach(t => { bag[t] = (bag[t] || 0) + 1; if (NUM[t]) bag[NUM[t]] = (bag[NUM[t]] || 0) + 1; }); // "one" also counts as "1"
+  for (let k = 0; k < g.length - 1; k++) { const j = g[k] + g[k + 1]; bag[j] = (bag[j] || 0) + 1; } // "pup fish" counts as "pupfish"
+  if (bag["nineteen"] || bag["seventy"]) bag["1977"] = 1;
+  const html = []; let ok = 0, n = 0; const re = /[A-Za-z0-9][A-Za-z0-9'\-]*/g; let m, i = 0;
+  const frag = document.createDocumentFragment();
+  while ((m = re.exec(target))) { frag.append(target.slice(i, m.index)); const parts = m[0].toLowerCase().replace(/[’']/g, "").split("-"); const hit = parts.every(p => bag[p] > 0); parts.forEach(p => { if (bag[p] > 0) bag[p]--; });
+    const sp = document.createElement("span"); sp.className = hit ? "ok" : "miss"; sp.textContent = m[0]; frag.append(sp); n++; if (hit) ok++; i = m.index + m[0].length; }
+  frag.append(target.slice(i)); return { frag, ok, n };
+}
+function showHeard(li) { const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + ((heard + " " + partial).trim() || "…"); fb.append(h); }
+function fbMsg(li, msg, level) {
+  const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = msg; fb.append(h);
+  if (level) { const bar = document.createElement("span"); bar.className = "lvl"; fb.append(bar); }
+}
+function micLabel(b) { return b.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; }
+function resetMicBtns() { $$(".mic[data-on],#likeMic[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = micLabel(b); }); }
+let mineAudio = null;
+function compareRow(target, url) { // ▶ the sentence, then ▶ my own voice
+  const row = document.createElement("div"); row.className = "cmp";
+  if (target) { const a = document.createElement("button"); a.type = "button"; a.className = "ic"; a.textContent = "▶ 聽正確的"; a.onclick = () => say([{ text: target, id: "" }]); if (ttsOff) a.hidden = true; row.append(a); }
+  const b = document.createElement("button"); b.type = "button"; b.className = "ic"; b.textContent = "▶ 聽我唸的";
+  b.onclick = () => { stopAll(); if (mineAudio) mineAudio.pause(); mineAudio = new Audio(url); mineAudio.play().catch(() => {}); }; row.append(b);
+  return row;
+}
+function finishMic(extra) {
+  if (!active) return; const { li, target, key } = active; active = null; clearTimeout(finTimer); clearTimeout(watchdog);
+  resetMicBtns();
+  const got = heard.trim(); const fb = $(".fb", li); fb.textContent = "";
+  const url = extra && extra.url;
+  if (extra && extra.compare) { // no recognition available: compare by ear
+    const h = document.createElement("div"); h.className = "heard"; h.textContent = extra.compare; fb.append(h);
+    if (url) fb.append(compareRow(target, url));
+    if (key !== "like") award("read-" + key, 1); return;
+  }
+  if (!got) { fb.textContent = micErr || "沒有聽到聲音，再試一次，靠近一點說喔。"; return; }
+  if (key === "like") { checkLike(got); if (url) fb.append(compareRow("", url)); return; }
+  const r = scoreLine(target, got); const pct = Math.round(100 * r.ok / r.n); const s = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
+  const line = document.createElement("div"); line.append(r.frag);
+  const sc = document.createElement("div"); sc.className = "score"; sc.textContent = `唸對 ${r.ok} / ${r.n} 個字　${"⭐".repeat(s) || "加油！再試一次"}`;
+  const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got + (extra && extra.tag ? "　（" + extra.tag + "小幫手）" : "");
+  fb.append(line, sc, h); if (url) fb.append(compareRow(target, url)); if (s) award("read-" + key, s);
+}
+function startMic(btn, li, target, key) {
+  if (active) { // second tap = "I'm done"
+    if (loc) stopLocal(); else if (rec && !active.local) { try { rec.stop(); } catch (e) {} }
+    return;
+  }
+  stopAll(); heard = ""; partial = ""; micErr = ""; active = { btn, li, target, key };
+  btn.setAttribute("data-on", ""); btn.textContent = "✋ 唸完了";
+  if (mode === "local" || !SR) { if (CAN_LOCAL) startLocal(); else { micErr = "這個瀏覽器不支援跟讀。"; finishMic(); } return; }
+  startNative();
+}
+
+/* 1. browser speech recognition, with a watchdog: some tablets accept start() but their speech service never answers */
+function startNative() {
+  const gen = ++micGen; const { li } = active; let alive = false;
+  rec = new SR(); rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+  rec.onaudiostart = () => { alive = true; };
+  rec.onresult = e => { if (gen !== micGen) return; alive = true; let fin = "", part = ""; for (let i = 0; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + " "; else part += r[0].transcript; } heard = fin; partial = part; showHeard(li); };
+  rec.onerror = e => {
+    if (gen !== micGen) return;
+    if (e.error === "not-allowed") micErr = "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。";
+    else if (["network", "service-not-allowed", "language-not-supported"].includes(e.error) && CAN_LOCAL) { toLocal(); return; }
+    else if (e.error === "no-speech") micErr = "";
+    else if (e.error !== "aborted") micErr = "現在沒辦法聽，等一下再試。";
+  };
+  rec.onend = () => { if (gen !== micGen) return; if (!heard.trim() && partial) heard = partial; finishMic(); };
+  try { rec.start(); } catch (err) { if (CAN_LOCAL) { toLocal(); return; } active = null; resetMicBtns(); return; }
+  showHeard(li);
+  clearTimeout(watchdog); watchdog = setTimeout(() => { if (gen === micGen && active && !alive && CAN_LOCAL) toLocal(); }, 3000);
+}
+function toLocal() { // the browser's speech service does not work here: use the site's own recogniser from now on
+  micGen++; clearTimeout(watchdog); const r = rec; rec = null; try { r && r.abort(); } catch (e) {}
+  setMode("local"); toast("改用網站內建的語音小幫手");
+  if (active) startLocal();
+}
+
+/* 2. record here, recognise with the site's own Whisper model */
+let asrW = null, asrReady = null, asrPct = 0, asrIds = 0; const asrWait = {};
+function asrLoad() {
+  if (asrReady) return asrReady;
+  asrReady = new Promise((res, rej) => {
+    try { asrW = new Worker(asrUrl(), { type: "module" }); } catch (e) { rej(e); return; }
+    asrW.onerror = e => rej(new Error("worker " + (e.message || "")));
+    asrW.onmessage = e => { const m = e.data || {};
+      if (m.type === "progress") asrPct = m.total ? Math.min(99, Math.round(100 * m.loaded / m.total)) : asrPct;
+      else if (m.type === "ready") { asrPct = 100; res(); }
+      else if (m.type === "error" && m.where === "load") rej(new Error(m.message));
+      else if ((m.type === "result" || m.type === "error") && asrWait[m.id]) { const w = asrWait[m.id]; delete asrWait[m.id]; m.type === "result" ? w.res(m.text) : w.rej(new Error(m.message)); } };
+    asrW.postMessage({ type: "load" });
+  });
+  asrReady.catch(() => { asrReady = null; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; }); // allow another try later
+  return asrReady;
+}
+function setAsrModel(m) {
+  if (m !== "base") m = "tiny"; try { localStorage.setItem("kgn-asr-model", m); } catch (e) {}
+  if (m !== asrModel) { asrModel = m; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; asrReady = null; asrPct = 0;
+    Object.keys(asrWait).forEach(k => { asrWait[k].rej(new Error("model changed")); delete asrWait[k]; });
+    if (mode === "local" && CAN_LOCAL) asrLoad().catch(() => {}); }
+  renderAsrPick();
+}
+function renderAsrPick() { $$(".asrpick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.model === asrModel)); }
+$$(".asrpick button").forEach(b => b.addEventListener("click", () => { setAsrModel(b.dataset.model); toast("語音小幫手：" + ASR_NAME[asrModel]); }));
+renderAsrPick();
+function asrRun(audio, ms) {
+  return new Promise((res, rej) => { const id = ++asrIds; asrWait[id] = { res, rej }; asrW.postMessage({ type: "run", id, audio }, [audio.buffer]);
+    setTimeout(() => { if (asrWait[id]) { delete asrWait[id]; rej(new Error("timeout")); } }, ms); });
+}
+function until(p, ms) { return Promise.race([p.then(() => true, () => false), new Promise(r => setTimeout(() => r(false), ms))]); }
+function cleanText(t) { return (t || "").replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*/g, " ").replace(/\s+/g, " ").trim(); }
+function joinPcm(chunks) { let len = 0; chunks.forEach(c => len += c.length); const out = new Float32Array(len); let o = 0; chunks.forEach(c => { out.set(c, o); o += c.length; }); return out; }
+function quick16k(pcm, rate) { // fast linear resample, only for the live preview
+  if (rate === 16000) return pcm.slice();
+  const n = Math.floor(pcm.length * 16000 / rate), out = new Float32Array(n), k = rate / 16000;
+  for (let i = 0; i < n; i++) { const x = i * k, j = Math.floor(x), f = x - j; out[i] = pcm[j] * (1 - f) + (pcm[j + 1] || 0) * f; }
+  return out;
+}
+function liveLine(li, L) { // "🎙️ 我聽到：…" while recording, keeps the level bar
+  const h = $(".fb .heard", li); if (!h) return;
+  const ready = asrPct >= 100;
+  h.textContent = L.live ? "🎙️ 我聽到：" + L.live + " …" : ready || !asrReady ? "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）" : "🎙️ 請說…（語音小幫手下載中 " + asrPct + "%，說完會一起聽）";
+}
+function livePreview(L, li) { // recognise what was said so far, one run at a time
+  if (L.busy || asrPct < 100 || !asrW || L.spoke < 0.3 || L.t - L.lastRun < 0.5) return;
+  L.busy = true; L.lastRun = L.t; const upto = L.t;
+  L.pending = asrRun(quick16k(joinPcm(L.chunks), L.ctx.sampleRate), 15000)
+    .then(t => { const c = cleanText(t); L.done = { text: c, upto }; if (loc === L) { L.live = c; liveLine(li, L); } return c; });
+  L.pendingUpto = upto;
+  L.pending.catch(() => {}).then(() => { L.busy = false; });
+}
+function startLocal() {
+  const gen = ++micGen; const { li } = active;
+  asrLoad().catch(() => {});
+  fbMsg(li, "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）", true);
+  navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
+    if (gen !== micGen || !active) { stream.getTracks().forEach(t => t.stop()); return; }
+    let ctx, src; // record at 16 kHz when the browser allows it (what the model wants)
+    try { ctx = new AC({ sampleRate: 16000 }); src = ctx.createMediaStreamSource(stream); }
+    catch (e) { try { ctx && ctx.close(); } catch (e2) {} ctx = new AC(); src = ctx.createMediaStreamSource(stream); }
+    const proc = ctx.createScriptProcessor(4096, 1, 1);
+    const L = { gen, stream, ctx, proc, chunks: [], spoke: 0, quiet: 0, t: 0, lastRun: 0, lastLine: 0, busy: false, live: "" }; loc = L;
+    proc.onaudioprocess = e => {
+      if (loc !== L) return;
+      const d = e.inputBuffer.getChannelData(0); L.chunks.push(new Float32Array(d));
+      let s = 0; for (let i = 0; i < d.length; i++) s += d[i] * d[i]; const rms = Math.sqrt(s / d.length); const dt = d.length / ctx.sampleRate; L.t += dt;
+      const bar = $(".fb .lvl", li); if (bar) bar.style.width = Math.min(100, Math.round(rms * 900)) + "%";
+      if (rms > 0.015) { L.spoke += dt; L.quiet = 0; } else if (L.spoke > 0.2) L.quiet += dt;
+      if (L.t - L.lastLine > 0.5) { L.lastLine = L.t; liveLine(li, L); }
+      livePreview(L, li);
+      if ((L.spoke > 0.2 && L.quiet > 1.4) || L.t > 15 || (L.spoke < 0.2 && L.t > 7)) stopLocal();
+    };
+    src.connect(proc); proc.connect(ctx.destination);
+    if (ctx.state === "suspended") ctx.resume().catch(() => {});
+  }).catch(err => {
+    if (gen !== micGen) return;
+    micErr = err && (err.name === "NotAllowedError" || err.name === "SecurityError") ? "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。" : "打不開麥克風，等一下再試。";
+    finishMic();
+  });
+}
+async function stopLocal() {
+  const L = loc; if (!L) return; loc = null;
+  try { L.proc.disconnect(); } catch (e) {} L.stream.getTracks().forEach(t => t.stop()); const rate = L.ctx.sampleRate; L.ctx.close().catch(() => {});
+  if (!active || L.gen !== micGen) return; const { li } = active;
+  const pcm = joinPcm(L.chunks);
+  let a16; try { a16 = await resample(pcm, rate, 16000); } catch (e) { a16 = null; }
+  if (!a16) { micErr = "錄音失敗，再試一次。"; finishMic(); return; }
+  const url = URL.createObjectURL(wav(a16, 16000));
+  if (L.spoke < 0.2) { heard = ""; finishMic({ url }); return; }
+  const showWait = () => fbMsg(li, asrPct >= 100 ? (L.live ? "🤖 我聽到：" + L.live + " …（再確認一次）" : "🤖 正在聽你唸了什麼…") : "🤖 第一次使用要下載語音小幫手（" + ASR_MB[asrModel] + "），請等一下… " + asrPct + "%");
+  showWait(); const tick = setInterval(showWait, 500);
+  const ready = await until(asrLoad(), 60000);
+  if (!ready) { clearInterval(tick); finishMic({ url, compare: asrReady ? "語音小幫手還在下載（" + asrPct + "%），先自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？好了以後再按 🎤 就會打分數。" : "這台裝置沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); return; }
+  try {
+    // if a live run already heard everything up to the end of the speech, use it instead of waiting for another run
+    const end = L.t - L.quiet - 0.05; let text = null;
+    if (L.busy && L.pendingUpto >= end) text = await L.pending.catch(() => null);
+    else if (!L.busy && L.done && L.done.upto >= end) text = L.done.text;
+    if (text == null) text = cleanText(await asrRun(a16, 20000));
+    clearInterval(tick); heard = text; finishMic({ url, tag: ASR_NAME[asrModel] });
+  }
+  catch (e) { clearInterval(tick); if (L.live) { heard = L.live; finishMic({ url }); return; } finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
+}
+async function resample(pcm, from, to) {
+  if (from === to) return pcm;
+  const n = Math.max(1, Math.ceil(pcm.length * to / from)); const off = new OfflineAudioContext(1, n, to);
+  const b = off.createBuffer(1, pcm.length, from); b.copyToChannel(pcm, 0);
+  const s = off.createBufferSource(); s.buffer = b; s.connect(off.destination); s.start();
+  return (await off.startRendering()).getChannelData(0).slice();
+}
+function wav(f, rate) {
+  const buf = new ArrayBuffer(44 + f.length * 2); const v = new DataView(buf); const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  w(0, "RIFF"); v.setUint32(4, 36 + f.length * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, f.length * 2, true);
+  for (let i = 0; i < f.length; i++) { const x = Math.max(-1, Math.min(1, f[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true); }
+  return new Blob([buf], { type: "audio/wav" });
+}
+if (mode === "local" && CAN_LOCAL) setTimeout(() => { try { asrLoad().catch(() => {}); } catch (e) {} }, 1500);
+$$(".mic").forEach(b => b.addEventListener("click", () => startMic(b, b.closest(".sent"), b.dataset.target, b.dataset.id)));
+
+/* ---------- activity 1: match ---------- */
+let pickL = null, pickR = null;
+function renderMatch() {
+  $$(".mL").forEach(b => { const i = b.dataset.i; const done = st.match[i]; b.classList.toggle("done", !!done); let p = $(".pair", b); if (done) { if (!p) { p = document.createElement("span"); p.className = "pair"; b.append(p); } p.textContent = "→ " + done; } else if (p) p.remove(); });
+  const used = Object.values(st.match).map(String); $$(".mR").forEach(b => b.classList.toggle("done", used.includes(b.dataset.n)));
+}
+function tryMatch() {
+  if (pickL == null || pickR == null) return;
+  const L = $(`.mL[data-i="${pickL}"]`), R = $(`.mR[data-n="${pickR}"]`);
+  if (DATA.matchAns[pickL] === +pickR) { st.match[pickL] = +pickR; save(); award("m" + pickL); renderMatch(); say([{ text: L.textContent.replace(/^[A-D]/, "").replace(/→.*/, "").trim(), id: "" }]); }
+  else { [L, R].forEach(e => { e.classList.remove("shake"); void e.offsetWidth; e.classList.add("shake"); }); }
+  L.classList.remove("pick"); R.classList.remove("pick"); pickL = pickR = null;
+}
+$$(".mL").forEach(b => b.addEventListener("click", () => { if (st.match[b.dataset.i]) return; $$(".mL").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickL = b.dataset.i; tryMatch(); }));
+$$(".mR").forEach(b => b.addEventListener("click", () => { if (b.classList.contains("done")) return; $$(".mR").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickR = b.dataset.n; tryMatch(); }));
+
+/* ---------- activity 2: word hunt ---------- */
+let start = null;
+const G = DATA.grid;
+function cellsBetween(a, b) { if (a.r !== b.r && a.c !== b.c) return null; const dr = Math.sign(b.r - a.r), dc = Math.sign(b.c - a.c); const out = []; let r = a.r, c = a.c; while (true) { out.push({ r, c }); if (r === b.r && c === b.c) break; r += dr; c += dc; } return out; }
+function renderHunt() {
+  $$(".cell").forEach(x => x.classList.remove("found"));
+  st.found.forEach(f => f.cells.forEach(([r, c]) => $(`.cell[data-r="${r}"][data-c="${c}"]`).classList.add("found")));
+  $$(".wlw").forEach(w => w.classList.toggle("got", st.found.some(f => f.w === w.dataset.w)));
+}
+$$(".cell").forEach(b => b.addEventListener("click", () => {
+  const p = { r: +b.dataset.r, c: +b.dataset.c };
+  if (!start) { start = p; b.classList.add("start"); return; }
+  $(".cell.start") && $(".cell.start").classList.remove("start");
+  const cs = cellsBetween(start, p); start = null; if (!cs || cs.length < 2) return;
+  const s = cs.map(q => G[q.r][q.c]).join(""); const w = DATA.wsWords.find(x => x === s || x === [...s].reverse().join(""));
+  if (w && !st.found.some(f => f.w === w)) { st.found.push({ w, cells: cs.map(q => [q.r, q.c]) }); save(); award("ws-" + w); renderHunt(); say([{ text: w.toLowerCase(), id: "" }]); if (st.found.length === DATA.wsWords.length) toast("全部找到了！太棒了 ⭐"); }
+  else if (!w) toast("不是單字表裡的字，再找找看");
+}));
+
+/* ---------- activity 3: yes / no ---------- */
+$$(".ynq").forEach((q, i) => {
+  const bs = $$(".ynb button", q);
+  function paint() { const v = st.yn[i]; bs.forEach(b => { b.classList.remove("right", "wrong"); if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }
+  bs.forEach(b => b.addEventListener("click", () => { const v = +b.dataset.v; st.yn[i] = v; save(); paint();
+    const f = $(".ynf", q); if (v === +q.dataset.a) { f.textContent = "答對了！"; award("yn" + i); } else { f.textContent = "再讀一次文章找找看喔。"; } }));
+  paint(); if (st.yn[i] != null) $(".ynf", q).textContent = st.yn[i] === +q.dataset.a ? "答對了！" : "";
+});
+
+/* ---------- activity 4: choose & write ---------- */
+let choice = st.like || "";
+function renderChoice() { $$(".ch").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === choice)); }
+$$(".ch").forEach(b => b.addEventListener("click", () => { choice = b.dataset.v; st.like = choice; save(); renderChoice(); $("#likeIn").focus(); }));
+function checkLike(spoken) {
+  const fb = $("#likeFb"); const typed = ($("#likeIn").value || "").trim().toLowerCase();
+  if (spoken != null) { const g = norm(spoken); const hit = g.includes("like") && (g.includes(choice) || g.some(t => DATA.choiceWords.some(c => t === c || t + "s" === c || t === c + "s")));
+    fb.textContent = "我聽到：" + spoken + (hit ? "　說得很好！⭐" : "　再試一次：I like the …"); if (hit) award("like-say"); return; }
+  if (!choice) { fb.textContent = "先選一個你喜歡的。"; return; }
+  if (typed === choice) { fb.textContent = "寫對了！⭐"; award("like-write"); }
+  else if (!typed) fb.textContent = "把「" + choice + "」打進格子裡。";
+  else fb.textContent = "拼字再看一次：" + choice;
+}
+$("#likeChk").onclick = () => checkLike();
+$("#likeIn").addEventListener("keydown", e => { if (e.key === "Enter") checkLike(); });
+$("#likeSay").onclick = () => { const t = ($("#likeIn").value || choice || "").trim(); say([{ text: "I like the " + (t || "news") + ".", id: "" }]); };
+$("#likeMic").addEventListener("click", () => { const box = $("#act4"); startMic($("#likeMic"), box, "", "like"); });
+
+/* ---------- reset ---------- */
+$("#resetAll").onclick = () => { st.stars = {}; st.match = {}; st.found = []; st.yn = {}; st.like = ""; choice = ""; save(); renderAll(); $$(".fb,.ynf").forEach(f => f.textContent = ""); $("#likeIn").value = ""; $("#likeFb").textContent = ""; toast("這一期重新開始了"); };
+
+function renderAll() { applySettings(); renderStars(); renderBook(); renderMatch(); renderHunt(); renderChoice(); $$(".ynq").forEach((q, i) => { $$(".ynb button", q).forEach(b => { b.classList.remove("right", "wrong"); const v = st.yn[i]; if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }); }
+renderAll();
+
+/* ---------- app (home screen) ---------- */
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("../../sw.js", { scope: "../../" }).catch(() => {}); }); }
+/* ---------- device support ---------- */
+if (!synth) hideSound("這個瀏覽器不能播放發音，請換 Chrome、Edge 或 Safari 開啟。");
+else { synth.getVoices(); try { synth.addEventListener("voiceschanged", () => {}); } catch (e) {} }
+if (!SR && !CAN_LOCAL) { $$(".mic,#likeMic").forEach(b => b.hidden = true); $("#micNote").hidden = false; }
+</script>
+</body></html>

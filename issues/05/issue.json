@@ -1,0 +1,858 @@
+{
+ "number": 5,
+ "dates": "Dec 14 – Dec 20, 2026",
+ "published": "2026-12-14",
+ "stories": [
+  {
+   "id": "otter",
+   "tag": "ANIMALS",
+   "tagzh": "動物",
+   "color": "#2f9a57",
+   "title": "The Otters Are Back!",
+   "titlezh": "水獺回來了！",
+   "source_name": "Nation.Cymru",
+   "source_url": "https://nation.cymru/news/otters-make-a-comeback-across-wales/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"An otter swimming in a river\"><rect width=\"200\" height=\"120\" fill=\"#d6effa\"/>\n<circle cx=\"30\" cy=\"22\" r=\"11\" fill=\"#ffd45c\"/>\n<g fill=\"#fff\"><ellipse cx=\"120\" cy=\"20\" rx=\"16\" ry=\"6\"/><ellipse cx=\"132\" cy=\"16\" rx=\"10\" ry=\"6\"/><ellipse cx=\"170\" cy=\"28\" rx=\"12\" ry=\"4\"/></g>\n<path d=\"M0 44 Q40 36 80 46 T160 42 T200 44 V60 H0Z\" fill=\"#7cc46a\"/>\n<g fill=\"#4f9a45\"><circle cx=\"20\" cy=\"42\" r=\"9\"/><circle cx=\"34\" cy=\"38\" r=\"11\"/><circle cx=\"176\" cy=\"38\" r=\"10\"/><circle cx=\"190\" cy=\"42\" r=\"8\"/></g>\n<rect x=\"31\" y=\"44\" width=\"5\" height=\"12\" fill=\"#8a6440\"/><rect x=\"179\" y=\"44\" width=\"4\" height=\"10\" fill=\"#8a6440\"/>\n<path d=\"M0 56 Q50 50 100 56 T200 54 V104 Q150 98 100 104 T0 102Z\" fill=\"#4aa3d8\"/>\n<g stroke=\"#8fd0f0\" stroke-width=\"2\" stroke-linecap=\"round\" fill=\"none\"><path d=\"M14 70 q6 -3 12 0\"/><path d=\"M150 66 q6 -3 12 0\"/><path d=\"M40 92 q6 -3 12 0\"/><path d=\"M168 90 q6 -3 12 0\"/></g>\n<path d=\"M0 102 Q50 96 100 104 T200 100 V120 H0Z\" fill=\"#c9a774\"/>\n<g fill=\"#8a6440\"><g transform=\"translate(150 112)\"><ellipse cx=\"0\" cy=\"0\" rx=\"2.6\" ry=\"2\"/><circle cx=\"-2.6\" cy=\"-3\" r=\".9\"/><circle cx=\"0\" cy=\"-3.6\" r=\".9\"/><circle cx=\"2.6\" cy=\"-3\" r=\".9\"/></g><g transform=\"translate(166 108)\"><ellipse cx=\"0\" cy=\"0\" rx=\"2.6\" ry=\"2\"/><circle cx=\"-2.6\" cy=\"-3\" r=\".9\"/><circle cx=\"0\" cy=\"-3.6\" r=\".9\"/><circle cx=\"2.6\" cy=\"-3\" r=\".9\"/></g><g transform=\"translate(182 113)\"><ellipse cx=\"0\" cy=\"0\" rx=\"2.6\" ry=\"2\"/><circle cx=\"-2.6\" cy=\"-3\" r=\".9\"/><circle cx=\"0\" cy=\"-3.6\" r=\".9\"/><circle cx=\"2.6\" cy=\"-3\" r=\".9\"/></g></g>\n<g transform=\"translate(96 78)\"><ellipse cx=\"0\" cy=\"4\" rx=\"40\" ry=\"6\" fill=\"#3b8fc4\"/>\n<path d=\"M28 2 Q46 -2 52 6 Q42 6 30 8Z\" fill=\"#8a5a34\"/>\n<ellipse cx=\"2\" cy=\"0\" rx=\"30\" ry=\"10\" fill=\"#8a5a34\"/><ellipse cx=\"2\" cy=\"-2\" rx=\"20\" ry=\"6\" fill=\"#d9b48a\"/>\n<circle cx=\"-30\" cy=\"-6\" r=\"12\" fill=\"#8a5a34\"/><ellipse cx=\"-30\" cy=\"-2\" rx=\"8\" ry=\"6\" fill=\"#d9b48a\"/>\n<circle cx=\"-38\" cy=\"-15\" r=\"3.2\" fill=\"#8a5a34\"/><circle cx=\"-22\" cy=\"-15\" r=\"3.2\" fill=\"#8a5a34\"/>\n<circle cx=\"-34\" cy=\"-8\" r=\"1.6\" fill=\"#222\"/><circle cx=\"-26\" cy=\"-8\" r=\"1.6\" fill=\"#222\"/><ellipse cx=\"-30\" cy=\"-4\" rx=\"2.2\" ry=\"1.5\" fill=\"#3a2a1e\"/>\n<path d=\"M-32 -1 q2 2 4 0\" stroke=\"#3a2a1e\" stroke-width=\".9\" fill=\"none\"/>\n<ellipse cx=\"-12\" cy=\"-8\" rx=\"4\" ry=\"2.6\" fill=\"#8a5a34\" transform=\"rotate(-30 -12 -8)\"/><ellipse cx=\"-2\" cy=\"-8\" rx=\"4\" ry=\"2.6\" fill=\"#8a5a34\" transform=\"rotate(30 -2 -8)\"/>\n<circle cx=\"-7\" cy=\"-10\" r=\"4\" fill=\"#9b8a7a\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Otters are cute animals that swim in rivers.",
+     "水獺是會在河裡游泳的可愛動物。"
+    ],
+    [
+     "Long ago, there were very few otters in Wales.",
+     "很久以前，威爾斯的水獺非常少。"
+    ],
+    [
+     "Now people find otter signs almost everywhere they look!",
+     "現在，大家幾乎到處都找得到水獺留下的痕跡！"
+    ],
+    [
+     "Nature can get better!",
+     "大自然是可以變好的！"
+    ]
+   ]
+  },
+  {
+   "id": "stars",
+   "tag": "SPACE",
+   "tagzh": "太空",
+   "color": "#5b47b0",
+   "title": "Shooting Stars in the Sky!",
+   "titlezh": "天空中的流星！",
+   "source_name": "ABC7",
+   "source_url": "https://abc7.com/story/geminid-meteor-shower-peaks-weekend-what-know/20147787/",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Shooting stars in the night sky\"><defs><linearGradient id=\"sky05\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#101848\"/><stop offset=\"1\" stop-color=\"#3b3f8f\"/></linearGradient><linearGradient id=\"tail05\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#fff\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#fff6c8\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#sky05)\"/>\n<g fill=\"#fff\"><circle cx=\"14\" cy=\"12\" r=\"1\"/><circle cx=\"44\" cy=\"30\" r=\".8\"/><circle cx=\"62\" cy=\"8\" r=\"1.2\"/><circle cx=\"100\" cy=\"22\" r=\".8\"/><circle cx=\"126\" cy=\"10\" r=\"1\"/><circle cx=\"160\" cy=\"34\" r=\".9\"/><circle cx=\"186\" cy=\"16\" r=\"1.1\"/><circle cx=\"24\" cy=\"54\" r=\".8\"/><circle cx=\"84\" cy=\"48\" r=\".7\"/><circle cx=\"140\" cy=\"58\" r=\".8\"/><circle cx=\"178\" cy=\"60\" r=\".7\"/><circle cx=\"112\" cy=\"40\" r=\".6\"/></g>\n<circle cx=\"172\" cy=\"22\" r=\"8\" fill=\"#fff6c8\"/><circle cx=\"176\" cy=\"19\" r=\"7.5\" fill=\"#101848\"/>\n<g stroke-linecap=\"round\"><line x1=\"20\" y1=\"6\" x2=\"62\" y2=\"36\" stroke=\"url(#tail05)\" stroke-width=\"2.4\"/><line x1=\"78\" y1=\"4\" x2=\"112\" y2=\"28\" stroke=\"url(#tail05)\" stroke-width=\"2\"/><line x1=\"120\" y1=\"30\" x2=\"150\" y2=\"52\" stroke=\"url(#tail05)\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"44\" x2=\"66\" y2=\"62\" stroke=\"url(#tail05)\" stroke-width=\"1.6\"/></g>\n<g fill=\"#fff6c8\"><circle cx=\"62\" cy=\"36\" r=\"2.4\"/><circle cx=\"112\" cy=\"28\" r=\"2\"/><circle cx=\"150\" cy=\"52\" r=\"2.2\"/><circle cx=\"66\" cy=\"62\" r=\"1.6\"/></g>\n<path d=\"M0 92 Q40 74 80 88 T160 84 T200 86 V120 H0Z\" fill=\"#1f2a5a\"/>\n<path d=\"M0 104 Q60 92 120 102 T200 100 V120 H0Z\" fill=\"#152044\"/>\n<g transform=\"translate(150 84)\"><rect x=\"-12\" y=\"-10\" width=\"24\" height=\"16\" fill=\"#2c3a70\"/><path d=\"M-15 -10 L0 -22 L15 -10Z\" fill=\"#2c3a70\"/><rect x=\"-4\" y=\"-5\" width=\"7\" height=\"6\" fill=\"#ffd45c\"/></g>\n<g fill=\"#152044\"><path d=\"M30 96 L38 72 L46 96Z\"/><path d=\"M44 96 L50 80 L56 96Z\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Shooting stars are tiny bits of space rock.",
+     "流星其實是太空中小小的岩石碎片。"
+    ],
+    [
+     "Every December, the Geminids light up the night sky.",
+     "每年十二月，雙子座流星雨都會照亮夜空。"
+    ],
+    [
+     "At the best time, you can see about 50 in one hour!",
+     "在最好的時候，一個小時大約可以看到 50 顆！"
+    ],
+    [
+     "They come from a big space rock.",
+     "它們來自一顆很大的太空岩石。"
+    ]
+   ]
+  },
+  {
+   "id": "medals",
+   "tag": "TAIWAN",
+   "tagzh": "台灣",
+   "color": "#d4602a",
+   "title": "Six Gold Medals for Taiwan!",
+   "titlezh": "台灣拿到六面金牌！",
+   "source_name": "Focus Taiwan 中央社",
+   "source_url": "https://focustaiwan.tw/culture/202612090020",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Six gold medals for science\"><rect width=\"200\" height=\"120\" fill=\"#fff1dc\"/>\n<g fill=\"#ffe3bb\"><circle cx=\"20\" cy=\"20\" r=\"16\"/><circle cx=\"184\" cy=\"102\" r=\"20\"/></g>\n<rect x=\"0\" y=\"96\" width=\"200\" height=\"24\" fill=\"#e7c391\"/><rect x=\"0\" y=\"96\" width=\"200\" height=\"4\" fill=\"#d4a86e\"/>\n<g transform=\"translate(26 82)\"><path d=\"M-5 -26 H5 V-12 L14 8 Q16 14 10 14 H-10 Q-16 14 -14 8 L-5 -12Z\" fill=\"#e8f4fb\" stroke=\"#4a7aa8\" stroke-width=\"1.6\"/><path d=\"M-10 2 H10 L13 8 Q14 12 10 12 H-10 Q-14 12 -13 8Z\" fill=\"#6cc07a\"/><circle cx=\"-2\" cy=\"-4\" r=\"1.6\" fill=\"#6cc07a\"/><circle cx=\"3\" cy=\"-10\" r=\"1.2\" fill=\"#6cc07a\"/></g>\n<g transform=\"translate(176 40)\" fill=\"none\" stroke=\"#5b47b0\" stroke-width=\"1.6\"><ellipse rx=\"16\" ry=\"6\"/><ellipse rx=\"16\" ry=\"6\" transform=\"rotate(60)\"/><ellipse rx=\"16\" ry=\"6\" transform=\"rotate(-60)\"/><circle r=\"2.6\" fill=\"#5b47b0\"/></g>\n<g transform=\"translate(60 44)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g><g transform=\"translate(100 40)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g><g transform=\"translate(140 44)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g><g transform=\"translate(60 80)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g><g transform=\"translate(100 76)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g><g transform=\"translate(140 80)\"><path d=\"M-6 -24 L-2 -6 L2 -6 L-2 -24Z\" fill=\"#3a78c9\"/><path d=\"M6 -24 L2 -6 L-2 -6 L2 -24Z\" fill=\"#e2524a\"/><circle cx=\"0\" cy=\"2\" r=\"10\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"2\" r=\"7\" fill=\"#ffd45c\"/><path d=\"M0 -3 L1.5 0.5 L5 0.8 L2.3 3.2 L3.1 6.7 L0 4.9 L-3.1 6.7 L-2.3 3.2 L-5 0.8 L-1.5 0.5Z\" fill=\"#f29b20\"/></g>\n<g fill=\"#ffd45c\"><path d=\"M30 30 l2 5 l5 2 l-5 2 l-2 5 l-2 -5 l-5 -2 l5 -2Z\"/><path d=\"M170 74 l1.6 4 l4 1.6 l-4 1.6 l-1.6 4 l-1.6 -4 l-4 -1.6 l4 -1.6Z\"/></g>\n</svg>",
+   "sents": [
+    [
+     "Six students from Taiwan went to a big science contest.",
+     "六位台灣學生去參加一場很大的科學比賽。"
+    ],
+    [
+     "It was in Bulgaria, a country in Europe.",
+     "比賽在歐洲的國家保加利亞舉行。"
+    ],
+    [
+     "Kids from 39 countries were there.",
+     "有來自 39 個國家的孩子參加。"
+    ],
+    [
+     "All six Taiwan students won gold medals!",
+     "六位台灣學生全都拿到金牌！"
+    ]
+   ]
+  },
+  {
+   "id": "owl",
+   "tag": "WORLD",
+   "tagzh": "世界",
+   "color": "#b5487e",
+   "title": "A Funny Animal Photo!",
+   "titlezh": "好好笑的動物照片！",
+   "source_name": "Digital Camera World",
+   "source_url": "https://www.digitalcameraworld.com/photography/awards-and-competitions/are-you-kidding-me-says-owl-as-small-but-mighty-squirrel-lunges-toward-it-the-photo-is-now-the-winner-of-the-nikon-comedy-wildlife-awards-2026",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A squirrel jumping at a surprised young owl\"><rect width=\"200\" height=\"120\" fill=\"#e3f2d9\"/>\n<g fill=\"#cfe7bf\"><circle cx=\"30\" cy=\"16\" r=\"24\"/><circle cx=\"64\" cy=\"6\" r=\"18\"/><circle cx=\"180\" cy=\"12\" r=\"22\"/></g>\n<path d=\"M200 66 L96 74 Q90 75 90 80 L200 78Z\" fill=\"#8a6440\"/><path d=\"M150 70 Q160 58 172 56\" stroke=\"#8a6440\" stroke-width=\"3\" fill=\"none\"/>\n<g fill=\"#6aa955\"><ellipse cx=\"174\" cy=\"54\" rx=\"7\" ry=\"4\" transform=\"rotate(-20 174 54)\"/><ellipse cx=\"110\" cy=\"84\" rx=\"6\" ry=\"3.5\" transform=\"rotate(20 110 84)\"/></g>\n<g transform=\"translate(140 50)\"><ellipse cx=\"0\" cy=\"4\" rx=\"17\" ry=\"20\" fill=\"#b98d62\"/><ellipse cx=\"0\" cy=\"9\" rx=\"11\" ry=\"13\" fill=\"#eedbbf\"/>\n<g fill=\"#d7b48a\"><circle cx=\"-4\" cy=\"6\" r=\"1.4\"/><circle cx=\"4\" cy=\"10\" r=\"1.4\"/><circle cx=\"-2\" cy=\"14\" r=\"1.4\"/><circle cx=\"4\" cy=\"2\" r=\"1.2\"/></g>\n<path d=\"M-15 -12 L-12 -24 L-5 -15Z M15 -12 L12 -24 L5 -15Z\" fill=\"#9a7048\"/>\n<circle cx=\"-7\" cy=\"-8\" r=\"8\" fill=\"#fff\"/><circle cx=\"7\" cy=\"-8\" r=\"8\" fill=\"#fff\"/><circle cx=\"-7\" cy=\"-8\" r=\"8\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"2\"/><circle cx=\"7\" cy=\"-8\" r=\"8\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"2\"/>\n<circle cx=\"-7\" cy=\"-8\" r=\"3.4\" fill=\"#222\"/><circle cx=\"7\" cy=\"-8\" r=\"3.4\" fill=\"#222\"/><circle cx=\"-6\" cy=\"-9.4\" r=\"1\" fill=\"#fff\"/><circle cx=\"8\" cy=\"-9.4\" r=\"1\" fill=\"#fff\"/>\n<path d=\"M-3 -1 L3 -1 L0 4Z\" fill=\"#555\"/>\n<g stroke=\"#f2b632\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"-4\" y1=\"24\" x2=\"-4\" y2=\"28\"/><line x1=\"4\" y1=\"24\" x2=\"4\" y2=\"28\"/></g></g>\n<g transform=\"translate(64 64) rotate(-18)\"><path d=\"M-22 6 Q-44 -4 -38 -26 Q-30 -36 -24 -24 Q-30 -10 -16 0Z\" fill=\"#c96f3a\"/>\n<ellipse cx=\"0\" cy=\"0\" rx=\"18\" ry=\"9\" fill=\"#d98448\"/><ellipse cx=\"2\" cy=\"3\" rx=\"11\" ry=\"4.5\" fill=\"#f3d2ad\"/>\n<circle cx=\"20\" cy=\"-4\" r=\"8\" fill=\"#d98448\"/><path d=\"M16 -11 L18 -17 L21 -11Z\" fill=\"#c96f3a\"/><circle cx=\"23\" cy=\"-5\" r=\"1.6\" fill=\"#222\"/><circle cx=\"28\" cy=\"-2\" r=\"1.3\" fill=\"#3a2a1e\"/>\n<path d=\"M12 4 L22 8 M12 6 L20 12\" stroke=\"#c96f3a\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M-12 6 L-20 14 M-8 7 L-14 15\" stroke=\"#c96f3a\" stroke-width=\"3\" stroke-linecap=\"round\"/></g>\n<g stroke=\"#9bb98a\" stroke-width=\"1.6\" stroke-linecap=\"round\"><line x1=\"20\" y1=\"82\" x2=\"34\" y2=\"78\"/><line x1=\"18\" y1=\"92\" x2=\"32\" y2=\"88\"/><line x1=\"24\" y1=\"102\" x2=\"36\" y2=\"96\"/></g>\n<g fill=\"none\" stroke=\"#5a4a3a\" stroke-width=\"2.2\" stroke-linecap=\"round\"><path d=\"M8 20 V8 H20\"/><path d=\"M192 20 V8 H180\"/><path d=\"M8 100 V112 H20\"/><path d=\"M192 100 V112 H180\"/></g>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-weight=\"700\" fill=\"#b5487e\" font-size=\"12\"><text x=\"160\" y=\"24\">!</text><text x=\"166\" y=\"20\">!</text></g>\n</svg>",
+   "sents": [
+    [
+     "A man took a funny photo of a squirrel and an owl.",
+     "一位先生拍了一張松鼠和貓頭鷹的好笑照片。"
+    ],
+    [
+     "The squirrel jumped at a young owl!",
+     "松鼠朝著一隻小貓頭鷹跳過去！"
+    ],
+    [
+     "The owl looked very surprised.",
+     "貓頭鷹看起來非常驚訝。"
+    ],
+    [
+     "The photo won a contest for funny animal pictures.",
+     "這張照片在好笑動物照片比賽中得獎了。"
+    ]
+   ]
+  }
+ ],
+ "new_words": [
+  [
+   "otter",
+   "ˋɑtɚ",
+   "水獺"
+  ],
+  [
+   "river",
+   "ˋrɪvɚ",
+   "河"
+  ],
+  [
+   "nature",
+   "ˋnetʃɚ",
+   "大自然"
+  ],
+  [
+   "star",
+   "stɑr",
+   "星星"
+  ],
+  [
+   "sky",
+   "skaɪ",
+   "天空"
+  ],
+  [
+   "night",
+   "naɪt",
+   "晚上"
+  ],
+  [
+   "science",
+   "ˋsaɪəns",
+   "科學"
+  ],
+  [
+   "gold",
+   "gold",
+   "金"
+  ],
+  [
+   "medal",
+   "ˋmɛdl",
+   "獎牌"
+  ],
+  [
+   "squirrel",
+   "ˋskwɝəl",
+   "松鼠"
+  ],
+  [
+   "owl",
+   "aʊl",
+   "貓頭鷹"
+  ],
+  [
+   "photo",
+   "ˋfoto",
+   "照片"
+  ]
+ ],
+ "match": [
+  "Otters swim in a river.",
+  "Shooting stars light up the sky.",
+  "Kids won gold medals.",
+  "A squirrel jumped at an owl."
+ ],
+ "yesno": [
+  [
+   "Otters swim in rivers.",
+   true
+  ],
+  [
+   "You see shooting stars in the day.",
+   false
+  ],
+  [
+   "The Taiwan students won gold medals.",
+   true
+  ],
+  [
+   "The owl looked very happy.",
+   false
+  ]
+ ],
+ "choices": [
+  [
+   "otters",
+   "Otters"
+  ],
+  [
+   "stars",
+   "Shooting Stars"
+  ],
+  [
+   "medals",
+   "Gold Medals"
+  ],
+  [
+   "owl",
+   "Funny Owl"
+  ]
+ ],
+ "ws_words": [
+  "OTTER",
+  "RIVER",
+  "STAR",
+  "SKY",
+  "GOLD",
+  "MEDAL",
+  "OWL"
+ ],
+ "plan": [
+  [
+   "週一",
+   "讀「水獺回來了」和「天空中的流星」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。"
+  ],
+  [
+   "週三",
+   "讀「台灣拿到六面金牌」和「好好笑的動物照片」，把不會的字加進單字本。"
+  ],
+  [
+   "週五",
+   "做練習 1 連連看、練習 2 找單字。"
+  ],
+  [
+   "週日",
+   "做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。"
+  ]
+ ],
+ "say": {
+  "39": "thirty-nine",
+  "50": "fifty"
+ },
+ "speak": [
+  [
+   "39 countries",
+   "thirty-nine countries"
+  ],
+  [
+   "about 50",
+   "about fifty"
+  ]
+ ],
+ "dict": {
+  "39": [
+   "ˋθɝtɪ ˋnaɪn",
+   "數字",
+   "三十九",
+   "唸 thirty-nine"
+  ],
+  "50": [
+   "ˋfɪftɪ",
+   "數字",
+   "五十",
+   "唸 fifty"
+  ],
+  "a": [
+   "ə",
+   "冠詞",
+   "一個",
+   "在句子裡輕輕唸 [ə]；單獨唸或強調時才唸 [e]"
+  ],
+  "about": [
+   "əˋbaʊt",
+   "副詞",
+   "大約",
+   ""
+  ],
+  "ago": [
+   "əˋgo",
+   "副詞",
+   "以前",
+   "long ago = 很久以前"
+  ],
+  "all": [
+   "ɔl",
+   "形容詞",
+   "全部的",
+   "all six = 六個全部"
+  ],
+  "almost": [
+   "ˋɔlmost",
+   "副詞",
+   "差不多、幾乎",
+   ""
+  ],
+  "an": [
+   "ən",
+   "冠詞",
+   "一個",
+   "用在母音開頭的字前面：an old tree"
+  ],
+  "and": [
+   "ænd",
+   "連接詞",
+   "和",
+   ""
+  ],
+  "animal": [
+   "ˋænəml̩",
+   "名詞",
+   "動物",
+   ""
+  ],
+  "animals": [
+   "ˋænəml̩z",
+   "名詞",
+   "動物",
+   "animal 的複數"
+  ],
+  "are": [
+   "ɑr",
+   "動詞",
+   "是",
+   "they / you 用 are"
+  ],
+  "at": [
+   "æt",
+   "介系詞",
+   "在；朝著",
+   "at the best time = 在最好的時候；jumped at = 朝…跳過去"
+  ],
+  "back": [
+   "bæk",
+   "副詞",
+   "回來",
+   "be back = 回來了"
+  ],
+  "best": [
+   "bɛst",
+   "形容詞",
+   "最好的",
+   "good → better → best"
+  ],
+  "better": [
+   "ˋbɛtɚ",
+   "形容詞",
+   "更好的",
+   "good 的比較級；get better = 變好"
+  ],
+  "big": [
+   "bɪg",
+   "形容詞",
+   "大的",
+   ""
+  ],
+  "bits": [
+   "bɪts",
+   "名詞",
+   "小碎片",
+   "bit 的複數"
+  ],
+  "bulgaria": [
+   "bʌlˋgɛrɪə",
+   "名詞",
+   "保加利亞",
+   "歐洲的一個國家"
+  ],
+  "can": [
+   "kæn",
+   "助動詞",
+   "可以、能",
+   ""
+  ],
+  "come": [
+   "kʌm",
+   "動詞",
+   "來",
+   ""
+  ],
+  "contest": [
+   "ˋkɑntɛst",
+   "名詞",
+   "比賽",
+   ""
+  ],
+  "countries": [
+   "ˋkʌntrɪz",
+   "名詞",
+   "國家",
+   "country 的複數：y 變 i 加 es"
+  ],
+  "country": [
+   "ˋkʌntrɪ",
+   "名詞",
+   "國家",
+   ""
+  ],
+  "cute": [
+   "kjut",
+   "形容詞",
+   "可愛的",
+   ""
+  ],
+  "day": [
+   "de",
+   "名詞",
+   "天、白天",
+   ""
+  ],
+  "december": [
+   "dɪˋsɛmbɚ",
+   "名詞",
+   "十二月",
+   ""
+  ],
+  "europe": [
+   "ˋjʊrəp",
+   "名詞",
+   "歐洲",
+   ""
+  ],
+  "every": [
+   "ˋɛvrɪ",
+   "形容詞",
+   "每一個",
+   "every December = 每年十二月"
+  ],
+  "everywhere": [
+   "ˋɛvrɪˌhwɛr",
+   "副詞",
+   "到處",
+   "every 每個 + where 地方"
+  ],
+  "few": [
+   "fju",
+   "形容詞",
+   "很少的",
+   "very few = 非常少"
+  ],
+  "find": [
+   "faɪnd",
+   "動詞",
+   "找到",
+   ""
+  ],
+  "for": [
+   "fɔr",
+   "介系詞",
+   "為了；給",
+   "在句子裡常輕輕唸 [fɚ]；six gold medals for Taiwan = 台灣的六面金牌"
+  ],
+  "from": [
+   "frʌm",
+   "介系詞",
+   "從",
+   ""
+  ],
+  "funny": [
+   "ˋfʌnɪ",
+   "形容詞",
+   "好笑的",
+   ""
+  ],
+  "geminids": [
+   "ˋdʒɛmənɪdz",
+   "名詞",
+   "雙子座流星雨",
+   "每年十二月的流星雨"
+  ],
+  "get": [
+   "gɛt",
+   "動詞",
+   "變得",
+   "get better = 變得更好"
+  ],
+  "gold": [
+   "gold",
+   "名詞",
+   "金",
+   "gold medal = 金牌"
+  ],
+  "happy": [
+   "ˋhæpɪ",
+   "形容詞",
+   "快樂的",
+   ""
+  ],
+  "hour": [
+   "aʊr",
+   "名詞",
+   "小時",
+   "h 不發音喔；an hour 用 an"
+  ],
+  "i": [
+   "aɪ",
+   "代名詞",
+   "我",
+   ""
+  ],
+  "in": [
+   "ɪn",
+   "介系詞",
+   "在…裡面",
+   ""
+  ],
+  "it": [
+   "ɪt",
+   "代名詞",
+   "它",
+   ""
+  ],
+  "jumped": [
+   "dʒʌmpt",
+   "動詞",
+   "跳了",
+   "jump 的過去式，ed 唸 [t]"
+  ],
+  "kids": [
+   "kɪdz",
+   "名詞",
+   "小孩們",
+   "kid 的複數"
+  ],
+  "light": [
+   "laɪt",
+   "動詞",
+   "照亮",
+   "light up = 照亮"
+  ],
+  "like": [
+   "laɪk",
+   "動詞",
+   "喜歡",
+   ""
+  ],
+  "long": [
+   "lɔŋ",
+   "形容詞",
+   "長的",
+   ""
+  ],
+  "look": [
+   "lʊk",
+   "動詞",
+   "看、找",
+   "everywhere they look = 他們找的每個地方"
+  ],
+  "looked": [
+   "lʊkt",
+   "動詞",
+   "看起來",
+   "look 的過去式，ed 唸 [t]；looked surprised = 看起來很驚訝"
+  ],
+  "man": [
+   "mæn",
+   "名詞",
+   "男人、先生",
+   ""
+  ],
+  "medal": [
+   "ˋmɛdl̩",
+   "名詞",
+   "獎牌",
+   ""
+  ],
+  "medals": [
+   "ˋmɛdl̩z",
+   "名詞",
+   "獎牌",
+   "medal 的複數"
+  ],
+  "nature": [
+   "ˋnetʃɚ",
+   "名詞",
+   "大自然",
+   ""
+  ],
+  "night": [
+   "naɪt",
+   "名詞",
+   "晚上",
+   "gh 不發音；night sky = 夜空"
+  ],
+  "now": [
+   "naʊ",
+   "副詞",
+   "現在",
+   ""
+  ],
+  "of": [
+   "əv",
+   "介系詞",
+   "…的",
+   ""
+  ],
+  "one": [
+   "wʌn",
+   "數字",
+   "一",
+   ""
+  ],
+  "otter": [
+   "ˋɑtɚ",
+   "名詞",
+   "水獺",
+   ""
+  ],
+  "otters": [
+   "ˋɑtɚz",
+   "名詞",
+   "水獺",
+   "otter 的複數"
+  ],
+  "owl": [
+   "aʊl",
+   "名詞",
+   "貓頭鷹",
+   ""
+  ],
+  "people": [
+   "ˋpipl",
+   "名詞",
+   "人們",
+   ""
+  ],
+  "photo": [
+   "ˋfoto",
+   "名詞",
+   "照片",
+   "ph 唸 [f]"
+  ],
+  "pictures": [
+   "ˋpɪktʃɚz",
+   "名詞",
+   "圖片、照片",
+   "picture 的複數"
+  ],
+  "river": [
+   "ˋrɪvɚ",
+   "名詞",
+   "河",
+   ""
+  ],
+  "rivers": [
+   "ˋrɪvɚz",
+   "名詞",
+   "河",
+   "river 的複數"
+  ],
+  "rock": [
+   "rɑk",
+   "名詞",
+   "岩石",
+   "space rock = 太空岩石"
+  ],
+  "science": [
+   "ˋsaɪəns",
+   "名詞",
+   "科學",
+   "c 不發音"
+  ],
+  "see": [
+   "si",
+   "動詞",
+   "看見",
+   "和 sea 發音一樣喔"
+  ],
+  "shooting": [
+   "ˋʃutɪŋ",
+   "形容詞",
+   "射出去的",
+   "shooting star = 流星"
+  ],
+  "signs": [
+   "saɪnz",
+   "名詞",
+   "痕跡",
+   "sign 的複數，g 不發音；這裡指腳印、便便等痕跡"
+  ],
+  "six": [
+   "sɪks",
+   "數字",
+   "六",
+   ""
+  ],
+  "sky": [
+   "skaɪ",
+   "名詞",
+   "天空",
+   ""
+  ],
+  "space": [
+   "spes",
+   "名詞",
+   "太空",
+   ""
+  ],
+  "squirrel": [
+   "ˋskwɝəl",
+   "名詞",
+   "松鼠",
+   ""
+  ],
+  "star": [
+   "stɑr",
+   "名詞",
+   "星星",
+   ""
+  ],
+  "stars": [
+   "stɑrz",
+   "名詞",
+   "星星",
+   "star 的複數"
+  ],
+  "students": [
+   "ˋstjudn̩ts",
+   "名詞",
+   "學生",
+   "student 的複數"
+  ],
+  "surprised": [
+   "sɚˋpraɪzd",
+   "形容詞",
+   "驚訝的",
+   ""
+  ],
+  "swim": [
+   "swɪm",
+   "動詞",
+   "游泳",
+   ""
+  ],
+  "taiwan": [
+   "ˌtaɪˋwɑn",
+   "名詞",
+   "台灣",
+   ""
+  ],
+  "that": [
+   "ðæt",
+   "代名詞",
+   "（用來接著說明前面的東西）",
+   "animals that swim = 會游泳的動物"
+  ],
+  "the": [
+   "ðə",
+   "冠詞",
+   "這個、那個",
+   "在子音前唸 [ðə]；在母音前唸 [ðɪ]"
+  ],
+  "there": [
+   "ðɛr",
+   "副詞",
+   "那裡",
+   "there were = 有（過去）；were there = 在那裡"
+  ],
+  "they": [
+   "ðe",
+   "代名詞",
+   "他們、牠們",
+   ""
+  ],
+  "time": [
+   "taɪm",
+   "名詞",
+   "時間",
+   "the best time = 最好的時間"
+  ],
+  "tiny": [
+   "ˋtaɪnɪ",
+   "形容詞",
+   "很小的",
+   ""
+  ],
+  "to": [
+   "tu",
+   "介系詞",
+   "到、去",
+   "在句子裡常輕輕唸 [tə]"
+  ],
+  "took": [
+   "tʊk",
+   "動詞",
+   "拿、拍",
+   "take 的過去式；took a photo = 拍了照片"
+  ],
+  "up": [
+   "ʌp",
+   "副詞",
+   "向上；完全地",
+   "light up = 照亮"
+  ],
+  "very": [
+   "ˋvɛrɪ",
+   "副詞",
+   "非常",
+   ""
+  ],
+  "wales": [
+   "welz",
+   "名詞",
+   "威爾斯",
+   "英國的一部分"
+  ],
+  "was": [
+   "wɑz",
+   "動詞",
+   "是（過去）",
+   "is 的過去式"
+  ],
+  "went": [
+   "wɛnt",
+   "動詞",
+   "去了",
+   "go 的過去式"
+  ],
+  "were": [
+   "wɝ",
+   "動詞",
+   "是（過去）",
+   "are 的過去式"
+  ],
+  "won": [
+   "wʌn",
+   "動詞",
+   "贏得",
+   "win 的過去式，和 one 發音一樣"
+  ],
+  "you": [
+   "ju",
+   "代名詞",
+   "你",
+   ""
+  ],
+  "young": [
+   "jʌŋ",
+   "形容詞",
+   "年幼的",
+   "a young owl = 小貓頭鷹"
+  ]
+ }
+}
