@@ -1,0 +1,854 @@
+{
+ "number": 6,
+ "dates": "Dec 21 – Dec 27, 2026",
+ "published": "2026-12-21",
+ "stories": [
+  {
+   "id": "okapi",
+   "tag": "ANIMALS",
+   "tagzh": "動物",
+   "color": "#2f9a57",
+   "title": "A Baby Okapi Is Born!",
+   "titlezh": "歐卡皮寶寶出生了！",
+   "source_name": "Talker News (The Sanford Herald)",
+   "source_url": "https://www.sanfordherald.com/news/national/zoo-welcomes-rare-okapi-calf-just-in-time-for-christmas/article_509007ac-4b28-535b-8258-ecb953e78494.html",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A mother okapi and her baby in a green forest\"><defs><linearGradient id=\"for06\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#cfeccf\"/><stop offset=\"1\" stop-color=\"#eaf7e4\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#for06)\"/>\n<g fill=\"#7cc46a\"><circle cx=\"14\" cy=\"30\" r=\"22\"/><circle cx=\"44\" cy=\"18\" r=\"20\"/><circle cx=\"170\" cy=\"22\" r=\"24\"/><circle cx=\"198\" cy=\"40\" r=\"18\"/></g>\n<g fill=\"#5aa64e\"><circle cx=\"30\" cy=\"40\" r=\"16\"/><circle cx=\"184\" cy=\"46\" r=\"14\"/></g>\n<rect x=\"24\" y=\"44\" width=\"6\" height=\"40\" fill=\"#8a6440\"/><rect x=\"176\" y=\"52\" width=\"6\" height=\"34\" fill=\"#8a6440\"/>\n<path d=\"M0 92 Q50 84 100 90 T200 88 V120 H0Z\" fill=\"#8cc96f\"/>\n<g fill=\"#5aa64e\"><path d=\"M60 92 l3 -8 l3 8z\"/><path d=\"M150 94 l3 -7 l3 7z\"/><path d=\"M14 100 l3 -7 l3 7z\"/></g>\n<g transform=\"translate(82 62) scale(1)\"><rect x=\"-22\" y=\"-6\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#7a3f2a\"/>\n<g fill=\"#fff\"><rect x=\"-20\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"-10\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"4\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"12\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/></g>\n<g stroke=\"#3a2418\" stroke-width=\"2\"><path d=\"M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18\"/></g>\n<rect x=\"-24\" y=\"2\" width=\"8\" height=\"10\" fill=\"#fff\"/><path d=\"M-24 4 H-16 M-24 8 H-16\" stroke=\"#3a2418\" stroke-width=\"2\"/>\n<path d=\"M10 -2 L20 -26 L28 -24 L20 2Z\" fill=\"#7a3f2a\"/>\n<ellipse cx=\"28\" cy=\"-28\" rx=\"10\" ry=\"7\" fill=\"#7a3f2a\"/><ellipse cx=\"35\" cy=\"-25\" rx=\"5\" ry=\"4\" fill=\"#f1dcc4\"/>\n<ellipse cx=\"20\" cy=\"-37\" rx=\"3\" ry=\"7\" fill=\"#7a3f2a\" transform=\"rotate(-25 20 -37)\"/><ellipse cx=\"27\" cy=\"-38\" rx=\"3\" ry=\"7\" fill=\"#7a3f2a\" transform=\"rotate(15 27 -38)\"/>\n<circle cx=\"29\" cy=\"-30\" r=\"1.6\" fill=\"#222\"/><circle cx=\"29.5\" cy=\"-30.5\" r=\".5\" fill=\"#fff\"/></g><g transform=\"translate(136 80) scale(0.6)\"><rect x=\"-22\" y=\"-6\" width=\"40\" height=\"20\" rx=\"10\" fill=\"#7a3f2a\"/>\n<g fill=\"#fff\"><rect x=\"-20\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"-10\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"4\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/><rect x=\"12\" y=\"10\" width=\"6\" height=\"22\" rx=\"2\"/></g>\n<g stroke=\"#3a2418\" stroke-width=\"2\"><path d=\"M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18\"/></g>\n<rect x=\"-24\" y=\"2\" width=\"8\" height=\"10\" fill=\"#fff\"/><path d=\"M-24 4 H-16 M-24 8 H-16\" stroke=\"#3a2418\" stroke-width=\"2\"/>\n<path d=\"M10 -2 L20 -26 L28 -24 L20 2Z\" fill=\"#7a3f2a\"/>\n<ellipse cx=\"28\" cy=\"-28\" rx=\"10\" ry=\"7\" fill=\"#7a3f2a\"/><ellipse cx=\"35\" cy=\"-25\" rx=\"5\" ry=\"4\" fill=\"#f1dcc4\"/>\n<ellipse cx=\"20\" cy=\"-37\" rx=\"3\" ry=\"7\" fill=\"#7a3f2a\" transform=\"rotate(-25 20 -37)\"/><ellipse cx=\"27\" cy=\"-38\" rx=\"3\" ry=\"7\" fill=\"#7a3f2a\" transform=\"rotate(15 27 -38)\"/>\n<circle cx=\"29\" cy=\"-30\" r=\"1.6\" fill=\"#222\"/><circle cx=\"29.5\" cy=\"-30.5\" r=\".5\" fill=\"#fff\"/></g>\n<g fill=\"#ff9fb2\"><circle cx=\"160\" cy=\"102\" r=\"2.4\"/><circle cx=\"40\" cy=\"108\" r=\"2.4\"/><circle cx=\"118\" cy=\"110\" r=\"2\"/></g>\n</svg>",
+   "sents": [
+    [
+     "A baby okapi was born at London Zoo.",
+     "一隻歐卡皮寶寶在英國的倫敦動物園出生了。"
+    ],
+    [
+     "His name is Tai.",
+     "牠的名字叫做 Tai（泰）。"
+    ],
+    [
+     "Okapis have stripes on their legs, like zebras.",
+     "歐卡皮的腳上有條紋，就像斑馬一樣。"
+    ],
+    [
+     "But they are in the giraffe family!",
+     "可是牠們其實是長頸鹿家族的一員喔！"
+    ]
+   ]
+  },
+  {
+   "id": "shrew",
+   "tag": "SCIENCE",
+   "tagzh": "科學",
+   "color": "#5b47b0",
+   "title": "A New Tiny Animal!",
+   "titlezh": "發現新的小小動物！",
+   "source_name": "CU Boulder Today",
+   "source_url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A tiny shrew under a magnifying glass in the mountains\"><rect width=\"200\" height=\"120\" fill=\"#d8edf8\"/>\n<circle cx=\"30\" cy=\"22\" r=\"10\" fill=\"#ffd45c\"/>\n<path d=\"M0 70 L40 30 L70 56 L110 18 L150 52 L178 34 L200 50 V120 H0Z\" fill=\"#a9b9d6\"/>\n<g fill=\"#fff\"><path d=\"M110 18 L121 28 L114 30 L108 26 L101 27Z\"/><path d=\"M40 30 L49 39 L42 40 L35 36Z\"/><path d=\"M178 34 L186 41 L180 42 L173 39Z\"/></g>\n<g fill=\"#3f8a5a\"><path d=\"M12 84 l8 -22 l8 22z\"/><path d=\"M26 86 l8 -26 l8 26z\"/><path d=\"M168 84 l8 -22 l8 22z\"/><path d=\"M182 88 l7 -20 l7 20z\"/></g>\n<path d=\"M0 84 Q60 76 120 84 T200 82 V120 H0Z\" fill=\"#9ccf7b\"/>\n<g fill=\"#7fb862\"><path d=\"M20 100 l2 -6 l2 6z\"/><path d=\"M60 110 l2 -6 l2 6z\"/><path d=\"M170 104 l2 -6 l2 6z\"/></g>\n<g transform=\"translate(96 98)\"><path d=\"M-14 2 Q-26 4 -34 -2\" stroke=\"#6b5444\" stroke-width=\"2\" fill=\"none\" stroke-linecap=\"round\"/>\n<ellipse cx=\"0\" cy=\"0\" rx=\"15\" ry=\"9\" fill=\"#7d6655\"/><ellipse cx=\"2\" cy=\"3\" rx=\"10\" ry=\"5\" fill=\"#b8a493\"/>\n<path d=\"M11 -5 Q24 -3 28 2 Q20 5 11 5Z\" fill=\"#7d6655\"/><circle cx=\"28.5\" cy=\"2\" r=\"1.8\" fill=\"#e98aa0\"/>\n<circle cx=\"17\" cy=\"-2\" r=\"1.5\" fill=\"#222\"/><ellipse cx=\"9\" cy=\"-8\" rx=\"3\" ry=\"2.4\" fill=\"#9b8270\"/>\n<g stroke=\"#5a4636\" stroke-width=\"2\" stroke-linecap=\"round\"><line x1=\"-8\" y1=\"7\" x2=\"-9\" y2=\"11\"/><line x1=\"7\" y1=\"7\" x2=\"8\" y2=\"11\"/></g></g>\n<g transform=\"translate(104 92)\"><circle cx=\"0\" cy=\"0\" r=\"24\" fill=\"#fff\" opacity=\".25\" stroke=\"#4a5a7a\" stroke-width=\"4\"/><line x1=\"17\" y1=\"-17\" x2=\"34\" y2=\"-34\" stroke=\"#c0763a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g>\n<g font-family=\"Fredoka,Nunito,sans-serif\" font-weight=\"700\"><rect x=\"146\" y=\"96\" width=\"42\" height=\"15\" rx=\"4\" fill=\"#4a5a7a\"/><text x=\"167\" y=\"107\" font-size=\"9\" fill=\"#fff\" text-anchor=\"middle\">NEW!</text></g>\n</svg>",
+   "sents": [
+    [
+     "Scientists found a new kind of shrew in Colorado.",
+     "科學家在美國科羅拉多州發現了一種新的鼩鼱。"
+    ],
+    [
+     "A shrew is a tiny animal like a mouse.",
+     "鼩鼱是一種長得像老鼠的小小動物。"
+    ],
+    [
+     "It is about 3 inches long.",
+     "牠大約只有 3 英寸（7 到 8 公分）長。"
+    ],
+    [
+     "It is the first new land mammal in the USA in over 80 years!",
+     "這是 80 多年來，美國第一次發現新的陸地哺乳動物！"
+    ]
+   ]
+  },
+  {
+   "id": "race",
+   "tag": "TAIWAN",
+   "tagzh": "台灣",
+   "color": "#d4602a",
+   "title": "A Big Race in Taipei!",
+   "titlezh": "台北的大比賽！",
+   "source_name": "Focus Taiwan 中央社",
+   "source_url": "https://focustaiwan.tw/sports/202612200002",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"Runners in the rain in a city with a tall tower\"><rect width=\"200\" height=\"120\" fill=\"#c3cfdd\"/>\n<g fill=\"#e9eef4\"><ellipse cx=\"40\" cy=\"16\" rx=\"26\" ry=\"9\"/><ellipse cx=\"62\" cy=\"12\" rx=\"18\" ry=\"8\"/><ellipse cx=\"150\" cy=\"18\" rx=\"30\" ry=\"10\"/><ellipse cx=\"176\" cy=\"12\" rx=\"16\" ry=\"8\"/></g>\n<g fill=\"#9fb0c4\"><rect x=\"8\" y=\"50\" width=\"22\" height=\"34\"/><rect x=\"34\" y=\"40\" width=\"18\" height=\"44\"/><rect x=\"132\" y=\"46\" width=\"20\" height=\"38\"/><rect x=\"156\" y=\"56\" width=\"26\" height=\"28\"/><rect x=\"184\" y=\"44\" width=\"16\" height=\"40\"/></g>\n<g fill=\"#8798ae\"><path d=\"M98 84 V44 H102 V84Z\"/><path d=\"M92 50 H108 L106 56 H94Z M92 58 H108 L106 64 H94Z M92 66 H108 L106 72 H94Z M92 74 H108 L106 80 H94Z M92 42 H108 L106 48 H94Z\"/><rect x=\"99\" y=\"26\" width=\"2\" height=\"16\"/></g>\n<rect y=\"84\" width=\"200\" height=\"36\" fill=\"#7d8796\"/><g stroke=\"#e9eef4\" stroke-width=\"2\" stroke-dasharray=\"10 8\"><line x1=\"0\" y1=\"104\" x2=\"200\" y2=\"104\"/></g>\n<g fill=\"#a6b3c3\" opacity=\".7\"><ellipse cx=\"60\" cy=\"112\" rx=\"16\" ry=\"2.4\"/><ellipse cx=\"150\" cy=\"114\" rx=\"18\" ry=\"2.4\"/></g>\n<g transform=\"translate(50 100) scale(0.9)\"><circle cx=\"0\" cy=\"-34\" r=\"6\" fill=\"#f2c9a0\"/><path d=\"M-6 -36 Q0 -45 6 -36Z\" fill=\"#e85d75\"/>\n<rect x=\"-6\" y=\"-28\" width=\"13\" height=\"17\" rx=\"4\" fill=\"#e85d75\"/><rect x=\"-3\" y=\"-24\" width=\"7\" height=\"5\" rx=\"1\" fill=\"#fff\"/>\n<path d=\"M-4 -11 L-11 2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -11 L10 0 L16 -2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M-6 -24 L-13 -16\" stroke=\"#e85d75\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M7 -24 L13 -30\" stroke=\"#e85d75\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(94 106) scale(1)\"><circle cx=\"0\" cy=\"-34\" r=\"6\" fill=\"#f2c9a0\"/><path d=\"M-6 -36 Q0 -45 6 -36Z\" fill=\"#2f9a57\"/>\n<rect x=\"-6\" y=\"-28\" width=\"13\" height=\"17\" rx=\"4\" fill=\"#2f9a57\"/><rect x=\"-3\" y=\"-24\" width=\"7\" height=\"5\" rx=\"1\" fill=\"#fff\"/>\n<path d=\"M-4 -11 L-11 2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -11 L10 0 L16 -2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M-6 -24 L-13 -16\" stroke=\"#2f9a57\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M7 -24 L13 -30\" stroke=\"#2f9a57\" stroke-width=\"4\" stroke-linecap=\"round\"/></g><g transform=\"translate(140 100) scale(0.9)\"><circle cx=\"0\" cy=\"-34\" r=\"6\" fill=\"#f2c9a0\"/><path d=\"M-6 -36 Q0 -45 6 -36Z\" fill=\"#f4a23c\"/>\n<rect x=\"-6\" y=\"-28\" width=\"13\" height=\"17\" rx=\"4\" fill=\"#f4a23c\"/><rect x=\"-3\" y=\"-24\" width=\"7\" height=\"5\" rx=\"1\" fill=\"#fff\"/>\n<path d=\"M-4 -11 L-11 2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M4 -11 L10 0 L16 -2\" stroke=\"#2f4e6b\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/>\n<path d=\"M-6 -24 L-13 -16\" stroke=\"#f4a23c\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M7 -24 L13 -30\" stroke=\"#f4a23c\" stroke-width=\"4\" stroke-linecap=\"round\"/></g>\n<g stroke=\"#5b8fc7\" stroke-width=\"1.4\" stroke-linecap=\"round\"><line x1=\"20\" y1=\"26\" x2=\"17\" y2=\"33\"/><line x1=\"70\" y1=\"30\" x2=\"67\" y2=\"37\"/><line x1=\"120\" y1=\"24\" x2=\"117\" y2=\"31\"/><line x1=\"170\" y1=\"32\" x2=\"167\" y2=\"39\"/><line x1=\"40\" y1=\"58\" x2=\"37\" y2=\"65\"/><line x1=\"116\" y1=\"60\" x2=\"113\" y2=\"67\"/><line x1=\"166\" y1=\"64\" x2=\"163\" y2=\"71\"/><line x1=\"76\" y1=\"62\" x2=\"73\" y2=\"69\"/><line x1=\"190\" y1=\"20\" x2=\"187\" y2=\"27\"/><line x1=\"6\" y1=\"40\" x2=\"3\" y2=\"47\"/></g>\n</svg>",
+   "sents": [
+    [
+     "The Taipei Marathon was on Sunday, December 20.",
+     "台北馬拉松在 12 月 20 日星期日舉行。"
+    ],
+    [
+     "About 28 thousand people ran in the race.",
+     "大約有兩萬八千人參加這場比賽。"
+    ],
+    [
+     "It was cold and rainy, but they kept going!",
+     "天氣又冷又下雨，可是大家還是繼續往前跑！"
+    ],
+    [
+     "The fastest woman set a new record.",
+     "跑最快的女生創下了新的大會紀錄。"
+    ]
+   ]
+  },
+  {
+   "id": "ginger",
+   "tag": "WORLD",
+   "tagzh": "世界",
+   "color": "#b5487e",
+   "title": "A Gingerbread Town!",
+   "titlezh": "薑餅小鎮！",
+   "source_name": "Time Out Australia",
+   "source_url": "https://www.timeout.com/australia/news/this-tiny-australian-town-just-broke-the-guinness-world-record-for-the-largest-gingerbread-village-121726",
+   "svg": "<svg viewBox=\"0 0 200 120\" role=\"img\" aria-label=\"A village of many gingerbread houses with white icing\"><defs><linearGradient id=\"nit06\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#2b3a73\"/><stop offset=\"1\" stop-color=\"#5b6db0\"/></linearGradient></defs>\n<rect width=\"200\" height=\"120\" fill=\"url(#nit06)\"/>\n<g fill=\"#fff\"><circle cx=\"16\" cy=\"12\" r=\"1.4\"/><circle cx=\"52\" cy=\"22\" r=\"1.2\"/><circle cx=\"96\" cy=\"10\" r=\"1.4\"/><circle cx=\"134\" cy=\"20\" r=\"1.2\"/><circle cx=\"182\" cy=\"10\" r=\"1.4\"/><circle cx=\"74\" cy=\"30\" r=\"1\"/><circle cx=\"160\" cy=\"32\" r=\"1\"/></g>\n<circle cx=\"170\" cy=\"22\" r=\"9\" fill=\"#fff4c9\"/>\n<path d=\"M0 66 Q100 58 200 66 V120 H0Z\" fill=\"#eef3fb\"/>\n<g transform=\"translate(28 60) scale(0.8)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#e85d75\"/></g><g transform=\"translate(70 56) scale(0.8)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#2f9a57\"/></g><g transform=\"translate(112 60) scale(0.8)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#5b47b0\"/></g><g transform=\"translate(154 56) scale(0.8)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#e85d75\"/></g><g transform=\"translate(190 60) scale(0.7)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#2f9a57\"/></g><g transform=\"translate(12 98) scale(1)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#5b47b0\"/></g><g transform=\"translate(56 102) scale(1)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#f4a23c\"/></g><g transform=\"translate(100 98) scale(1)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#e85d75\"/></g><g transform=\"translate(144 102) scale(1)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#2f9a57\"/></g><g transform=\"translate(188 98) scale(1)\"><rect x=\"-14\" y=\"-12\" width=\"28\" height=\"22\" fill=\"#c47a3f\"/>\n<path d=\"M-18 -10 L0 -28 L18 -10Z\" fill=\"#a8602c\"/><path d=\"M-18 -10 L0 -28 L18 -10\" fill=\"none\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/>\n<g fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linecap=\"round\"><path d=\"M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0\"/></g>\n<rect x=\"-4\" y=\"-2\" width=\"8\" height=\"12\" rx=\"4\" fill=\"#7a4520\"/><rect x=\"-11\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/><rect x=\"5\" y=\"-5\" width=\"6\" height=\"6\" fill=\"#ffe7a8\" stroke=\"#fff\" stroke-width=\"1\"/>\n<circle cx=\"-9\" cy=\"6\" r=\"1.6\" fill=\"#e85d75\"/><circle cx=\"9\" cy=\"6\" r=\"1.6\" fill=\"#2f9a57\"/><circle cx=\"0\" cy=\"-17\" r=\"2\" fill=\"#5b47b0\"/></g>\n<g fill=\"#fff\"><circle cx=\"34\" cy=\"114\" r=\"1.6\"/><circle cx=\"80\" cy=\"116\" r=\"1.6\"/><circle cx=\"124\" cy=\"114\" r=\"1.6\"/><circle cx=\"166\" cy=\"116\" r=\"1.6\"/></g>\n</svg>",
+   "sents": [
+    [
+     "People in a town in Australia made gingerbread houses.",
+     "澳洲一個小鎮的人們一起做薑餅屋。"
+    ],
+    [
+     "They made more than one thousand houses!",
+     "他們做了超過一千間薑餅屋！"
+    ],
+    [
+     "Kids from six schools helped too.",
+     "六所學校的孩子也一起來幫忙。"
+    ],
+    [
+     "It is the biggest gingerbread village in the world!",
+     "這是全世界最大的薑餅村！"
+    ]
+   ]
+  }
+ ],
+ "new_words": [
+  [
+   "okapi",
+   "oˋkɑpɪ",
+   "歐卡皮"
+  ],
+  [
+   "stripes",
+   "straɪps",
+   "條紋"
+  ],
+  [
+   "zoo",
+   "zu",
+   "動物園"
+  ],
+  [
+   "shrew",
+   "ʃru",
+   "鼩鼱"
+  ],
+  [
+   "tiny",
+   "ˋtaɪnɪ",
+   "很小的"
+  ],
+  [
+   "mouse",
+   "maʊs",
+   "老鼠"
+  ],
+  [
+   "race",
+   "res",
+   "賽跑"
+  ],
+  [
+   "rainy",
+   "ˋrenɪ",
+   "下雨的"
+  ],
+  [
+   "cold",
+   "kold",
+   "冷的"
+  ],
+  [
+   "gingerbread",
+   "ˋdʒɪndʒɚˌbrɛd",
+   "薑餅"
+  ],
+  [
+   "house",
+   "haʊs",
+   "房子"
+  ],
+  [
+   "town",
+   "taʊn",
+   "小鎮"
+  ]
+ ],
+ "match": [
+  "A baby okapi has stripes.",
+  "A shrew is a tiny animal.",
+  "People ran in the rain.",
+  "Kids made gingerbread houses."
+ ],
+ "yesno": [
+  [
+   "The baby okapi was born at London Zoo.",
+   true
+  ],
+  [
+   "The new shrew is very big.",
+   false
+  ],
+  [
+   "It was hot and sunny at the race.",
+   false
+  ],
+  [
+   "Kids helped make gingerbread houses.",
+   true
+  ]
+ ],
+ "choices": [
+  [
+   "okapi",
+   "Okapi"
+  ],
+  [
+   "shrew",
+   "Tiny Shrew"
+  ],
+  [
+   "race",
+   "Big Race"
+  ],
+  [
+   "gingerbread",
+   "Gingerbread"
+  ]
+ ],
+ "ws_words": [
+  "OKAPI",
+  "ZOO",
+  "SHREW",
+  "TINY",
+  "RACE",
+  "HOUSE",
+  "TOWN"
+ ],
+ "plan": [
+  [
+   "週一",
+   "讀「歐卡皮寶寶」和「新的小小動物」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。"
+  ],
+  [
+   "週三",
+   "讀「台北的大比賽」和「薑餅小鎮」，把不會的字加進單字本。"
+  ],
+  [
+   "週五",
+   "做練習 1 連連看、練習 2 找單字。"
+  ],
+  [
+   "週日",
+   "做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。"
+  ]
+ ],
+ "dict": {
+  "20": [
+   "ˋtwɛntɪ",
+   "數字",
+   "二十",
+   "December 20 唸 December twentieth"
+  ],
+  "28": [
+   "ˋtwɛntɪˋet",
+   "數字",
+   "二十八",
+   "唸 twenty-eight"
+  ],
+  "3": [
+   "θri",
+   "數字",
+   "三",
+   "唸 three"
+  ],
+  "80": [
+   "ˋetɪ",
+   "數字",
+   "八十",
+   "唸 eighty"
+  ],
+  "a": [
+   "ə",
+   "冠詞",
+   "一個",
+   "在句子裡輕輕唸 [ə]；單獨唸或強調時才唸 [e]"
+  ],
+  "about": [
+   "əˋbaʊt",
+   "副詞",
+   "大約",
+   ""
+  ],
+  "and": [
+   "ænd",
+   "連接詞",
+   "和",
+   ""
+  ],
+  "animal": [
+   "ˋænəml̩",
+   "名詞",
+   "動物",
+   ""
+  ],
+  "are": [
+   "ɑr",
+   "動詞",
+   "是",
+   "they / you 用 are"
+  ],
+  "at": [
+   "æt",
+   "介系詞",
+   "在；朝著",
+   "at the best time = 在最好的時候；jumped at = 朝…跳過去"
+  ],
+  "australia": [
+   "ɔˋstreljə",
+   "名詞",
+   "澳洲",
+   "南半球的國家，有袋鼠和無尾熊"
+  ],
+  "baby": [
+   "ˋbebɪ",
+   "名詞",
+   "寶寶",
+   ""
+  ],
+  "big": [
+   "bɪg",
+   "形容詞",
+   "大的",
+   ""
+  ],
+  "biggest": [
+   "ˋbɪgɪst",
+   "形容詞",
+   "最大的",
+   "big → bigger → biggest"
+  ],
+  "born": [
+   "bɔrn",
+   "動詞",
+   "出生",
+   "was born = 出生了"
+  ],
+  "but": [
+   "bʌt",
+   "連接詞",
+   "但是、可是",
+   ""
+  ],
+  "cold": [
+   "kold",
+   "形容詞",
+   "冷的",
+   ""
+  ],
+  "colorado": [
+   "ˌkɑləˋrædo",
+   "名詞",
+   "科羅拉多州",
+   "美國中西部的一個州，有很多高山"
+  ],
+  "december": [
+   "dɪˋsɛmbɚ",
+   "名詞",
+   "十二月",
+   ""
+  ],
+  "family": [
+   "ˋfæməlɪ",
+   "名詞",
+   "家族、家人",
+   "giraffe family = 長頸鹿家族"
+  ],
+  "fastest": [
+   "ˋfæstɪst",
+   "形容詞",
+   "最快的",
+   "fast 快 → faster 比較快 → fastest 最快"
+  ],
+  "first": [
+   "fɝst",
+   "形容詞",
+   "第一個的",
+   ""
+  ],
+  "found": [
+   "faʊnd",
+   "動詞",
+   "發現了",
+   "find 的過去式"
+  ],
+  "from": [
+   "frʌm",
+   "介系詞",
+   "從",
+   ""
+  ],
+  "gingerbread": [
+   "ˋdʒɪndʒɚˌbrɛd",
+   "名詞",
+   "薑餅",
+   "ginger 薑 + bread 麵包；聖誕節常做薑餅屋"
+  ],
+  "giraffe": [
+   "dʒəˋræf",
+   "名詞",
+   "長頸鹿",
+   ""
+  ],
+  "going": [
+   "ˋgoɪŋ",
+   "動詞",
+   "前進",
+   "go + ing"
+  ],
+  "has": [
+   "hæz",
+   "動詞",
+   "有",
+   "have 的第三人稱單數"
+  ],
+  "have": [
+   "hæv",
+   "動詞",
+   "有",
+   ""
+  ],
+  "helped": [
+   "hɛlpt",
+   "動詞",
+   "幫忙了",
+   "help 的過去式"
+  ],
+  "his": [
+   "hɪz",
+   "代名詞",
+   "他的、牠的（男生）",
+   ""
+  ],
+  "hot": [
+   "hɑt",
+   "形容詞",
+   "熱的",
+   ""
+  ],
+  "house": [
+   "haʊs",
+   "名詞",
+   "房子",
+   ""
+  ],
+  "houses": [
+   "ˋhaʊzɪz",
+   "名詞",
+   "房子",
+   "house 的複數"
+  ],
+  "i": [
+   "aɪ",
+   "代名詞",
+   "我",
+   ""
+  ],
+  "in": [
+   "ɪn",
+   "介系詞",
+   "在…裡面；在（某段時間）",
+   "in 80 years = 在 80 年裡"
+  ],
+  "inches": [
+   "ˋɪntʃɪz",
+   "名詞",
+   "英寸",
+   "inch 的複數；1 英寸大約 2.5 公分"
+  ],
+  "is": [
+   "ɪz",
+   "動詞",
+   "是",
+   ""
+  ],
+  "it": [
+   "ɪt",
+   "代名詞",
+   "它",
+   ""
+  ],
+  "kept": [
+   "kɛpt",
+   "動詞",
+   "一直、保持",
+   "keep 的過去式；kept going = 繼續下去"
+  ],
+  "kids": [
+   "kɪdz",
+   "名詞",
+   "小孩們",
+   "kid 的複數"
+  ],
+  "kind": [
+   "kaɪnd",
+   "名詞",
+   "種類",
+   "a new kind of = 一種新的"
+  ],
+  "land": [
+   "lænd",
+   "名詞",
+   "陸地",
+   "land mammal = 住在陸地上的哺乳動物"
+  ],
+  "legs": [
+   "lɛgz",
+   "名詞",
+   "腿、腳",
+   "leg 的複數"
+  ],
+  "like": [
+   "laɪk",
+   "動詞",
+   "喜歡",
+   ""
+  ],
+  "london": [
+   "ˋlʌndən",
+   "名詞",
+   "倫敦",
+   "英國的首都"
+  ],
+  "long": [
+   "lɔŋ",
+   "形容詞",
+   "長的",
+   ""
+  ],
+  "made": [
+   "med",
+   "動詞",
+   "做了",
+   "make 的過去式"
+  ],
+  "make": [
+   "mek",
+   "動詞",
+   "做",
+   ""
+  ],
+  "mammal": [
+   "ˋmæml̩",
+   "名詞",
+   "哺乳動物",
+   "喝媽媽的奶長大的動物，像狗、貓和人"
+  ],
+  "marathon": [
+   "ˋmærəˌθɑn",
+   "名詞",
+   "馬拉松",
+   "要跑大約 42 公里的長跑比賽"
+  ],
+  "more": [
+   "mor",
+   "形容詞",
+   "更多的",
+   ""
+  ],
+  "mouse": [
+   "maʊs",
+   "名詞",
+   "老鼠",
+   "複數是 mice"
+  ],
+  "name": [
+   "nem",
+   "名詞",
+   "名字",
+   ""
+  ],
+  "new": [
+   "nju",
+   "形容詞",
+   "新的",
+   ""
+  ],
+  "of": [
+   "əv",
+   "介系詞",
+   "…的",
+   ""
+  ],
+  "okapi": [
+   "oˋkɑpɪ",
+   "名詞",
+   "歐卡皮（㹢狓）",
+   "住在非洲森林裡的動物，又叫「森林長頸鹿」"
+  ],
+  "okapis": [
+   "oˋkɑpɪz",
+   "名詞",
+   "歐卡皮",
+   "okapi 的複數"
+  ],
+  "on": [
+   "ɑn",
+   "介系詞",
+   "在…上面",
+   ""
+  ],
+  "one": [
+   "wʌn",
+   "數字",
+   "一",
+   ""
+  ],
+  "over": [
+   "ˋovɚ",
+   "介系詞",
+   "超過",
+   "over 80 years = 超過 80 年"
+  ],
+  "people": [
+   "ˋpipl",
+   "名詞",
+   "人們",
+   ""
+  ],
+  "race": [
+   "res",
+   "名詞",
+   "賽跑、比賽",
+   ""
+  ],
+  "rain": [
+   "ren",
+   "名詞",
+   "雨",
+   "in the rain = 在雨中"
+  ],
+  "rainy": [
+   "ˋrenɪ",
+   "形容詞",
+   "下雨的",
+   "rain 雨 + y"
+  ],
+  "ran": [
+   "ræn",
+   "動詞",
+   "跑了",
+   "run 的過去式"
+  ],
+  "record": [
+   "ˋrɛkɚd",
+   "名詞",
+   "紀錄",
+   "new record = 新紀錄"
+  ],
+  "schools": [
+   "skulz",
+   "名詞",
+   "學校",
+   "school 的複數"
+  ],
+  "scientists": [
+   "ˋsaɪəntɪsts",
+   "名詞",
+   "科學家們",
+   "scientist 的複數"
+  ],
+  "set": [
+   "sɛt",
+   "動詞",
+   "創下",
+   "set a record = 創紀錄；過去式也是 set"
+  ],
+  "shrew": [
+   "ʃru",
+   "名詞",
+   "鼩鼱（ㄑㄩˊ ㄐㄧㄥ）",
+   "長得像老鼠的小動物，鼻子尖尖的，愛吃小蟲"
+  ],
+  "six": [
+   "sɪks",
+   "數字",
+   "六",
+   ""
+  ],
+  "stripes": [
+   "straɪps",
+   "名詞",
+   "條紋",
+   "stripe 的複數"
+  ],
+  "sunday": [
+   "ˋsʌnde",
+   "名詞",
+   "星期日",
+   ""
+  ],
+  "sunny": [
+   "ˋsʌnɪ",
+   "形容詞",
+   "晴朗的",
+   "sun 太陽 + ny"
+  ],
+  "tai": [
+   "taɪ",
+   "名詞",
+   "Tai（泰）",
+   "歐卡皮寶寶的名字，唸起來像 tie"
+  ],
+  "taipei": [
+   "ˌtaɪˋpe",
+   "名詞",
+   "台北",
+   ""
+  ],
+  "than": [
+   "ðæn",
+   "連接詞",
+   "比",
+   "more than = 超過、比…多"
+  ],
+  "the": [
+   "ðə",
+   "冠詞",
+   "這個、那個",
+   "在子音前唸 [ðə]；在母音前唸 [ðɪ]"
+  ],
+  "their": [
+   "ðɛr",
+   "代名詞",
+   "他們的、牠們的",
+   ""
+  ],
+  "they": [
+   "ðe",
+   "代名詞",
+   "他們、牠們",
+   ""
+  ],
+  "thousand": [
+   "ˋθaʊzn̩d",
+   "數字",
+   "千",
+   "28 thousand = 兩萬八千"
+  ],
+  "tiny": [
+   "ˋtaɪnɪ",
+   "形容詞",
+   "很小的",
+   ""
+  ],
+  "too": [
+   "tu",
+   "副詞",
+   "也",
+   ""
+  ],
+  "town": [
+   "taʊn",
+   "名詞",
+   "小鎮",
+   ""
+  ],
+  "usa": [
+   "ˌjuɛsˋe",
+   "名詞",
+   "美國",
+   "U.S.A. 三個字母分開唸"
+  ],
+  "very": [
+   "ˋvɛrɪ",
+   "副詞",
+   "非常",
+   ""
+  ],
+  "village": [
+   "ˋvɪlɪdʒ",
+   "名詞",
+   "村莊",
+   ""
+  ],
+  "was": [
+   "wɑz",
+   "動詞",
+   "是（過去）",
+   "is 的過去式"
+  ],
+  "woman": [
+   "ˋwʊmən",
+   "名詞",
+   "女人、女生",
+   ""
+  ],
+  "world": [
+   "wɝld",
+   "名詞",
+   "世界",
+   "in the world = 全世界"
+  ],
+  "years": [
+   "jɪrz",
+   "名詞",
+   "年",
+   "year 的複數；6 years old = 6 歲"
+  ],
+  "zebras": [
+   "ˋzibrəz",
+   "名詞",
+   "斑馬",
+   "zebra 的複數"
+  ],
+  "zoo": [
+   "zu",
+   "名詞",
+   "動物園",
+   ""
+  ]
+ },
+ "say": {
+  "3": "three",
+  "20": "twenty",
+  "28": "twenty-eight",
+  "80": "eighty",
+  "usa": "U S A",
+  "tai": "tie"
+ },
+ "speak": [
+  [
+   "December 20",
+   "December twentieth"
+  ],
+  [
+   "28 thousand",
+   "twenty-eight thousand"
+  ],
+  [
+   "3 inches",
+   "three inches"
+  ],
+  [
+   "80 years",
+   "eighty years"
+  ],
+  [
+   "USA",
+   "U S A"
+  ],
+  [
+   "Tai",
+   "Tie"
+  ]
+ ]
+}

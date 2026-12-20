@@ -1,0 +1,945 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kid Globe News Issue 06</title>
+<meta name="description" content="Kid Globe News 第 6 期（Dec 21 – Dec 27, 2026）：歐卡皮寶寶出生了！、發現新的小小動物！、台北的大比賽！、薑餅小鎮！">
+<meta name="theme-color" content="#1d3b6a">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="icon" type="image/png" href="../../icons/favicon-64.png">
+<link rel="apple-touch-icon" href="../../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Globe News">
+<style>
+@font-face { font-family: "Fredoka"; src: url("../../fonts/fredoka.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+@font-face { font-family: "Nunito"; src: url("../../fonts/nunito.woff2") format("woff2"); font-weight: 200 1000; font-display: swap; }
+</style>
+<style>
+/* Layout: a newspaper sheet for small readers — masthead, story cards with sentence-by-sentence lines, then the play sheet. */
+:root {
+  --paper: #fbf8f0; --card: #ffffff; --ink: #1f2d3d; --muted: #5a6678; --line: #e4dccb;
+  --navy: #1d3b6a; --navy-ink: #ffffff; --sun: #fff1bd; --sun-ink: #7a5600; --chip: #eef3fa;
+  --good: #2f9a57; --good-bg: #e3f4e8; --bad: #c8434f; --bad-bg: #fbe5e7; --hl: #fff3a6; --pink: #e85d75;
+  --f-display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --f-body: "Nunito", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --f-zh: "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", "PingFang TC", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --paper: #121a2b; --card: #1a2439; --ink: #e8edf5; --muted: #a3afc2; --line: #2c3954;
+  --navy: #8fb4ff; --navy-ink: #0f1830; --sun: #3a3216; --sun-ink: #ffd86b; --chip: #24304a;
+  --good: #63cf8b; --good-bg: #193726; --bad: #ff8a94; --bad-bg: #3d1d22; --hl: #4a4216; --pink: #ff7d93; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; }
+a.btn { text-decoration: none; display: inline-block; }
+.src { display: inline-block; margin: 8px 0 4px 10px; font-size: 13px; font-weight: 800; color: var(--muted); text-decoration: none; border-bottom: 1px dashed var(--muted); font-family: var(--f-zh); }
+.src:hover { color: var(--navy); border-color: var(--navy); }
+.toplink { font-weight: 800; color: var(--navy); text-decoration: none; font-size: 14px; }
+body { background: var(--paper); color: var(--ink); font-family: var(--f-body); font-size: 17px; line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0 48px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--paper); }
+.wrap { max-width: 1060px; margin: 0 auto; }
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+
+/* masthead */
+.mast { display: flex; align-items: center; gap: 14px; padding-block: 22px 14px; border-bottom: 4px double var(--navy); flex-wrap: wrap; }
+.globe { width: 52px; height: 52px; flex: none; }
+.mast h1 { font-family: var(--f-display); font-weight: 700; font-size: clamp(30px, 6vw, 46px); line-height: 1; margin: 0; color: var(--navy); }
+.mast .sub { font-size: 12px; letter-spacing: .18em; font-weight: 800; color: var(--muted); margin-top: 4px; }
+.issue { margin-left: auto; border: 2px solid var(--navy); border-radius: 12px; padding: 6px 14px; text-align: center; color: var(--navy); font-size: 13px; }
+.issue b { display: block; font-family: var(--f-display); font-size: 19px; }
+
+/* toolbar */
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--paper); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.seg { display: inline-flex; border: 2px solid var(--navy); border-radius: 999px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 5px 12px; font-weight: 800; font-size: 14px; color: var(--navy); }
+.seg button[aria-pressed="true"] { background: var(--navy); color: var(--navy-ink); }
+.btn { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 5px 14px; font-weight: 800; font-size: 14px; }
+.btn.solid { background: var(--navy); color: var(--navy-ink); }
+.stars { margin-left: auto; font-family: var(--f-display); font-weight: 600; font-size: 20px; color: var(--sun-ink); background: var(--sun); border-radius: 999px; padding: 3px 14px; white-space: nowrap; }
+.stopbtn { border: 0; background: var(--pink); color: #fff; border-radius: 999px; padding: 6px 14px; font-weight: 900; font-size: 14px; }
+.tip { margin: 14px 0 0; background: var(--sun); color: var(--sun-ink); border-radius: 12px; padding: 10px 14px; font-size: 15px; font-weight: 700; }
+.note { color: var(--muted); font-size: 14px; }
+
+h2.sec { font-family: var(--f-display); font-weight: 600; color: var(--navy); font-size: 28px; margin: 34px 0 6px; display: flex; align-items: center; gap: 10px; text-wrap: balance; }
+h2.sec small { font-family: var(--f-zh); font-size: 15px; color: var(--muted); font-weight: 500; }
+
+/* stories */
+.stories { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 18px; margin-top: 12px; }
+.story { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px 12px; min-width: 0; }
+.shead { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.tag { background: var(--tc); color: #fff; font-weight: 900; font-size: 12px; letter-spacing: .12em; padding: 3px 10px; border-radius: 999px; }
+.readall { border: 2px solid var(--tc); color: var(--tc); background: transparent; border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 14px; }
+.readall[data-on] { background: var(--tc); color: #fff; }
+.story h3 { font-family: var(--f-display); font-weight: 600; font-size: 27px; line-height: 1.15; margin: 10px 0 0; color: var(--tc); text-wrap: balance; }
+.story h3 .w { color: var(--tc); }
+.tzh { margin: 2px 0 10px; font-family: var(--f-zh); color: var(--muted); font-size: 15px; }
+.art svg { width: 100%; height: auto; display: block; border-radius: 14px; max-width: 100%; }
+.sents { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 4px; }
+.sent { border-radius: 12px; padding: 8px 10px; transition: background .2s; }
+.sent.now { background: var(--hl); }
+.sent .en { font-size: 21px; line-height: 1.45; font-weight: 700; }
+.sent .zh { font-family: var(--f-zh); color: var(--muted); font-size: 15px; margin-top: 1px; }
+body.nozh .zh, body.nozh .tzh { display: none; }
+.tools { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
+.ic { border: 1.5px solid var(--line); background: var(--paper); border-radius: 999px; padding: 5px 12px; min-height: 32px; font-size: 13px; font-weight: 800; color: var(--muted); }
+.ic:hover { border-color: var(--navy); color: var(--navy); }
+.ic.mic[data-on] { background: var(--pink); border-color: var(--pink); color: #fff; }
+.fb { font-size: 14px; }
+.fb:empty { display: none; }
+.fb .heard { color: var(--muted); font-family: var(--f-body); }
+.fb .score { font-weight: 900; }
+.fb .lvl { display: block; height: 8px; width: 0; margin-top: 6px; background: var(--pink); border-radius: 4px; transition: width .08s; }
+.fb .cmp { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.asrpick .ic[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+.ok { color: var(--good); text-decoration: underline 3px; text-underline-offset: 4px; }
+.miss { color: var(--bad); text-decoration: underline wavy 2px; text-underline-offset: 4px; }
+
+/* clickable words */
+.w { border: 0; background: none; padding: 0 1px; margin: 0; font: inherit; color: inherit; border-radius: 5px; cursor: pointer; }
+.w:hover { background: var(--chip); box-shadow: 0 2px 0 var(--navy); }
+.w.sel { background: var(--hl); }
+
+/* vocab */
+.vocab { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin-top: 12px; }
+.vc { display: flex; flex-direction: column; align-items: flex-start; gap: 0; background: var(--card); border: 1.5px solid var(--line); border-radius: 14px; padding: 10px 12px; text-align: left; }
+.vc b { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); }
+.vc .kk { color: var(--muted); font-size: 14px; }
+.vc span:last-child { font-family: var(--f-zh); font-size: 15px; }
+.vc:hover { box-shadow: none; border-color: var(--navy); }
+
+/* popover */
+.pop { position: fixed; z-index: 20; width: min(340px, calc(100vw - 32px)); background: var(--card); border: 2px solid var(--navy); border-radius: 16px; padding: 14px 16px; box-shadow: 0 12px 30px rgba(10, 20, 40, .25); }
+.pop .x { position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 22px; color: var(--muted); }
+.pop .pw { font-family: var(--f-display); font-weight: 700; font-size: 34px; color: var(--navy); line-height: 1.1; }
+.pop .pk { color: var(--muted); font-size: 16px; }
+.pop .pz { font-family: var(--f-zh); font-size: 21px; font-weight: 700; margin-top: 6px; }
+.pop .pp { display: inline-block; font-family: var(--f-zh); font-size: 12px; background: var(--chip); border-radius: 6px; padding: 1px 6px; margin-right: 6px; vertical-align: 3px; font-weight: 500; }
+.pop .pn { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin-top: 4px; }
+.pop .pb { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.pop .pctx { margin-top: 10px; padding-top: 8px; border-top: 1px dashed var(--line); font-size: 15px; }
+.pop .pctx .lbl { font-family: var(--f-zh); font-size: 12px; color: var(--muted); display: block; }
+@media (max-width: 560px) { .pop { left: max(16px, env(safe-area-inset-left, 0px)) !important; right: max(16px, env(safe-area-inset-right, 0px)); top: auto !important; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: auto; } }
+
+/* activities */
+.act { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 14px; min-width: 0; }
+.act h3 { font-family: var(--f-display); font-weight: 600; font-size: 22px; color: var(--navy); margin: 0; display: flex; gap: 10px; align-items: center; }
+.act h3 .n { background: var(--navy); color: var(--navy-ink); width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 17px; flex: none; }
+.act .ins { font-family: var(--f-zh); color: var(--muted); font-size: 14px; margin: 2px 0 12px 42px; }
+.match { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; align-items: start; }
+.mcol { display: grid; gap: 8px; }
+.mL { display: flex; gap: 10px; align-items: center; text-align: left; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 10px 12px; font-weight: 700; font-size: 17px; }
+.mL b { font-family: var(--f-display); color: var(--navy); }
+.mR { position: relative; border: 2px solid var(--line); background: var(--paper); border-radius: 12px; padding: 4px; }
+.mR svg { display: block; width: 100%; height: auto; border-radius: 8px; max-height: 90px; object-fit: cover; }
+.mR .num { position: absolute; top: -8px; left: -8px; background: var(--pink); color: #fff; width: 26px; height: 26px; border-radius: 50%; font-weight: 900; display: flex; align-items: center; justify-content: center; font-size: 14px; }
+.mL.pick, .mR.pick { border-color: var(--navy); box-shadow: 0 0 0 3px var(--chip); }
+.mL.done, .mR.done { border-color: var(--good); background: var(--good-bg); }
+.mL .pair { margin-left: auto; font-family: var(--f-display); color: var(--good); }
+.shake { animation: shake .35s; border-color: var(--bad) !important; }
+@keyframes shake { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.ws { display: flex; gap: 18px; flex-wrap: wrap; align-items: flex-start; }
+.grid { display: grid; grid-template-columns: repeat(8, minmax(30px, 44px)); gap: 3px; }
+.cell { aspect-ratio: 1; min-height: 34px; max-width: 100%; border: 1.5px solid var(--line); background: var(--paper); border-radius: 8px; font-family: ui-monospace, "DejaVu Sans Mono", monospace; font-weight: 900; font-size: 19px; padding: 0; }
+.cell.start { background: var(--navy); color: var(--navy-ink); border-color: var(--navy); }
+.cell.found { background: var(--good-bg); border-color: var(--good); color: var(--good); }
+.wl { display: flex; flex-wrap: wrap; gap: 6px; max-width: 260px; align-content: flex-start; }
+.wlw { background: var(--sun); color: var(--sun-ink); border-radius: 999px; padding: 3px 12px; font-weight: 900; font-size: 16px; }
+.wlw.got { background: var(--good-bg); color: var(--good); text-decoration: line-through; }
+.yn { display: grid; gap: 8px; }
+.ynq { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; background: var(--paper); border: 1.5px solid var(--line); border-radius: 12px; padding: 8px 12px; }
+.ynq .q { font-weight: 700; font-size: 18px; flex: 1 1 260px; }
+.ynb button { border: 2px solid var(--navy); background: var(--card); color: var(--navy); border-radius: 999px; padding: 2px 14px; font-weight: 900; margin-left: 4px; }
+.ynb button.right { background: var(--good); border-color: var(--good); color: #fff; }
+.ynb button.wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+.ynf { font-family: var(--f-zh); font-size: 14px; width: 100%; }
+.ynf:empty { display: none; }
+.chs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+.ch { border: 2px solid var(--line); background: var(--paper); border-radius: 999px; padding: 4px 14px; font-weight: 800; }
+.ch[aria-pressed="true"] { border-color: var(--navy); background: var(--navy); color: var(--navy-ink); }
+.ilike { background: var(--sun); color: var(--sun-ink); border-radius: 14px; padding: 12px 16px; font-size: 24px; font-weight: 900; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ilike .w { color: var(--sun-ink); }
+.ilike input { font: inherit; font-size: 22px; width: 180px; max-width: 100%; border: 0; border-bottom: 3px solid var(--sun-ink); background: transparent; color: var(--ink); padding: 0 4px; }
+.ilike input:focus { outline: none; border-bottom-color: var(--navy); }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; align-items: center; }
+
+/* word book + parents */
+.book { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.bk { display: inline-flex; align-items: center; gap: 6px; background: var(--card); border: 1.5px solid var(--line); border-radius: 999px; padding: 4px 6px 4px 12px; }
+.bk b { font-family: var(--f-display); color: var(--navy); font-weight: 600; font-size: 18px; }
+.bk span { font-family: var(--f-zh); font-size: 14px; color: var(--muted); }
+.bk button { border: 0; background: var(--chip); border-radius: 999px; width: 28px; height: 28px; }
+.parent { background: var(--card); border: 1.5px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-top: 12px; font-family: var(--f-zh); font-size: 15px; }
+.parent table { border-collapse: collapse; width: 100%; margin-top: 6px; }
+.parent td { border-top: 1px solid var(--line); padding: 7px 6px; vertical-align: top; }
+.parent td:first-child { font-weight: 700; white-space: nowrap; color: var(--navy); }
+.parent details { margin-top: 12px; }
+.parent summary { cursor: pointer; font-weight: 700; color: var(--navy); }
+footer { margin-top: 30px; color: var(--muted); font-size: 13px; font-family: var(--f-zh); }
+footer a { color: var(--navy); }
+.dlmsg { font-family: var(--f-zh); font-size: 14px; }
+.toast { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); background: var(--navy); color: var(--navy-ink); border-radius: 999px; padding: 8px 18px; font-weight: 800; z-index: 30; font-family: var(--f-zh); }
+@media (max-width: 640px) {
+  .match { grid-template-columns: 1fr 112px; }
+  .sent .en { font-size: 19px; }
+  .stars { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .shake { animation: none; } .sent { transition: none; } }
+</style>
+</head><body>
+
+<div class="wrap">
+<header class="mast"><svg viewBox="0 0 40 40" class="globe" aria-hidden="true"><circle cx="20" cy="20" r="17" fill="#e8f3fb" stroke="#1d3b6a" stroke-width="2.5"/>
+<ellipse cx="20" cy="20" rx="8" ry="17" fill="none" stroke="#1d3b6a" stroke-width="2"/><line x1="3" y1="20" x2="37" y2="20" stroke="#1d3b6a" stroke-width="2"/>
+<path d="M6 12 H34 M6 28 H34" stroke="#1d3b6a" stroke-width="1.5"/></svg><div><h1>Kid Globe News</h1><div class="sub">WORLD NEWS FOR LITTLE READERS</div></div>
+<div class="issue"><b>Issue 06</b>Dec 21 – Dec 27, 2026</div></header>
+
+<div class="bar" role="toolbar" aria-label="設定">
+  <span class="seg" aria-label="語速"><button type="button" id="spdN" aria-pressed="true">🔊 正常</button><button type="button" id="spdS" aria-pressed="false">🐢 慢速</button></span>
+  <span class="seg" aria-label="中文字幕"><button type="button" id="zhOn" aria-pressed="true">中文 開</button><button type="button" id="zhOff" aria-pressed="false">關</button></span>
+  <a class="btn solid" id="dlBtn" href="Kid_Globe_News_06.pdf" download>⬇ 下載 PDF 列印</a>
+  <a class="btn" href="../../">📚 所有期數</a>
+  <button type="button" class="stopbtn" id="stopBtn" hidden>⏹ 停止</button>
+  <span class="stars" id="stars" aria-live="polite">⭐ 0</span>
+</div>
+<p class="tip">👆 點任何一個英文字，就會跳出中文、音標，還能聽發音。每一句都可以「▶ 聽」、「🔁 聽三次」、「🎤 跟讀」。</p>
+<p class="note" id="sndNote" hidden></p>
+<p class="note" id="micNote" hidden>🎤 這個瀏覽器不支援跟讀。請用 Chrome、Edge，或 iPad / iPhone 的 Safari 開啟。</p>
+
+<h2 class="sec">Read <small>本週 4 則新聞</small></h2>
+<div class="stories"><article class="story" id="okapi" style="--tc:#2f9a57">
+<div class="shead"><span class="tag">ANIMALS · 動物</span>
+<button type="button" class="readall" data-story="okapi">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="baby">Baby</button> <button type="button" class="w" data-w="okapi">Okapi</button> <button type="button" class="w" data-w="is">Is</button> <button type="button" class="w" data-w="born">Born</button>!</h3><p class="tzh">歐卡皮寶寶出生了！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="A mother okapi and her baby in a green forest"><defs><linearGradient id="for06" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfeccf"/><stop offset="1" stop-color="#eaf7e4"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#for06)"/>
+<g fill="#7cc46a"><circle cx="14" cy="30" r="22"/><circle cx="44" cy="18" r="20"/><circle cx="170" cy="22" r="24"/><circle cx="198" cy="40" r="18"/></g>
+<g fill="#5aa64e"><circle cx="30" cy="40" r="16"/><circle cx="184" cy="46" r="14"/></g>
+<rect x="24" y="44" width="6" height="40" fill="#8a6440"/><rect x="176" y="52" width="6" height="34" fill="#8a6440"/>
+<path d="M0 92 Q50 84 100 90 T200 88 V120 H0Z" fill="#8cc96f"/>
+<g fill="#5aa64e"><path d="M60 92 l3 -8 l3 8z"/><path d="M150 94 l3 -7 l3 7z"/><path d="M14 100 l3 -7 l3 7z"/></g>
+<g transform="translate(82 62) scale(1)"><rect x="-22" y="-6" width="40" height="20" rx="10" fill="#7a3f2a"/>
+<g fill="#fff"><rect x="-20" y="10" width="6" height="22" rx="2"/><rect x="-10" y="10" width="6" height="22" rx="2"/><rect x="4" y="10" width="6" height="22" rx="2"/><rect x="12" y="10" width="6" height="22" rx="2"/></g>
+<g stroke="#3a2418" stroke-width="2"><path d="M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18"/></g>
+<rect x="-24" y="2" width="8" height="10" fill="#fff"/><path d="M-24 4 H-16 M-24 8 H-16" stroke="#3a2418" stroke-width="2"/>
+<path d="M10 -2 L20 -26 L28 -24 L20 2Z" fill="#7a3f2a"/>
+<ellipse cx="28" cy="-28" rx="10" ry="7" fill="#7a3f2a"/><ellipse cx="35" cy="-25" rx="5" ry="4" fill="#f1dcc4"/>
+<ellipse cx="20" cy="-37" rx="3" ry="7" fill="#7a3f2a" transform="rotate(-25 20 -37)"/><ellipse cx="27" cy="-38" rx="3" ry="7" fill="#7a3f2a" transform="rotate(15 27 -38)"/>
+<circle cx="29" cy="-30" r="1.6" fill="#222"/><circle cx="29.5" cy="-30.5" r=".5" fill="#fff"/></g><g transform="translate(136 80) scale(0.6)"><rect x="-22" y="-6" width="40" height="20" rx="10" fill="#7a3f2a"/>
+<g fill="#fff"><rect x="-20" y="10" width="6" height="22" rx="2"/><rect x="-10" y="10" width="6" height="22" rx="2"/><rect x="4" y="10" width="6" height="22" rx="2"/><rect x="12" y="10" width="6" height="22" rx="2"/></g>
+<g stroke="#3a2418" stroke-width="2"><path d="M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18"/></g>
+<rect x="-24" y="2" width="8" height="10" fill="#fff"/><path d="M-24 4 H-16 M-24 8 H-16" stroke="#3a2418" stroke-width="2"/>
+<path d="M10 -2 L20 -26 L28 -24 L20 2Z" fill="#7a3f2a"/>
+<ellipse cx="28" cy="-28" rx="10" ry="7" fill="#7a3f2a"/><ellipse cx="35" cy="-25" rx="5" ry="4" fill="#f1dcc4"/>
+<ellipse cx="20" cy="-37" rx="3" ry="7" fill="#7a3f2a" transform="rotate(-25 20 -37)"/><ellipse cx="27" cy="-38" rx="3" ry="7" fill="#7a3f2a" transform="rotate(15 27 -38)"/>
+<circle cx="29" cy="-30" r="1.6" fill="#222"/><circle cx="29.5" cy="-30.5" r=".5" fill="#fff"/></g>
+<g fill="#ff9fb2"><circle cx="160" cy="102" r="2.4"/><circle cx="40" cy="108" r="2.4"/><circle cx="118" cy="110" r="2"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-okapi-0" data-story="okapi" data-i="0">
+<div class="en"><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="baby">baby</button> <button type="button" class="w" data-w="okapi">okapi</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="born">born</button> <button type="button" class="w" data-w="at">at</button> <button type="button" class="w" data-w="london">London</button> <button type="button" class="w" data-w="zoo">Zoo</button>.</div><div class="zh">一隻歐卡皮寶寶在英國的倫敦動物園出生了。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="A baby okapi was born at London Zoo." data-id="okapi-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="A baby okapi was born at London Zoo." data-id="okapi-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="A baby okapi was born at London Zoo." data-id="okapi-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-okapi-1" data-story="okapi" data-i="1">
+<div class="en"><button type="button" class="w" data-w="his">His</button> <button type="button" class="w" data-w="name">name</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="tai">Tai</button>.</div><div class="zh">牠的名字叫做 Tai（泰）。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="His name is Tai." data-id="okapi-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="His name is Tai." data-id="okapi-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="His name is Tai." data-id="okapi-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-okapi-2" data-story="okapi" data-i="2">
+<div class="en"><button type="button" class="w" data-w="okapis">Okapis</button> <button type="button" class="w" data-w="have">have</button> <button type="button" class="w" data-w="stripes">stripes</button> <button type="button" class="w" data-w="on">on</button> <button type="button" class="w" data-w="their">their</button> <button type="button" class="w" data-w="legs">legs</button>, <button type="button" class="w" data-w="like">like</button> <button type="button" class="w" data-w="zebras">zebras</button>.</div><div class="zh">歐卡皮的腳上有條紋，就像斑馬一樣。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Okapis have stripes on their legs, like zebras." data-id="okapi-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Okapis have stripes on their legs, like zebras." data-id="okapi-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Okapis have stripes on their legs, like zebras." data-id="okapi-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-okapi-3" data-story="okapi" data-i="3">
+<div class="en"><button type="button" class="w" data-w="but">But</button> <button type="button" class="w" data-w="they">they</button> <button type="button" class="w" data-w="are">are</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="giraffe">giraffe</button> <button type="button" class="w" data-w="family">family</button>!</div><div class="zh">可是牠們其實是長頸鹿家族的一員喔！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="But they are in the giraffe family!" data-id="okapi-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="But they are in the giraffe family!" data-id="okapi-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="But they are in the giraffe family!" data-id="okapi-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.sanfordherald.com/news/national/zoo-welcomes-rare-okapi-calf-just-in-time-for-christmas/article_509007ac-4b28-535b-8258-ecb953e78494.html" target="_blank" rel="noopener">📰 原文：Talker News (The Sanford Herald)</a></article><article class="story" id="shrew" style="--tc:#5b47b0">
+<div class="shead"><span class="tag">SCIENCE · 科學</span>
+<button type="button" class="readall" data-story="shrew">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="new">New</button> <button type="button" class="w" data-w="tiny">Tiny</button> <button type="button" class="w" data-w="animal">Animal</button>!</h3><p class="tzh">發現新的小小動物！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="A tiny shrew under a magnifying glass in the mountains"><rect width="200" height="120" fill="#d8edf8"/>
+<circle cx="30" cy="22" r="10" fill="#ffd45c"/>
+<path d="M0 70 L40 30 L70 56 L110 18 L150 52 L178 34 L200 50 V120 H0Z" fill="#a9b9d6"/>
+<g fill="#fff"><path d="M110 18 L121 28 L114 30 L108 26 L101 27Z"/><path d="M40 30 L49 39 L42 40 L35 36Z"/><path d="M178 34 L186 41 L180 42 L173 39Z"/></g>
+<g fill="#3f8a5a"><path d="M12 84 l8 -22 l8 22z"/><path d="M26 86 l8 -26 l8 26z"/><path d="M168 84 l8 -22 l8 22z"/><path d="M182 88 l7 -20 l7 20z"/></g>
+<path d="M0 84 Q60 76 120 84 T200 82 V120 H0Z" fill="#9ccf7b"/>
+<g fill="#7fb862"><path d="M20 100 l2 -6 l2 6z"/><path d="M60 110 l2 -6 l2 6z"/><path d="M170 104 l2 -6 l2 6z"/></g>
+<g transform="translate(96 98)"><path d="M-14 2 Q-26 4 -34 -2" stroke="#6b5444" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="15" ry="9" fill="#7d6655"/><ellipse cx="2" cy="3" rx="10" ry="5" fill="#b8a493"/>
+<path d="M11 -5 Q24 -3 28 2 Q20 5 11 5Z" fill="#7d6655"/><circle cx="28.5" cy="2" r="1.8" fill="#e98aa0"/>
+<circle cx="17" cy="-2" r="1.5" fill="#222"/><ellipse cx="9" cy="-8" rx="3" ry="2.4" fill="#9b8270"/>
+<g stroke="#5a4636" stroke-width="2" stroke-linecap="round"><line x1="-8" y1="7" x2="-9" y2="11"/><line x1="7" y1="7" x2="8" y2="11"/></g></g>
+<g transform="translate(104 92)"><circle cx="0" cy="0" r="24" fill="#fff" opacity=".25" stroke="#4a5a7a" stroke-width="4"/><line x1="17" y1="-17" x2="34" y2="-34" stroke="#c0763a" stroke-width="6" stroke-linecap="round"/></g>
+<g font-family="Fredoka,Nunito,sans-serif" font-weight="700"><rect x="146" y="96" width="42" height="15" rx="4" fill="#4a5a7a"/><text x="167" y="107" font-size="9" fill="#fff" text-anchor="middle">NEW!</text></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-shrew-0" data-story="shrew" data-i="0">
+<div class="en"><button type="button" class="w" data-w="scientists">Scientists</button> <button type="button" class="w" data-w="found">found</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="new">new</button> <button type="button" class="w" data-w="kind">kind</button> <button type="button" class="w" data-w="of">of</button> <button type="button" class="w" data-w="shrew">shrew</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="colorado">Colorado</button>.</div><div class="zh">科學家在美國科羅拉多州發現了一種新的鼩鼱。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Scientists found a new kind of shrew in Colorado." data-id="shrew-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Scientists found a new kind of shrew in Colorado." data-id="shrew-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Scientists found a new kind of shrew in Colorado." data-id="shrew-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-shrew-1" data-story="shrew" data-i="1">
+<div class="en"><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="shrew">shrew</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="tiny">tiny</button> <button type="button" class="w" data-w="animal">animal</button> <button type="button" class="w" data-w="like">like</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="mouse">mouse</button>.</div><div class="zh">鼩鼱是一種長得像老鼠的小小動物。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="A shrew is a tiny animal like a mouse." data-id="shrew-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="A shrew is a tiny animal like a mouse." data-id="shrew-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="A shrew is a tiny animal like a mouse." data-id="shrew-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-shrew-2" data-story="shrew" data-i="2">
+<div class="en"><button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="about">about</button> <button type="button" class="w" data-w="3">3</button> <button type="button" class="w" data-w="inches">inches</button> <button type="button" class="w" data-w="long">long</button>.</div><div class="zh">牠大約只有 3 英寸（7 到 8 公分）長。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="It is about 3 inches long." data-id="shrew-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="It is about 3 inches long." data-id="shrew-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="It is about 3 inches long." data-id="shrew-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-shrew-3" data-story="shrew" data-i="3">
+<div class="en"><button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="first">first</button> <button type="button" class="w" data-w="new">new</button> <button type="button" class="w" data-w="land">land</button> <button type="button" class="w" data-w="mammal">mammal</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="usa">USA</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="over">over</button> <button type="button" class="w" data-w="80">80</button> <button type="button" class="w" data-w="years">years</button>!</div><div class="zh">這是 80 多年來，美國第一次發現新的陸地哺乳動物！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="It is the first new land mammal in the USA in over 80 years!" data-id="shrew-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="It is the first new land mammal in the USA in over 80 years!" data-id="shrew-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="It is the first new land mammal in the USA in over 80 years!" data-id="shrew-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades" target="_blank" rel="noopener">📰 原文：CU Boulder Today</a></article><article class="story" id="race" style="--tc:#d4602a">
+<div class="shead"><span class="tag">TAIWAN · 台灣</span>
+<button type="button" class="readall" data-story="race">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="big">Big</button> <button type="button" class="w" data-w="race">Race</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="taipei">Taipei</button>!</h3><p class="tzh">台北的大比賽！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="Runners in the rain in a city with a tall tower"><rect width="200" height="120" fill="#c3cfdd"/>
+<g fill="#e9eef4"><ellipse cx="40" cy="16" rx="26" ry="9"/><ellipse cx="62" cy="12" rx="18" ry="8"/><ellipse cx="150" cy="18" rx="30" ry="10"/><ellipse cx="176" cy="12" rx="16" ry="8"/></g>
+<g fill="#9fb0c4"><rect x="8" y="50" width="22" height="34"/><rect x="34" y="40" width="18" height="44"/><rect x="132" y="46" width="20" height="38"/><rect x="156" y="56" width="26" height="28"/><rect x="184" y="44" width="16" height="40"/></g>
+<g fill="#8798ae"><path d="M98 84 V44 H102 V84Z"/><path d="M92 50 H108 L106 56 H94Z M92 58 H108 L106 64 H94Z M92 66 H108 L106 72 H94Z M92 74 H108 L106 80 H94Z M92 42 H108 L106 48 H94Z"/><rect x="99" y="26" width="2" height="16"/></g>
+<rect y="84" width="200" height="36" fill="#7d8796"/><g stroke="#e9eef4" stroke-width="2" stroke-dasharray="10 8"><line x1="0" y1="104" x2="200" y2="104"/></g>
+<g fill="#a6b3c3" opacity=".7"><ellipse cx="60" cy="112" rx="16" ry="2.4"/><ellipse cx="150" cy="114" rx="18" ry="2.4"/></g>
+<g transform="translate(50 100) scale(0.9)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#e85d75"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#e85d75"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#e85d75" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#e85d75" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(94 106) scale(1)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#2f9a57"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#2f9a57"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#2f9a57" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#2f9a57" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(140 100) scale(0.9)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#f4a23c"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#f4a23c"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#f4a23c" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#f4a23c" stroke-width="4" stroke-linecap="round"/></g>
+<g stroke="#5b8fc7" stroke-width="1.4" stroke-linecap="round"><line x1="20" y1="26" x2="17" y2="33"/><line x1="70" y1="30" x2="67" y2="37"/><line x1="120" y1="24" x2="117" y2="31"/><line x1="170" y1="32" x2="167" y2="39"/><line x1="40" y1="58" x2="37" y2="65"/><line x1="116" y1="60" x2="113" y2="67"/><line x1="166" y1="64" x2="163" y2="71"/><line x1="76" y1="62" x2="73" y2="69"/><line x1="190" y1="20" x2="187" y2="27"/><line x1="6" y1="40" x2="3" y2="47"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-race-0" data-story="race" data-i="0">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="taipei">Taipei</button> <button type="button" class="w" data-w="marathon">Marathon</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="on">on</button> <button type="button" class="w" data-w="sunday">Sunday</button>, <button type="button" class="w" data-w="december">December</button> <button type="button" class="w" data-w="20">20</button>.</div><div class="zh">台北馬拉松在 12 月 20 日星期日舉行。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The Taipei Marathon was on Sunday, December 20." data-id="race-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The Taipei Marathon was on Sunday, December 20." data-id="race-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The Taipei Marathon was on Sunday, December 20." data-id="race-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-race-1" data-story="race" data-i="1">
+<div class="en"><button type="button" class="w" data-w="about">About</button> <button type="button" class="w" data-w="28">28</button> <button type="button" class="w" data-w="thousand">thousand</button> <button type="button" class="w" data-w="people">people</button> <button type="button" class="w" data-w="ran">ran</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="race">race</button>.</div><div class="zh">大約有兩萬八千人參加這場比賽。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="About 28 thousand people ran in the race." data-id="race-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="About 28 thousand people ran in the race." data-id="race-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="About 28 thousand people ran in the race." data-id="race-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-race-2" data-story="race" data-i="2">
+<div class="en"><button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="cold">cold</button> <button type="button" class="w" data-w="and">and</button> <button type="button" class="w" data-w="rainy">rainy</button>, <button type="button" class="w" data-w="but">but</button> <button type="button" class="w" data-w="they">they</button> <button type="button" class="w" data-w="kept">kept</button> <button type="button" class="w" data-w="going">going</button>!</div><div class="zh">天氣又冷又下雨，可是大家還是繼續往前跑！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="It was cold and rainy, but they kept going!" data-id="race-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="It was cold and rainy, but they kept going!" data-id="race-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="It was cold and rainy, but they kept going!" data-id="race-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-race-3" data-story="race" data-i="3">
+<div class="en"><button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="fastest">fastest</button> <button type="button" class="w" data-w="woman">woman</button> <button type="button" class="w" data-w="set">set</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="new">new</button> <button type="button" class="w" data-w="record">record</button>.</div><div class="zh">跑最快的女生創下了新的大會紀錄。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="The fastest woman set a new record." data-id="race-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="The fastest woman set a new record." data-id="race-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="The fastest woman set a new record." data-id="race-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://focustaiwan.tw/sports/202612200002" target="_blank" rel="noopener">📰 原文：Focus Taiwan 中央社</a></article><article class="story" id="ginger" style="--tc:#b5487e">
+<div class="shead"><span class="tag">WORLD · 世界</span>
+<button type="button" class="readall" data-story="ginger">▶ 唸整篇</button></div>
+<h3><button type="button" class="w" data-w="a">A</button> <button type="button" class="w" data-w="gingerbread">Gingerbread</button> <button type="button" class="w" data-w="town">Town</button>!</h3><p class="tzh">薑餅小鎮！</p>
+<div class="art"><svg viewBox="0 0 200 120" role="img" aria-label="A village of many gingerbread houses with white icing"><defs><linearGradient id="nit06" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a73"/><stop offset="1" stop-color="#5b6db0"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#nit06)"/>
+<g fill="#fff"><circle cx="16" cy="12" r="1.4"/><circle cx="52" cy="22" r="1.2"/><circle cx="96" cy="10" r="1.4"/><circle cx="134" cy="20" r="1.2"/><circle cx="182" cy="10" r="1.4"/><circle cx="74" cy="30" r="1"/><circle cx="160" cy="32" r="1"/></g>
+<circle cx="170" cy="22" r="9" fill="#fff4c9"/>
+<path d="M0 66 Q100 58 200 66 V120 H0Z" fill="#eef3fb"/>
+<g transform="translate(28 60) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(70 56) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(112 60) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g><g transform="translate(154 56) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(190 60) scale(0.7)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(12 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g><g transform="translate(56 102) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#f4a23c"/></g><g transform="translate(100 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(144 102) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(188 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g>
+<g fill="#fff"><circle cx="34" cy="114" r="1.6"/><circle cx="80" cy="116" r="1.6"/><circle cx="124" cy="114" r="1.6"/><circle cx="166" cy="116" r="1.6"/></g>
+</svg></div>
+<ol class="sents"><li class="sent" id="s-ginger-0" data-story="ginger" data-i="0">
+<div class="en"><button type="button" class="w" data-w="people">People</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="a">a</button> <button type="button" class="w" data-w="town">town</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="australia">Australia</button> <button type="button" class="w" data-w="made">made</button> <button type="button" class="w" data-w="gingerbread">gingerbread</button> <button type="button" class="w" data-w="houses">houses</button>.</div><div class="zh">澳洲一個小鎮的人們一起做薑餅屋。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="People in a town in Australia made gingerbread houses." data-id="ginger-0" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="People in a town in Australia made gingerbread houses." data-id="ginger-0" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="People in a town in Australia made gingerbread houses." data-id="ginger-0" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-ginger-1" data-story="ginger" data-i="1">
+<div class="en"><button type="button" class="w" data-w="they">They</button> <button type="button" class="w" data-w="made">made</button> <button type="button" class="w" data-w="more">more</button> <button type="button" class="w" data-w="than">than</button> <button type="button" class="w" data-w="one">one</button> <button type="button" class="w" data-w="thousand">thousand</button> <button type="button" class="w" data-w="houses">houses</button>!</div><div class="zh">他們做了超過一千間薑餅屋！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="They made more than one thousand houses!" data-id="ginger-1" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="They made more than one thousand houses!" data-id="ginger-1" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="They made more than one thousand houses!" data-id="ginger-1" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-ginger-2" data-story="ginger" data-i="2">
+<div class="en"><button type="button" class="w" data-w="kids">Kids</button> <button type="button" class="w" data-w="from">from</button> <button type="button" class="w" data-w="six">six</button> <button type="button" class="w" data-w="schools">schools</button> <button type="button" class="w" data-w="helped">helped</button> <button type="button" class="w" data-w="too">too</button>.</div><div class="zh">六所學校的孩子也一起來幫忙。</div>
+<div class="tools"><button type="button" class="ic play1" data-say="Kids from six schools helped too." data-id="ginger-2" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="Kids from six schools helped too." data-id="ginger-2" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="Kids from six schools helped too." data-id="ginger-2" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li><li class="sent" id="s-ginger-3" data-story="ginger" data-i="3">
+<div class="en"><button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="biggest">biggest</button> <button type="button" class="w" data-w="gingerbread">gingerbread</button> <button type="button" class="w" data-w="village">village</button> <button type="button" class="w" data-w="in">in</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="world">world</button>!</div><div class="zh">這是全世界最大的薑餅村！</div>
+<div class="tools"><button type="button" class="ic play1" data-say="It is the biggest gingerbread village in the world!" data-id="ginger-3" aria-label="播放這句">▶ 聽</button><button type="button" class="ic rep" data-say="It is the biggest gingerbread village in the world!" data-id="ginger-3" aria-label="重複三次">🔁 ×3</button><button type="button" class="ic mic" data-target="It is the biggest gingerbread village in the world!" data-id="ginger-3" aria-label="跟讀這句">🎤 跟讀</button></div>
+<div class="fb" aria-live="polite"></div></li></ol>
+<a class="src" href="https://www.timeout.com/australia/news/this-tiny-australian-town-just-broke-the-guinness-world-record-for-the-largest-gingerbread-village-121726" target="_blank" rel="noopener">📰 原文：Time Out Australia</a></article></div>
+
+<h2 class="sec">New Words <small>本週單字（點一下聽發音）</small></h2>
+<div class="vocab"><button type="button" class="vc w" data-w="okapi"><b>okapi</b><span class="kk">[oˋkɑpɪ]</span><span>歐卡皮</span></button><button type="button" class="vc w" data-w="stripes"><b>stripes</b><span class="kk">[straɪps]</span><span>條紋</span></button><button type="button" class="vc w" data-w="zoo"><b>zoo</b><span class="kk">[zu]</span><span>動物園</span></button><button type="button" class="vc w" data-w="shrew"><b>shrew</b><span class="kk">[ʃru]</span><span>鼩鼱</span></button><button type="button" class="vc w" data-w="tiny"><b>tiny</b><span class="kk">[ˋtaɪnɪ]</span><span>很小的</span></button><button type="button" class="vc w" data-w="mouse"><b>mouse</b><span class="kk">[maʊs]</span><span>老鼠</span></button><button type="button" class="vc w" data-w="race"><b>race</b><span class="kk">[res]</span><span>賽跑</span></button><button type="button" class="vc w" data-w="rainy"><b>rainy</b><span class="kk">[ˋrenɪ]</span><span>下雨的</span></button><button type="button" class="vc w" data-w="cold"><b>cold</b><span class="kk">[kold]</span><span>冷的</span></button><button type="button" class="vc w" data-w="gingerbread"><b>gingerbread</b><span class="kk">[ˋdʒɪndʒɚˌbrɛd]</span><span>薑餅</span></button><button type="button" class="vc w" data-w="house"><b>house</b><span class="kk">[haʊs]</span><span>房子</span></button><button type="button" class="vc w" data-w="town"><b>town</b><span class="kk">[taʊn]</span><span>小鎮</span></button></div>
+
+<h2 class="sec">Play <small>做練習、拿星星</small></h2>
+<section class="act" id="act1"><h3><span class="n">1</span>Match the News</h3><p class="ins">先點左邊的句子，再點右邊對應的圖。</p>
+<div class="match"><div class="mcol"><button type="button" class="mL" data-i="0"><b>A</b><span>A baby okapi has stripes.</span></button><button type="button" class="mL" data-i="1"><b>B</b><span>A shrew is a tiny animal.</span></button><button type="button" class="mL" data-i="2"><b>C</b><span>People ran in the rain.</span></button><button type="button" class="mL" data-i="3"><b>D</b><span>Kids made gingerbread houses.</span></button></div><div class="mcol"><button type="button" class="mR" data-n="1" aria-label="圖 1"><span class="num">1</span><svg viewBox="0 0 200 120" role="img" aria-label="A village of many gingerbread houses with white icing"><defs><linearGradient id="nit06" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b3a73"/><stop offset="1" stop-color="#5b6db0"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#nit06)"/>
+<g fill="#fff"><circle cx="16" cy="12" r="1.4"/><circle cx="52" cy="22" r="1.2"/><circle cx="96" cy="10" r="1.4"/><circle cx="134" cy="20" r="1.2"/><circle cx="182" cy="10" r="1.4"/><circle cx="74" cy="30" r="1"/><circle cx="160" cy="32" r="1"/></g>
+<circle cx="170" cy="22" r="9" fill="#fff4c9"/>
+<path d="M0 66 Q100 58 200 66 V120 H0Z" fill="#eef3fb"/>
+<g transform="translate(28 60) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(70 56) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(112 60) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g><g transform="translate(154 56) scale(0.8)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(190 60) scale(0.7)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(12 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g><g transform="translate(56 102) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#f4a23c"/></g><g transform="translate(100 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#e85d75"/></g><g transform="translate(144 102) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#2f9a57"/></g><g transform="translate(188 98) scale(1)"><rect x="-14" y="-12" width="28" height="22" fill="#c47a3f"/>
+<path d="M-18 -10 L0 -28 L18 -10Z" fill="#a8602c"/><path d="M-18 -10 L0 -28 L18 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<g fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M-18 -10 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0 q2 3 4 0"/></g>
+<rect x="-4" y="-2" width="8" height="12" rx="4" fill="#7a4520"/><rect x="-11" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/><rect x="5" y="-5" width="6" height="6" fill="#ffe7a8" stroke="#fff" stroke-width="1"/>
+<circle cx="-9" cy="6" r="1.6" fill="#e85d75"/><circle cx="9" cy="6" r="1.6" fill="#2f9a57"/><circle cx="0" cy="-17" r="2" fill="#5b47b0"/></g>
+<g fill="#fff"><circle cx="34" cy="114" r="1.6"/><circle cx="80" cy="116" r="1.6"/><circle cx="124" cy="114" r="1.6"/><circle cx="166" cy="116" r="1.6"/></g>
+</svg></button><button type="button" class="mR" data-n="2" aria-label="圖 2"><span class="num">2</span><svg viewBox="0 0 200 120" role="img" aria-label="Runners in the rain in a city with a tall tower"><rect width="200" height="120" fill="#c3cfdd"/>
+<g fill="#e9eef4"><ellipse cx="40" cy="16" rx="26" ry="9"/><ellipse cx="62" cy="12" rx="18" ry="8"/><ellipse cx="150" cy="18" rx="30" ry="10"/><ellipse cx="176" cy="12" rx="16" ry="8"/></g>
+<g fill="#9fb0c4"><rect x="8" y="50" width="22" height="34"/><rect x="34" y="40" width="18" height="44"/><rect x="132" y="46" width="20" height="38"/><rect x="156" y="56" width="26" height="28"/><rect x="184" y="44" width="16" height="40"/></g>
+<g fill="#8798ae"><path d="M98 84 V44 H102 V84Z"/><path d="M92 50 H108 L106 56 H94Z M92 58 H108 L106 64 H94Z M92 66 H108 L106 72 H94Z M92 74 H108 L106 80 H94Z M92 42 H108 L106 48 H94Z"/><rect x="99" y="26" width="2" height="16"/></g>
+<rect y="84" width="200" height="36" fill="#7d8796"/><g stroke="#e9eef4" stroke-width="2" stroke-dasharray="10 8"><line x1="0" y1="104" x2="200" y2="104"/></g>
+<g fill="#a6b3c3" opacity=".7"><ellipse cx="60" cy="112" rx="16" ry="2.4"/><ellipse cx="150" cy="114" rx="18" ry="2.4"/></g>
+<g transform="translate(50 100) scale(0.9)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#e85d75"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#e85d75"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#e85d75" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#e85d75" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(94 106) scale(1)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#2f9a57"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#2f9a57"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#2f9a57" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#2f9a57" stroke-width="4" stroke-linecap="round"/></g><g transform="translate(140 100) scale(0.9)"><circle cx="0" cy="-34" r="6" fill="#f2c9a0"/><path d="M-6 -36 Q0 -45 6 -36Z" fill="#f4a23c"/>
+<rect x="-6" y="-28" width="13" height="17" rx="4" fill="#f4a23c"/><rect x="-3" y="-24" width="7" height="5" rx="1" fill="#fff"/>
+<path d="M-4 -11 L-11 2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round"/><path d="M4 -11 L10 0 L16 -2" stroke="#2f4e6b" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M-6 -24 L-13 -16" stroke="#f4a23c" stroke-width="4" stroke-linecap="round"/><path d="M7 -24 L13 -30" stroke="#f4a23c" stroke-width="4" stroke-linecap="round"/></g>
+<g stroke="#5b8fc7" stroke-width="1.4" stroke-linecap="round"><line x1="20" y1="26" x2="17" y2="33"/><line x1="70" y1="30" x2="67" y2="37"/><line x1="120" y1="24" x2="117" y2="31"/><line x1="170" y1="32" x2="167" y2="39"/><line x1="40" y1="58" x2="37" y2="65"/><line x1="116" y1="60" x2="113" y2="67"/><line x1="166" y1="64" x2="163" y2="71"/><line x1="76" y1="62" x2="73" y2="69"/><line x1="190" y1="20" x2="187" y2="27"/><line x1="6" y1="40" x2="3" y2="47"/></g>
+</svg></button><button type="button" class="mR" data-n="3" aria-label="圖 3"><span class="num">3</span><svg viewBox="0 0 200 120" role="img" aria-label="A mother okapi and her baby in a green forest"><defs><linearGradient id="for06" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfeccf"/><stop offset="1" stop-color="#eaf7e4"/></linearGradient></defs>
+<rect width="200" height="120" fill="url(#for06)"/>
+<g fill="#7cc46a"><circle cx="14" cy="30" r="22"/><circle cx="44" cy="18" r="20"/><circle cx="170" cy="22" r="24"/><circle cx="198" cy="40" r="18"/></g>
+<g fill="#5aa64e"><circle cx="30" cy="40" r="16"/><circle cx="184" cy="46" r="14"/></g>
+<rect x="24" y="44" width="6" height="40" fill="#8a6440"/><rect x="176" y="52" width="6" height="34" fill="#8a6440"/>
+<path d="M0 92 Q50 84 100 90 T200 88 V120 H0Z" fill="#8cc96f"/>
+<g fill="#5aa64e"><path d="M60 92 l3 -8 l3 8z"/><path d="M150 94 l3 -7 l3 7z"/><path d="M14 100 l3 -7 l3 7z"/></g>
+<g transform="translate(82 62) scale(1)"><rect x="-22" y="-6" width="40" height="20" rx="10" fill="#7a3f2a"/>
+<g fill="#fff"><rect x="-20" y="10" width="6" height="22" rx="2"/><rect x="-10" y="10" width="6" height="22" rx="2"/><rect x="4" y="10" width="6" height="22" rx="2"/><rect x="12" y="10" width="6" height="22" rx="2"/></g>
+<g stroke="#3a2418" stroke-width="2"><path d="M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18"/></g>
+<rect x="-24" y="2" width="8" height="10" fill="#fff"/><path d="M-24 4 H-16 M-24 8 H-16" stroke="#3a2418" stroke-width="2"/>
+<path d="M10 -2 L20 -26 L28 -24 L20 2Z" fill="#7a3f2a"/>
+<ellipse cx="28" cy="-28" rx="10" ry="7" fill="#7a3f2a"/><ellipse cx="35" cy="-25" rx="5" ry="4" fill="#f1dcc4"/>
+<ellipse cx="20" cy="-37" rx="3" ry="7" fill="#7a3f2a" transform="rotate(-25 20 -37)"/><ellipse cx="27" cy="-38" rx="3" ry="7" fill="#7a3f2a" transform="rotate(15 27 -38)"/>
+<circle cx="29" cy="-30" r="1.6" fill="#222"/><circle cx="29.5" cy="-30.5" r=".5" fill="#fff"/></g><g transform="translate(136 80) scale(0.6)"><rect x="-22" y="-6" width="40" height="20" rx="10" fill="#7a3f2a"/>
+<g fill="#fff"><rect x="-20" y="10" width="6" height="22" rx="2"/><rect x="-10" y="10" width="6" height="22" rx="2"/><rect x="4" y="10" width="6" height="22" rx="2"/><rect x="12" y="10" width="6" height="22" rx="2"/></g>
+<g stroke="#3a2418" stroke-width="2"><path d="M-20 15 H-14 M-20 20 H-14 M-20 25 H-14 M-10 15 H-4 M-10 20 H-4 M-10 25 H-4 M4 15 H10 M4 20 H10 M4 25 H10 M12 15 H18 M12 20 H18 M12 25 H18"/></g>
+<rect x="-24" y="2" width="8" height="10" fill="#fff"/><path d="M-24 4 H-16 M-24 8 H-16" stroke="#3a2418" stroke-width="2"/>
+<path d="M10 -2 L20 -26 L28 -24 L20 2Z" fill="#7a3f2a"/>
+<ellipse cx="28" cy="-28" rx="10" ry="7" fill="#7a3f2a"/><ellipse cx="35" cy="-25" rx="5" ry="4" fill="#f1dcc4"/>
+<ellipse cx="20" cy="-37" rx="3" ry="7" fill="#7a3f2a" transform="rotate(-25 20 -37)"/><ellipse cx="27" cy="-38" rx="3" ry="7" fill="#7a3f2a" transform="rotate(15 27 -38)"/>
+<circle cx="29" cy="-30" r="1.6" fill="#222"/><circle cx="29.5" cy="-30.5" r=".5" fill="#fff"/></g>
+<g fill="#ff9fb2"><circle cx="160" cy="102" r="2.4"/><circle cx="40" cy="108" r="2.4"/><circle cx="118" cy="110" r="2"/></g>
+</svg></button><button type="button" class="mR" data-n="4" aria-label="圖 4"><span class="num">4</span><svg viewBox="0 0 200 120" role="img" aria-label="A tiny shrew under a magnifying glass in the mountains"><rect width="200" height="120" fill="#d8edf8"/>
+<circle cx="30" cy="22" r="10" fill="#ffd45c"/>
+<path d="M0 70 L40 30 L70 56 L110 18 L150 52 L178 34 L200 50 V120 H0Z" fill="#a9b9d6"/>
+<g fill="#fff"><path d="M110 18 L121 28 L114 30 L108 26 L101 27Z"/><path d="M40 30 L49 39 L42 40 L35 36Z"/><path d="M178 34 L186 41 L180 42 L173 39Z"/></g>
+<g fill="#3f8a5a"><path d="M12 84 l8 -22 l8 22z"/><path d="M26 86 l8 -26 l8 26z"/><path d="M168 84 l8 -22 l8 22z"/><path d="M182 88 l7 -20 l7 20z"/></g>
+<path d="M0 84 Q60 76 120 84 T200 82 V120 H0Z" fill="#9ccf7b"/>
+<g fill="#7fb862"><path d="M20 100 l2 -6 l2 6z"/><path d="M60 110 l2 -6 l2 6z"/><path d="M170 104 l2 -6 l2 6z"/></g>
+<g transform="translate(96 98)"><path d="M-14 2 Q-26 4 -34 -2" stroke="#6b5444" stroke-width="2" fill="none" stroke-linecap="round"/>
+<ellipse cx="0" cy="0" rx="15" ry="9" fill="#7d6655"/><ellipse cx="2" cy="3" rx="10" ry="5" fill="#b8a493"/>
+<path d="M11 -5 Q24 -3 28 2 Q20 5 11 5Z" fill="#7d6655"/><circle cx="28.5" cy="2" r="1.8" fill="#e98aa0"/>
+<circle cx="17" cy="-2" r="1.5" fill="#222"/><ellipse cx="9" cy="-8" rx="3" ry="2.4" fill="#9b8270"/>
+<g stroke="#5a4636" stroke-width="2" stroke-linecap="round"><line x1="-8" y1="7" x2="-9" y2="11"/><line x1="7" y1="7" x2="8" y2="11"/></g></g>
+<g transform="translate(104 92)"><circle cx="0" cy="0" r="24" fill="#fff" opacity=".25" stroke="#4a5a7a" stroke-width="4"/><line x1="17" y1="-17" x2="34" y2="-34" stroke="#c0763a" stroke-width="6" stroke-linecap="round"/></g>
+<g font-family="Fredoka,Nunito,sans-serif" font-weight="700"><rect x="146" y="96" width="42" height="15" rx="4" fill="#4a5a7a"/><text x="167" y="107" font-size="9" fill="#fff" text-anchor="middle">NEW!</text></g>
+</svg></button></div></div></section>
+
+<section class="act" id="act2"><h3><span class="n">2</span>Word Hunt</h3><p class="ins">先點單字的第一個字母，再點最後一個字母（橫的 → 或直的 ↓）。</p>
+<div class="ws"><div class="grid" id="grid"><button type="button" class="cell" data-r="0" data-c="0">O</button><button type="button" class="cell" data-r="0" data-c="1">O</button><button type="button" class="cell" data-r="0" data-c="2">U</button><button type="button" class="cell" data-r="0" data-c="3">A</button><button type="button" class="cell" data-r="0" data-c="4">T</button><button type="button" class="cell" data-r="0" data-c="5">O</button><button type="button" class="cell" data-r="0" data-c="6">W</button><button type="button" class="cell" data-r="0" data-c="7">N</button><button type="button" class="cell" data-r="1" data-c="0">V</button><button type="button" class="cell" data-r="1" data-c="1">T</button><button type="button" class="cell" data-r="1" data-c="2">P</button><button type="button" class="cell" data-r="1" data-c="3">S</button><button type="button" class="cell" data-r="1" data-c="4">H</button><button type="button" class="cell" data-r="1" data-c="5">N</button><button type="button" class="cell" data-r="1" data-c="6">O</button><button type="button" class="cell" data-r="1" data-c="7">F</button><button type="button" class="cell" data-r="2" data-c="0">W</button><button type="button" class="cell" data-r="2" data-c="1">O</button><button type="button" class="cell" data-r="2" data-c="2">K</button><button type="button" class="cell" data-r="2" data-c="3">A</button><button type="button" class="cell" data-r="2" data-c="4">P</button><button type="button" class="cell" data-r="2" data-c="5">I</button><button type="button" class="cell" data-r="2" data-c="6">S</button><button type="button" class="cell" data-r="2" data-c="7">T</button><button type="button" class="cell" data-r="3" data-c="0">J</button><button type="button" class="cell" data-r="3" data-c="1">U</button><button type="button" class="cell" data-r="3" data-c="2">U</button><button type="button" class="cell" data-r="3" data-c="3">H</button><button type="button" class="cell" data-r="3" data-c="4">U</button><button type="button" class="cell" data-r="3" data-c="5">W</button><button type="button" class="cell" data-r="3" data-c="6">H</button><button type="button" class="cell" data-r="3" data-c="7">V</button><button type="button" class="cell" data-r="4" data-c="0">R</button><button type="button" class="cell" data-r="4" data-c="1">A</button><button type="button" class="cell" data-r="4" data-c="2">C</button><button type="button" class="cell" data-r="4" data-c="3">E</button><button type="button" class="cell" data-r="4" data-c="4">G</button><button type="button" class="cell" data-r="4" data-c="5">P</button><button type="button" class="cell" data-r="4" data-c="6">R</button><button type="button" class="cell" data-r="4" data-c="7">Z</button><button type="button" class="cell" data-r="5" data-c="0">J</button><button type="button" class="cell" data-r="5" data-c="1">K</button><button type="button" class="cell" data-r="5" data-c="2">H</button><button type="button" class="cell" data-r="5" data-c="3">O</button><button type="button" class="cell" data-r="5" data-c="4">U</button><button type="button" class="cell" data-r="5" data-c="5">S</button><button type="button" class="cell" data-r="5" data-c="6">E</button><button type="button" class="cell" data-r="5" data-c="7">O</button><button type="button" class="cell" data-r="6" data-c="0">B</button><button type="button" class="cell" data-r="6" data-c="1">J</button><button type="button" class="cell" data-r="6" data-c="2">U</button><button type="button" class="cell" data-r="6" data-c="3">A</button><button type="button" class="cell" data-r="6" data-c="4">U</button><button type="button" class="cell" data-r="6" data-c="5">Y</button><button type="button" class="cell" data-r="6" data-c="6">W</button><button type="button" class="cell" data-r="6" data-c="7">O</button><button type="button" class="cell" data-r="7" data-c="0">D</button><button type="button" class="cell" data-r="7" data-c="1">M</button><button type="button" class="cell" data-r="7" data-c="2">T</button><button type="button" class="cell" data-r="7" data-c="3">I</button><button type="button" class="cell" data-r="7" data-c="4">N</button><button type="button" class="cell" data-r="7" data-c="5">Y</button><button type="button" class="cell" data-r="7" data-c="6">H</button><button type="button" class="cell" data-r="7" data-c="7">U</button></div><div class="wl" id="wl"><span class="wlw" data-w="OKAPI">okapi</span><span class="wlw" data-w="ZOO">zoo</span><span class="wlw" data-w="SHREW">shrew</span><span class="wlw" data-w="TINY">tiny</span><span class="wlw" data-w="RACE">race</span><span class="wlw" data-w="HOUSE">house</span><span class="wlw" data-w="TOWN">town</span></div></div></section>
+
+<section class="act" id="act3"><h3><span class="n">3</span>Yes or No?</h3><p class="ins">讀一讀，對的按 Yes，錯的按 No。</p><div class="yn"><div class="ynq" data-a="1"><span class="q">1. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="baby">baby</button> <button type="button" class="w" data-w="okapi">okapi</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="born">born</button> <button type="button" class="w" data-w="at">at</button> <button type="button" class="w" data-w="london">London</button> <button type="button" class="w" data-w="zoo">Zoo</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="0"><span class="q">2. <button type="button" class="w" data-w="the">The</button> <button type="button" class="w" data-w="new">new</button> <button type="button" class="w" data-w="shrew">shrew</button> <button type="button" class="w" data-w="is">is</button> <button type="button" class="w" data-w="very">very</button> <button type="button" class="w" data-w="big">big</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="0"><span class="q">3. <button type="button" class="w" data-w="it">It</button> <button type="button" class="w" data-w="was">was</button> <button type="button" class="w" data-w="hot">hot</button> <button type="button" class="w" data-w="and">and</button> <button type="button" class="w" data-w="sunny">sunny</button> <button type="button" class="w" data-w="at">at</button> <button type="button" class="w" data-w="the">the</button> <button type="button" class="w" data-w="race">race</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div><div class="ynq" data-a="1"><span class="q">4. <button type="button" class="w" data-w="kids">Kids</button> <button type="button" class="w" data-w="helped">helped</button> <button type="button" class="w" data-w="make">make</button> <button type="button" class="w" data-w="gingerbread">gingerbread</button> <button type="button" class="w" data-w="houses">houses</button>.</span><span class="ynb"><button type="button" data-v="1">Yes</button><button type="button" data-v="0">No</button></span><span class="ynf" aria-live="polite"></span></div></div></section>
+
+<section class="act" id="act4"><h3><span class="n">4</span>Choose and Write</h3><p class="ins">你最喜歡哪一則？先選一個，再自己把字打進去。</p>
+<div class="chs" id="chs"><button type="button" class="ch" data-v="okapi">Okapi</button><button type="button" class="ch" data-v="shrew">Tiny Shrew</button><button type="button" class="ch" data-v="race">Big Race</button><button type="button" class="ch" data-v="gingerbread">Gingerbread</button></div>
+<div class="ilike"><span><button type="button" class="w" data-w="i">I</button> <button type="button" class="w" data-w="like">like</button> <button type="button" class="w" data-w="the">the</button></span><input id="likeIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="寫下你喜歡的"><span>.</span></div>
+<div class="row"><button type="button" class="btn" id="likeChk">✔ 完成</button><button type="button" class="btn" id="likeSay">🔊 唸我的句子</button><button type="button" class="btn" id="likeMic">🎤 我自己說</button><span class="dlmsg" id="likeFb" aria-live="polite"></span></div><div class="fb" aria-live="polite"></div></section>
+
+<h2 class="sec">My Word Book <small>我查過的單字（存在這台裝置）</small></h2>
+<div class="book" id="book"></div>
+<p class="note" id="bookEmpty">還沒有單字。在文章裡點一個字，按「⭐ 加入單字本」就會出現在這裡。</p>
+<div class="row"><button type="button" class="btn" id="bookPlay">🔊 全部唸一次</button><button type="button" class="btn" id="bookClear">清空單字本</button></div>
+
+<h2 class="sec">For Parents <small>家長區</small></h2>
+<div class="parent">
+<b>建議這週這樣分（每次 10–15 分鐘）</b>
+<table><tr><td>週一</td><td>讀「歐卡皮寶寶」和「新的小小動物」：先按 ▶ 唸整篇聽一次，再一句一句跟讀。</td></tr><tr><td>週三</td><td>讀「台北的大比賽」和「薑餅小鎮」，把不會的字加進單字本。</td></tr><tr><td>週五</td><td>做練習 1 連連看、練習 2 找單字。</td></tr><tr><td>週日</td><td>做練習 3、4，用 🎤 說出「I like the ___.」，再印 PDF 第 3 頁寫單字。</td></tr></table>
+<details><summary>看解答</summary><p>1. A→3　B→4　C→2　D→1<br>2. okapi（橫的）、zoo（直的）、shrew（直的）、tiny（橫的）、race（橫的）、house（橫的）、town（橫的）<br>3. 1. Yes　2. No　3. No　4. Yes</p></details>
+<details><summary>關於跟讀評分</summary><p>🎤 跟讀會把孩子說的話轉成文字，再看唸對了哪些字：綠色是有聽到的字，紅色波浪線是沒聽到的字。這是「聽不聽得懂」的檢查，不是專業的發音評分；第一次使用時瀏覽器會詢問是否允許使用麥克風。跟讀可以用 Chrome、Edge，或 iPad / iPhone 的 Safari（要允許麥克風）。沒有 Google 語音服務的平板（例如大陸版平板），會自動改用網站內建的語音小幫手：在平板上直接聽，聲音不會傳到網路上；第一次使用要下載約 70 MB，之後就不用再下載。每次跟讀後都可以按「▶ 聽我唸的」聽自己的聲音，和正確的唸法比一比。</p><p class="asrpick">語音小幫手：<button type="button" class="ic" data-model="tiny">標準</button> <button type="button" class="ic" data-model="base">加強</button><br>「加強」聽得比較準，但每句要多等 1～2 秒，第一次要多下載約 80 MB。只有在用語音小幫手時才有差別。</p></details>
+<p style="margin-top:12px">進度、星星和單字本會存在這台裝置的瀏覽器裡。<button type="button" class="btn" id="resetAll">重新開始這一期</button></p>
+</div>
+
+<footer>Kid Globe News Issue 06 · 家庭自學使用 · 新聞來源：<a href="https://www.sanfordherald.com/news/national/zoo-welcomes-rare-okapi-calf-just-in-time-for-christmas/article_509007ac-4b28-535b-8258-ecb953e78494.html" target="_blank" rel="noopener">Talker News (The Sanford Herald)（歐卡皮寶寶出生了！）</a>、<a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades" target="_blank" rel="noopener">CU Boulder Today（發現新的小小動物！）</a>、<a href="https://focustaiwan.tw/sports/202612200002" target="_blank" rel="noopener">Focus Taiwan 中央社（台北的大比賽！）</a>、<a href="https://www.timeout.com/australia/news/this-tiny-australian-town-just-broke-the-guinness-world-record-for-the-largest-gingerbread-village-121726" target="_blank" rel="noopener">Time Out Australia（薑餅小鎮！）</a></footer>
+</div>
+
+<div class="pop" id="pop" hidden role="dialog" aria-label="單字">
+  <button type="button" class="x" id="popX" aria-label="關閉">×</button>
+  <div class="pw" id="pw"></div><div class="pk" id="pk"></div>
+  <div class="pz"><span class="pp" id="pp"></span><span id="pz"></span></div>
+  <div class="pn" id="pn"></div>
+  <div class="pn" id="pph" hidden></div>
+  <div class="pb"><button type="button" class="btn solid" id="pSay">🔊 聽</button><button type="button" class="btn" id="pSlow">🐢 慢慢聽</button><button type="button" class="btn" id="pSave">⭐ 加入單字本</button></div>
+  <div class="pctx" id="pctxBox"><span class="lbl">在文章裡</span><span id="pctx"></span> <button type="button" class="ic" id="pCtxSay">▶ 聽這句</button></div>
+</div>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+const DATA = {"issue": "06", "dict": {"20": ["ˋtwɛntɪ", "數字", "二十", "December 20 唸 December twentieth"], "28": ["ˋtwɛntɪˋet", "數字", "二十八", "唸 twenty-eight"], "3": ["θri", "數字", "三", "唸 three"], "80": ["ˋetɪ", "數字", "八十", "唸 eighty"], "a": ["ə", "冠詞", "一個", "在句子裡輕輕唸 [ə]；單獨唸或強調時才唸 [e]"], "about": ["əˋbaʊt", "副詞", "大約", ""], "and": ["ænd", "連接詞", "和", ""], "animal": ["ˋænəml̩", "名詞", "動物", ""], "are": ["ɑr", "動詞", "是", "they / you 用 are"], "at": ["æt", "介系詞", "在；朝著", "at the best time = 在最好的時候；jumped at = 朝…跳過去"], "australia": ["ɔˋstreljə", "名詞", "澳洲", "南半球的國家，有袋鼠和無尾熊"], "baby": ["ˋbebɪ", "名詞", "寶寶", ""], "big": ["bɪg", "形容詞", "大的", ""], "biggest": ["ˋbɪgɪst", "形容詞", "最大的", "big → bigger → biggest"], "born": ["bɔrn", "動詞", "出生", "was born = 出生了"], "but": ["bʌt", "連接詞", "但是、可是", ""], "cold": ["kold", "形容詞", "冷的", ""], "colorado": ["ˌkɑləˋrædo", "名詞", "科羅拉多州", "美國中西部的一個州，有很多高山"], "december": ["dɪˋsɛmbɚ", "名詞", "十二月", ""], "family": ["ˋfæməlɪ", "名詞", "家族、家人", "giraffe family = 長頸鹿家族"], "fastest": ["ˋfæstɪst", "形容詞", "最快的", "fast 快 → faster 比較快 → fastest 最快"], "first": ["fɝst", "形容詞", "第一個的", ""], "found": ["faʊnd", "動詞", "發現了", "find 的過去式"], "from": ["frʌm", "介系詞", "從", ""], "gingerbread": ["ˋdʒɪndʒɚˌbrɛd", "名詞", "薑餅", "ginger 薑 + bread 麵包；聖誕節常做薑餅屋"], "giraffe": ["dʒəˋræf", "名詞", "長頸鹿", ""], "going": ["ˋgoɪŋ", "動詞", "前進", "go + ing"], "has": ["hæz", "動詞", "有", "have 的第三人稱單數"], "have": ["hæv", "動詞", "有", ""], "helped": ["hɛlpt", "動詞", "幫忙了", "help 的過去式"], "his": ["hɪz", "代名詞", "他的、牠的（男生）", ""], "hot": ["hɑt", "形容詞", "熱的", ""], "house": ["haʊs", "名詞", "房子", ""], "houses": ["ˋhaʊzɪz", "名詞", "房子", "house 的複數"], "i": ["aɪ", "代名詞", "我", ""], "in": ["ɪn", "介系詞", "在…裡面；在（某段時間）", "in 80 years = 在 80 年裡"], "inches": ["ˋɪntʃɪz", "名詞", "英寸", "inch 的複數；1 英寸大約 2.5 公分"], "is": ["ɪz", "動詞", "是", ""], "it": ["ɪt", "代名詞", "它", ""], "kept": ["kɛpt", "動詞", "一直、保持", "keep 的過去式；kept going = 繼續下去"], "kids": ["kɪdz", "名詞", "小孩們", "kid 的複數"], "kind": ["kaɪnd", "名詞", "種類", "a new kind of = 一種新的"], "land": ["lænd", "名詞", "陸地", "land mammal = 住在陸地上的哺乳動物"], "legs": ["lɛgz", "名詞", "腿、腳", "leg 的複數"], "like": ["laɪk", "動詞", "喜歡", ""], "london": ["ˋlʌndən", "名詞", "倫敦", "英國的首都"], "long": ["lɔŋ", "形容詞", "長的", ""], "made": ["med", "動詞", "做了", "make 的過去式"], "make": ["mek", "動詞", "做", ""], "mammal": ["ˋmæml̩", "名詞", "哺乳動物", "喝媽媽的奶長大的動物，像狗、貓和人"], "marathon": ["ˋmærəˌθɑn", "名詞", "馬拉松", "要跑大約 42 公里的長跑比賽"], "more": ["mor", "形容詞", "更多的", ""], "mouse": ["maʊs", "名詞", "老鼠", "複數是 mice"], "name": ["nem", "名詞", "名字", ""], "new": ["nju", "形容詞", "新的", ""], "of": ["əv", "介系詞", "…的", ""], "okapi": ["oˋkɑpɪ", "名詞", "歐卡皮（㹢狓）", "住在非洲森林裡的動物，又叫「森林長頸鹿」"], "okapis": ["oˋkɑpɪz", "名詞", "歐卡皮", "okapi 的複數"], "on": ["ɑn", "介系詞", "在…上面", ""], "one": ["wʌn", "數字", "一", ""], "over": ["ˋovɚ", "介系詞", "超過", "over 80 years = 超過 80 年"], "people": ["ˋpipl", "名詞", "人們", ""], "race": ["res", "名詞", "賽跑、比賽", ""], "rain": ["ren", "名詞", "雨", "in the rain = 在雨中"], "rainy": ["ˋrenɪ", "形容詞", "下雨的", "rain 雨 + y"], "ran": ["ræn", "動詞", "跑了", "run 的過去式"], "record": ["ˋrɛkɚd", "名詞", "紀錄", "new record = 新紀錄"], "schools": ["skulz", "名詞", "學校", "school 的複數"], "scientists": ["ˋsaɪəntɪsts", "名詞", "科學家們", "scientist 的複數"], "set": ["sɛt", "動詞", "創下", "set a record = 創紀錄；過去式也是 set"], "shrew": ["ʃru", "名詞", "鼩鼱（ㄑㄩˊ ㄐㄧㄥ）", "長得像老鼠的小動物，鼻子尖尖的，愛吃小蟲"], "six": ["sɪks", "數字", "六", ""], "stripes": ["straɪps", "名詞", "條紋", "stripe 的複數"], "sunday": ["ˋsʌnde", "名詞", "星期日", ""], "sunny": ["ˋsʌnɪ", "形容詞", "晴朗的", "sun 太陽 + ny"], "tai": ["taɪ", "名詞", "Tai（泰）", "歐卡皮寶寶的名字，唸起來像 tie"], "taipei": ["ˌtaɪˋpe", "名詞", "台北", ""], "than": ["ðæn", "連接詞", "比", "more than = 超過、比…多"], "the": ["ðə", "冠詞", "這個、那個", "在子音前唸 [ðə]；在母音前唸 [ðɪ]"], "their": ["ðɛr", "代名詞", "他們的、牠們的", ""], "they": ["ðe", "代名詞", "他們、牠們", ""], "thousand": ["ˋθaʊzn̩d", "數字", "千", "28 thousand = 兩萬八千"], "tiny": ["ˋtaɪnɪ", "形容詞", "很小的", ""], "too": ["tu", "副詞", "也", ""], "town": ["taʊn", "名詞", "小鎮", ""], "usa": ["ˌjuɛsˋe", "名詞", "美國", "U.S.A. 三個字母分開唸"], "very": ["ˋvɛrɪ", "副詞", "非常", ""], "village": ["ˋvɪlɪdʒ", "名詞", "村莊", ""], "was": ["wɑz", "動詞", "是（過去）", "is 的過去式"], "woman": ["ˋwʊmən", "名詞", "女人、女生", ""], "world": ["wɝld", "名詞", "世界", "in the world = 全世界"], "years": ["jɪrz", "名詞", "年", "year 的複數；6 years old = 6 歲"], "zebras": ["ˋzibrəz", "名詞", "斑馬", "zebra 的複數"], "zoo": ["zu", "名詞", "動物園", ""]}, "stories": {"okapi": ["A baby okapi was born at London Zoo.", "His name is Tai.", "Okapis have stripes on their legs, like zebras.", "But they are in the giraffe family!"], "shrew": ["Scientists found a new kind of shrew in Colorado.", "A shrew is a tiny animal like a mouse.", "It is about 3 inches long.", "It is the first new land mammal in the USA in over 80 years!"], "race": ["The Taipei Marathon was on Sunday, December 20.", "About 28 thousand people ran in the race.", "It was cold and rainy, but they kept going!", "The fastest woman set a new record."], "ginger": ["People in a town in Australia made gingerbread houses.", "They made more than one thousand houses!", "Kids from six schools helped too.", "It is the biggest gingerbread village in the world!"]}, "titles": {"okapi": "A Baby Okapi Is Born!", "shrew": "A New Tiny Animal!", "race": "A Big Race in Taipei!", "ginger": "A Gingerbread Town!"}, "matchAns": {"0": 3, "1": 4, "2": 2, "3": 1}, "grid": [["O", "O", "U", "A", "T", "O", "W", "N"], ["V", "T", "P", "S", "H", "N", "O", "F"], ["W", "O", "K", "A", "P", "I", "S", "T"], ["J", "U", "U", "H", "U", "W", "H", "V"], ["R", "A", "C", "E", "G", "P", "R", "Z"], ["J", "K", "H", "O", "U", "S", "E", "O"], ["B", "J", "U", "A", "U", "Y", "W", "O"], ["D", "M", "T", "I", "N", "Y", "H", "U"]], "wsWords": ["OKAPI", "ZOO", "SHREW", "TINY", "RACE", "HOUSE", "TOWN"], "say": {"3": "three", "20": "twenty", "28": "twenty-eight", "80": "eighty", "usa": "U S A", "tai": "tie"}, "speak": [["December 20", "December twentieth"], ["28 thousand", "twenty-eight thousand"], ["3 inches", "three inches"], ["80 years", "eighty years"], ["USA", "U S A"], ["Tai", "Tie"]], "choiceWords": ["okapi", "shrew", "race", "gingerbread"]};
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+const KEY = "kgn-" + DATA.issue;
+let st = { stars: {}, book: [], zh: true, slow: false, match: {}, found: [], yn: {}, like: "" };
+try { const v = JSON.parse(localStorage.getItem(KEY) || "null"); if (v) st = Object.assign(st, v); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} }
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.hidden = false; clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 2200); }
+function award(key, n = 1) { if ((st.stars[key] || 0) >= n) return false; st.stars[key] = n; save(); renderStars(); return true; }
+function renderStars() { const n = Object.values(st.stars).reduce((a, b) => a + b, 0); $("#stars").textContent = "⭐ " + n; }
+
+/* ---------- speech ---------- */
+let ttsOff = false;
+const synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+function rate() { return st.slow ? 0.72 : 1; }
+function setStop(on) { $("#stopBtn").hidden = !on; }
+function clearNow() { $$(".sent.now").forEach(e => e.classList.remove("now")); $$(".readall[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = "▶ 唸整篇"; }); }
+function hideSound(msg) { ttsOff = true; $$(".play1,.rep,.readall,#pSay,#pSlow,#pCtxSay,#likeSay,#bookPlay").forEach(b => b.hidden = true); $$(".vc").forEach(b => b.title = ""); const n = $("#sndNote"); n.textContent = msg; n.hidden = false; }
+function enVoice() { const vs = synth.getVoices(); return vs.find(v => /en-US/i.test(v.lang) && /Google|Natural|Microsoft/i.test(v.name)) || vs.find(v => /^en/i.test(v.lang)); }
+/* small words a voice misreads when said alone: say them with the next word of their sentence */
+const SMALL = new Set(["a","an","the","to","for","by","in","on","with","that","was","are","can","them","is","it","and","so","there","this","you","of","at","from","or","as","be","will","may","not","too","up"]);
+const FALLBACK = { a: "a cat", an: "an apple", the: "the sun", to: "go to school", for: "for you", by: "by the sea", in: "in the box", on: "on the bed", with: "with me", that: "that is good", was: "it was", are: "we are", can: "I can", them: "see them", is: "it is", it: "it is", and: "you and me", so: "so big", there: "over there", this: "this is", you: "thank you", of: "a lot of", at: "at home", from: "from here", or: "yes or no", as: "as big as", be: "will be", will: "I will", may: "you may", not: "is not", too: "me too", up: "look up" };
+function phraseFor(w, ctx) {
+  if (!SMALL.has(w)) return "";
+  if (ctx) { const t = ctx.match(/[A-Za-z0-9][A-Za-z0-9'\-]*/g) || []; const i = t.findIndex(x => x.toLowerCase() === w);
+    if (i >= 0 && i < t.length - 1) return t[i] + " " + t[i + 1]; if (i > 0) return t[i - 1] + " " + t[i]; }
+  return FALLBACK[w] || "";
+}
+function spoken(t) { (DATA.speak || []).forEach(([a, b]) => { t = t.split(a).join(b); }); return t; }
+function say(lines) { // lines: [{text,id}]
+  if (ttsOff) return;
+  lines = lines.map(l => ({ text: spoken(l.text), id: l.id }));
+  if (synth) {
+    synth.cancel(); const v = enVoice();
+    lines.forEach((l, i) => { const u = new SpeechSynthesisUtterance(l.text); u.lang = "en-US"; if (v) u.voice = v; u.rate = st.slow ? 0.7 : 0.95;
+      u.onstart = () => { markLine(l.id); setStop(true); };
+      u.onend = () => { if (i === lines.length - 1) { clearNow(); setStop(false); } };
+      synth.speak(u); });
+  }
+}
+function markLine(id) { $$(".sent.now").forEach(e => e.classList.remove("now")); if (!id) return; const el = document.getElementById("s-" + id.replace(/-r\d$/, "")); if (el) el.classList.add("now"); }
+function stopAll() { if (synth) synth.cancel(); clearNow(); setStop(false); }
+$("#stopBtn").addEventListener("click", stopAll);
+
+/* ---------- toolbar ---------- */
+function applySettings() {
+  document.body.classList.toggle("nozh", !st.zh);
+  $("#zhOn").setAttribute("aria-pressed", st.zh); $("#zhOff").setAttribute("aria-pressed", !st.zh);
+  $("#spdN").setAttribute("aria-pressed", !st.slow); $("#spdS").setAttribute("aria-pressed", st.slow);
+}
+$("#zhOn").onclick = () => { st.zh = true; save(); applySettings(); };
+$("#zhOff").onclick = () => { st.zh = false; save(); applySettings(); };
+$("#spdN").onclick = () => { st.slow = false; save(); applySettings(); };
+$("#spdS").onclick = () => { st.slow = true; save(); applySettings(); };
+
+/* ---------- reading ---------- */
+$$(".readall").forEach(b => b.addEventListener("click", () => {
+  if (b.hasAttribute("data-on")) { stopAll(); return; }
+  stopAll(); const id = b.dataset.story;
+  b.setAttribute("data-on", ""); b.textContent = "⏹ 停";
+  say(DATA.stories[id].map((t, i) => ({ text: t, id: id + "-" + i })));
+}));
+$$(".play1").forEach(b => b.addEventListener("click", () => say([{ text: b.dataset.say, id: b.dataset.id }])));
+$$(".rep").forEach(b => b.addEventListener("click", () => say([0, 1, 2].map(k => ({ text: b.dataset.say, id: b.dataset.id + "-r" + k })))));
+
+/* ---------- word popover ---------- */
+const pop = $("#pop"); let popWord = "", popCtx = "", popPhrase = "", lastSel = null;
+function ctxOf(el) { const s = el.closest(".sent"); if (s) return DATA.stories[s.dataset.story][+s.dataset.i]; const h = el.closest("h3"); if (h && h.closest(".story")) return DATA.titles[h.closest(".story").id]; const q = el.closest(".ynq .q"); if (q) return q.textContent.replace(/^\d+\.\s*/, ""); return ""; }
+function openPop(el) {
+  const w = el.dataset.w; const d = DATA.dict[w] || ["", "", "（還沒有中文解釋）", ""];
+  popWord = w; popCtx = el.classList.contains("vc") ? "" : ctxOf(el);
+  if (lastSel) lastSel.classList.remove("sel"); lastSel = el; el.classList.add("sel");
+  $("#pw").textContent = el.classList.contains("vc") ? w : el.textContent;
+  $("#pk").textContent = d[0] ? "KK [" + d[0] + "]" : "";
+  $("#pp").textContent = d[1]; $("#pp").hidden = !d[1]; $("#pz").textContent = d[2]; $("#pn").textContent = d[3];
+  popPhrase = phraseFor(w, popCtx);
+  const phEl = $("#pph"); phEl.hidden = !popPhrase; phEl.textContent = popPhrase ? "🔊 這種小字要跟旁邊的字一起唸才準，所以會唸「" + popPhrase + "」。" : "";
+  $("#pctx").textContent = popCtx; $("#pctxBox").hidden = !popCtx;
+  $("#pSave").textContent = st.book.includes(w) ? "✓ 已在單字本" : "⭐ 加入單字本";
+  pop.hidden = false;
+  const r = el.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
+  let left = Math.min(Math.max(16, r.left), window.innerWidth - pw - 16);
+  let top = r.bottom + 8; if (top + ph > window.innerHeight - 12) top = Math.max(12, r.top - ph - 8);
+  pop.style.left = left + "px"; pop.style.top = top + "px";
+  say([{ text: popPhrase || sayText(w, el.textContent), id: "" }]);
+}
+function sayText(w, shown) { return (DATA.say || {})[w] || FALLBACK_ALONE(w) || shown || w; }
+function FALLBACK_ALONE(w) { return SMALL.has(w) ? FALLBACK[w] : ""; }
+function closePop() { pop.hidden = true; if (lastSel) lastSel.classList.remove("sel"); }
+document.addEventListener("click", e => {
+  const w = e.target.closest(".w"); if (w) { e.stopPropagation(); openPop(w); return; }
+  if (!pop.hidden && !e.target.closest("#pop")) closePop();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape" && !pop.hidden) { e.preventDefault(); closePop(); } });
+$("#popX").onclick = closePop;
+$("#pSay").onclick = () => say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]);
+$("#pSlow").onclick = () => { const s = st.slow; st.slow = true; say([{ text: popPhrase || sayText(popWord, $("#pw").textContent), id: "" }]); st.slow = s; };
+$("#pCtxSay").onclick = () => say([{ text: popCtx, id: "" }]);
+$("#pSave").onclick = () => { if (!st.book.includes(popWord)) { st.book.push(popWord); save(); renderBook(); toast("已加入單字本 ⭐"); } $("#pSave").textContent = "✓ 已在單字本"; };
+
+/* ---------- word book ---------- */
+function renderBook() {
+  const b = $("#book"); b.textContent = "";
+  st.book.forEach(w => { const d = DATA.dict[w] || ["", "", "", ""]; const el = document.createElement("span"); el.className = "bk";
+    const bw = document.createElement("b"); bw.textContent = w; const z = document.createElement("span"); z.textContent = d[2];
+    const p = document.createElement("button"); p.type = "button"; p.textContent = "🔊"; p.setAttribute("aria-label", "聽 " + w); p.onclick = () => say([{ text: sayText(w), id: "" }]);
+    const x = document.createElement("button"); x.type = "button"; x.textContent = "×"; x.setAttribute("aria-label", "移除 " + w); x.onclick = () => { st.book = st.book.filter(k => k !== w); save(); renderBook(); };
+    el.append(bw, z, p, x); b.append(el); });
+  $("#bookEmpty").hidden = st.book.length > 0;
+}
+$("#bookPlay").onclick = () => { if (st.book.length) say(st.book.map(w => ({ text: sayText(w), id: "" }))); };
+$("#bookClear").onclick = () => { st.book = []; save(); renderBook(); };
+
+/* ---------- follow-read (dictation) ----------
+   Two ways to listen:
+   1. "native": the browser's speech recognition (works on devices with Google's speech service, iPad / iPhone).
+   2. "local":  record here, then recognise on this device with the site's own Whisper model (../../asr/).
+      Used when the browser has no recognition, or its speech service never starts (tablets without Google).
+   If the local model cannot be used, the child can still compare: play the sentence, then their own recording. */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null, micErr = "", active = null, heard = "", partial = "", finTimer = null;
+const AC = window.AudioContext || window.webkitAudioContext;
+const CAN_LOCAL = !!(window.Worker && window.WebAssembly && AC && window.OfflineAudioContext && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+let asrModel = "tiny"; try { if (localStorage.getItem("kgn-asr-model") === "base") asrModel = "base"; } catch (e) {}
+const ASR_MB = { tiny: "約 70 MB", base: "約 105 MB" }, ASR_NAME = { tiny: "標準", base: "加強" };
+function asrUrl() { return "../../asr/worker.js?v=3" + (asrModel === "base" ? "&m=base" : ""); }
+let micGen = 0, watchdog = null, loc = null;
+let mode = ""; try { mode = localStorage.getItem("kgn-asr") || ""; } catch (e) {}
+if (!SR) mode = "local";
+function setMode(m) { mode = m; try { localStorage.setItem("kgn-asr", m); } catch (e) {} }
+const NUM = { one: "1", seventeen: "17", hundred: "100" };
+function norm(s) { return s.toLowerCase().replace(/[’']/g, "").split(/[^a-z0-9-]+/).filter(Boolean).flatMap(t => t.split("-")); }
+function scoreLine(target, got) {
+  const g = norm(got); const bag = {}; g.forEach(t => { bag[t] = (bag[t] || 0) + 1; if (NUM[t]) bag[NUM[t]] = (bag[NUM[t]] || 0) + 1; }); // "one" also counts as "1"
+  for (let k = 0; k < g.length - 1; k++) { const j = g[k] + g[k + 1]; bag[j] = (bag[j] || 0) + 1; } // "pup fish" counts as "pupfish"
+  if (bag["nineteen"] || bag["seventy"]) bag["1977"] = 1;
+  const html = []; let ok = 0, n = 0; const re = /[A-Za-z0-9][A-Za-z0-9'\-]*/g; let m, i = 0;
+  const frag = document.createDocumentFragment();
+  while ((m = re.exec(target))) { frag.append(target.slice(i, m.index)); const parts = m[0].toLowerCase().replace(/[’']/g, "").split("-"); const hit = parts.every(p => bag[p] > 0); parts.forEach(p => { if (bag[p] > 0) bag[p]--; });
+    const sp = document.createElement("span"); sp.className = hit ? "ok" : "miss"; sp.textContent = m[0]; frag.append(sp); n++; if (hit) ok++; i = m.index + m[0].length; }
+  frag.append(target.slice(i)); return { frag, ok, n };
+}
+function showHeard(li) { const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + ((heard + " " + partial).trim() || "…"); fb.append(h); }
+function fbMsg(li, msg, level) {
+  const fb = $(".fb", li); fb.textContent = ""; const h = document.createElement("div"); h.className = "heard"; h.textContent = msg; fb.append(h);
+  if (level) { const bar = document.createElement("span"); bar.className = "lvl"; fb.append(bar); }
+}
+function micLabel(b) { return b.id === "likeMic" ? "🎤 我自己說" : "🎤 跟讀"; }
+function resetMicBtns() { $$(".mic[data-on],#likeMic[data-on]").forEach(b => { b.removeAttribute("data-on"); b.textContent = micLabel(b); }); }
+let mineAudio = null;
+function compareRow(target, url) { // ▶ the sentence, then ▶ my own voice
+  const row = document.createElement("div"); row.className = "cmp";
+  if (target) { const a = document.createElement("button"); a.type = "button"; a.className = "ic"; a.textContent = "▶ 聽正確的"; a.onclick = () => say([{ text: target, id: "" }]); if (ttsOff) a.hidden = true; row.append(a); }
+  const b = document.createElement("button"); b.type = "button"; b.className = "ic"; b.textContent = "▶ 聽我唸的";
+  b.onclick = () => { stopAll(); if (mineAudio) mineAudio.pause(); mineAudio = new Audio(url); mineAudio.play().catch(() => {}); }; row.append(b);
+  return row;
+}
+function finishMic(extra) {
+  if (!active) return; const { li, target, key } = active; active = null; clearTimeout(finTimer); clearTimeout(watchdog);
+  resetMicBtns();
+  const got = heard.trim(); const fb = $(".fb", li); fb.textContent = "";
+  const url = extra && extra.url;
+  if (extra && extra.compare) { // no recognition available: compare by ear
+    const h = document.createElement("div"); h.className = "heard"; h.textContent = extra.compare; fb.append(h);
+    if (url) fb.append(compareRow(target, url));
+    if (key !== "like") award("read-" + key, 1); return;
+  }
+  if (!got) { fb.textContent = micErr || "沒有聽到聲音，再試一次，靠近一點說喔。"; return; }
+  if (key === "like") { checkLike(got); if (url) fb.append(compareRow("", url)); return; }
+  const r = scoreLine(target, got); const pct = Math.round(100 * r.ok / r.n); const s = pct >= 90 ? 3 : pct >= 70 ? 2 : pct >= 40 ? 1 : 0;
+  const line = document.createElement("div"); line.append(r.frag);
+  const sc = document.createElement("div"); sc.className = "score"; sc.textContent = `唸對 ${r.ok} / ${r.n} 個字　${"⭐".repeat(s) || "加油！再試一次"}`;
+  const h = document.createElement("div"); h.className = "heard"; h.textContent = "我聽到：" + got + (extra && extra.tag ? "　（" + extra.tag + "小幫手）" : "");
+  fb.append(line, sc, h); if (url) fb.append(compareRow(target, url)); if (s) award("read-" + key, s);
+}
+function startMic(btn, li, target, key) {
+  if (active) { // second tap = "I'm done"
+    if (loc) stopLocal(); else if (rec && !active.local) { try { rec.stop(); } catch (e) {} }
+    return;
+  }
+  stopAll(); heard = ""; partial = ""; micErr = ""; active = { btn, li, target, key };
+  btn.setAttribute("data-on", ""); btn.textContent = "✋ 唸完了";
+  if (mode === "local" || !SR) { if (CAN_LOCAL) startLocal(); else { micErr = "這個瀏覽器不支援跟讀。"; finishMic(); } return; }
+  startNative();
+}
+
+/* 1. browser speech recognition, with a watchdog: some tablets accept start() but their speech service never answers */
+function startNative() {
+  const gen = ++micGen; const { li } = active; let alive = false;
+  rec = new SR(); rec.lang = "en-US"; rec.interimResults = true; rec.continuous = false; rec.maxAlternatives = 1;
+  rec.onaudiostart = () => { alive = true; };
+  rec.onresult = e => { if (gen !== micGen) return; alive = true; let fin = "", part = ""; for (let i = 0; i < e.results.length; i++) { const r = e.results[i]; if (r.isFinal) fin += r[0].transcript + " "; else part += r[0].transcript; } heard = fin; partial = part; showHeard(li); };
+  rec.onerror = e => {
+    if (gen !== micGen) return;
+    if (e.error === "not-allowed") micErr = "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。";
+    else if (["network", "service-not-allowed", "language-not-supported"].includes(e.error) && CAN_LOCAL) { toLocal(); return; }
+    else if (e.error === "no-speech") micErr = "";
+    else if (e.error !== "aborted") micErr = "現在沒辦法聽，等一下再試。";
+  };
+  rec.onend = () => { if (gen !== micGen) return; if (!heard.trim() && partial) heard = partial; finishMic(); };
+  try { rec.start(); } catch (err) { if (CAN_LOCAL) { toLocal(); return; } active = null; resetMicBtns(); return; }
+  showHeard(li);
+  clearTimeout(watchdog); watchdog = setTimeout(() => { if (gen === micGen && active && !alive && CAN_LOCAL) toLocal(); }, 3000);
+}
+function toLocal() { // the browser's speech service does not work here: use the site's own recogniser from now on
+  micGen++; clearTimeout(watchdog); const r = rec; rec = null; try { r && r.abort(); } catch (e) {}
+  setMode("local"); toast("改用網站內建的語音小幫手");
+  if (active) startLocal();
+}
+
+/* 2. record here, recognise with the site's own Whisper model */
+let asrW = null, asrReady = null, asrPct = 0, asrIds = 0; const asrWait = {};
+function asrLoad() {
+  if (asrReady) return asrReady;
+  asrReady = new Promise((res, rej) => {
+    try { asrW = new Worker(asrUrl(), { type: "module" }); } catch (e) { rej(e); return; }
+    asrW.onerror = e => rej(new Error("worker " + (e.message || "")));
+    asrW.onmessage = e => { const m = e.data || {};
+      if (m.type === "progress") asrPct = m.total ? Math.min(99, Math.round(100 * m.loaded / m.total)) : asrPct;
+      else if (m.type === "ready") { asrPct = 100; res(); }
+      else if (m.type === "error" && m.where === "load") rej(new Error(m.message));
+      else if ((m.type === "result" || m.type === "error") && asrWait[m.id]) { const w = asrWait[m.id]; delete asrWait[m.id]; m.type === "result" ? w.res(m.text) : w.rej(new Error(m.message)); } };
+    asrW.postMessage({ type: "load" });
+  });
+  asrReady.catch(() => { asrReady = null; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; }); // allow another try later
+  return asrReady;
+}
+function setAsrModel(m) {
+  if (m !== "base") m = "tiny"; try { localStorage.setItem("kgn-asr-model", m); } catch (e) {}
+  if (m !== asrModel) { asrModel = m; try { asrW && asrW.terminate(); } catch (e) {} asrW = null; asrReady = null; asrPct = 0;
+    Object.keys(asrWait).forEach(k => { asrWait[k].rej(new Error("model changed")); delete asrWait[k]; });
+    if (mode === "local" && CAN_LOCAL) asrLoad().catch(() => {}); }
+  renderAsrPick();
+}
+function renderAsrPick() { $$(".asrpick button").forEach(b => b.setAttribute("aria-pressed", b.dataset.model === asrModel)); }
+$$(".asrpick button").forEach(b => b.addEventListener("click", () => { setAsrModel(b.dataset.model); toast("語音小幫手：" + ASR_NAME[asrModel]); }));
+renderAsrPick();
+function asrRun(audio, ms) {
+  return new Promise((res, rej) => { const id = ++asrIds; asrWait[id] = { res, rej }; asrW.postMessage({ type: "run", id, audio }, [audio.buffer]);
+    setTimeout(() => { if (asrWait[id]) { delete asrWait[id]; rej(new Error("timeout")); } }, ms); });
+}
+function until(p, ms) { return Promise.race([p.then(() => true, () => false), new Promise(r => setTimeout(() => r(false), ms))]); }
+function cleanText(t) { return (t || "").replace(/\[[^\]]*\]|\([^)]*\)|\*[^*]*\*/g, " ").replace(/\s+/g, " ").trim(); }
+function joinPcm(chunks) { let len = 0; chunks.forEach(c => len += c.length); const out = new Float32Array(len); let o = 0; chunks.forEach(c => { out.set(c, o); o += c.length; }); return out; }
+function quick16k(pcm, rate) { // fast linear resample, only for the live preview
+  if (rate === 16000) return pcm.slice();
+  const n = Math.floor(pcm.length * 16000 / rate), out = new Float32Array(n), k = rate / 16000;
+  for (let i = 0; i < n; i++) { const x = i * k, j = Math.floor(x), f = x - j; out[i] = pcm[j] * (1 - f) + (pcm[j + 1] || 0) * f; }
+  return out;
+}
+function liveLine(li, L) { // "🎙️ 我聽到：…" while recording, keeps the level bar
+  const h = $(".fb .heard", li); if (!h) return;
+  const ready = asrPct >= 100;
+  h.textContent = L.live ? "🎙️ 我聽到：" + L.live + " …" : ready || !asrReady ? "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）" : "🎙️ 請說…（語音小幫手下載中 " + asrPct + "%，說完會一起聽）";
+}
+function livePreview(L, li) { // recognise what was said so far, one run at a time
+  if (L.busy || asrPct < 100 || !asrW || L.spoke < 0.3 || L.t - L.lastRun < 0.5) return;
+  L.busy = true; L.lastRun = L.t; const upto = L.t;
+  L.pending = asrRun(quick16k(joinPcm(L.chunks), L.ctx.sampleRate), 15000)
+    .then(t => { const c = cleanText(t); L.done = { text: c, upto }; if (loc === L) { L.live = c; liveLine(li, L); } return c; });
+  L.pendingUpto = upto;
+  L.pending.catch(() => {}).then(() => { L.busy = false; });
+}
+function startLocal() {
+  const gen = ++micGen; const { li } = active;
+  asrLoad().catch(() => {});
+  fbMsg(li, "🎙️ 請說…（說完會自動停，也可以按「✋ 唸完了」）", true);
+  navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }).then(stream => {
+    if (gen !== micGen || !active) { stream.getTracks().forEach(t => t.stop()); return; }
+    let ctx, src; // record at 16 kHz when the browser allows it (what the model wants)
+    try { ctx = new AC({ sampleRate: 16000 }); src = ctx.createMediaStreamSource(stream); }
+    catch (e) { try { ctx && ctx.close(); } catch (e2) {} ctx = new AC(); src = ctx.createMediaStreamSource(stream); }
+    const proc = ctx.createScriptProcessor(4096, 1, 1);
+    const L = { gen, stream, ctx, proc, chunks: [], spoke: 0, quiet: 0, t: 0, lastRun: 0, lastLine: 0, busy: false, live: "" }; loc = L;
+    proc.onaudioprocess = e => {
+      if (loc !== L) return;
+      const d = e.inputBuffer.getChannelData(0); L.chunks.push(new Float32Array(d));
+      let s = 0; for (let i = 0; i < d.length; i++) s += d[i] * d[i]; const rms = Math.sqrt(s / d.length); const dt = d.length / ctx.sampleRate; L.t += dt;
+      const bar = $(".fb .lvl", li); if (bar) bar.style.width = Math.min(100, Math.round(rms * 900)) + "%";
+      if (rms > 0.015) { L.spoke += dt; L.quiet = 0; } else if (L.spoke > 0.2) L.quiet += dt;
+      if (L.t - L.lastLine > 0.5) { L.lastLine = L.t; liveLine(li, L); }
+      livePreview(L, li);
+      if ((L.spoke > 0.2 && L.quiet > 1.4) || L.t > 15 || (L.spoke < 0.2 && L.t > 7)) stopLocal();
+    };
+    src.connect(proc); proc.connect(ctx.destination);
+    if (ctx.state === "suspended") ctx.resume().catch(() => {});
+  }).catch(err => {
+    if (gen !== micGen) return;
+    micErr = err && (err.name === "NotAllowedError" || err.name === "SecurityError") ? "麥克風沒有開放，請在瀏覽器設定裡允許這個網站使用麥克風。" : "打不開麥克風，等一下再試。";
+    finishMic();
+  });
+}
+async function stopLocal() {
+  const L = loc; if (!L) return; loc = null;
+  try { L.proc.disconnect(); } catch (e) {} L.stream.getTracks().forEach(t => t.stop()); const rate = L.ctx.sampleRate; L.ctx.close().catch(() => {});
+  if (!active || L.gen !== micGen) return; const { li } = active;
+  const pcm = joinPcm(L.chunks);
+  let a16; try { a16 = await resample(pcm, rate, 16000); } catch (e) { a16 = null; }
+  if (!a16) { micErr = "錄音失敗，再試一次。"; finishMic(); return; }
+  const url = URL.createObjectURL(wav(a16, 16000));
+  if (L.spoke < 0.2) { heard = ""; finishMic({ url }); return; }
+  const showWait = () => fbMsg(li, asrPct >= 100 ? (L.live ? "🤖 我聽到：" + L.live + " …（再確認一次）" : "🤖 正在聽你唸了什麼…") : "🤖 第一次使用要下載語音小幫手（" + ASR_MB[asrModel] + "），請等一下… " + asrPct + "%");
+  showWait(); const tick = setInterval(showWait, 500);
+  const ready = await until(asrLoad(), 60000);
+  if (!ready) { clearInterval(tick); finishMic({ url, compare: asrReady ? "語音小幫手還在下載（" + asrPct + "%），先自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？好了以後再按 🎤 就會打分數。" : "這台裝置沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); return; }
+  try {
+    // if a live run already heard everything up to the end of the speech, use it instead of waiting for another run
+    const end = L.t - L.quiet - 0.05; let text = null;
+    if (L.busy && L.pendingUpto >= end) text = await L.pending.catch(() => null);
+    else if (!L.busy && L.done && L.done.upto >= end) text = L.done.text;
+    if (text == null) text = cleanText(await asrRun(a16, 20000));
+    clearInterval(tick); heard = text; finishMic({ url, tag: ASR_NAME[asrModel] });
+  }
+  catch (e) { clearInterval(tick); if (L.live) { heard = L.live; finishMic({ url }); return; } finishMic({ url, compare: "這次沒辦法自動聽，自己聽聽看：先聽正確的，再聽你唸的，一樣嗎？" }); }
+}
+async function resample(pcm, from, to) {
+  if (from === to) return pcm;
+  const n = Math.max(1, Math.ceil(pcm.length * to / from)); const off = new OfflineAudioContext(1, n, to);
+  const b = off.createBuffer(1, pcm.length, from); b.copyToChannel(pcm, 0);
+  const s = off.createBufferSource(); s.buffer = b; s.connect(off.destination); s.start();
+  return (await off.startRendering()).getChannelData(0).slice();
+}
+function wav(f, rate) {
+  const buf = new ArrayBuffer(44 + f.length * 2); const v = new DataView(buf); const w = (o, s) => { for (let i = 0; i < s.length; i++) v.setUint8(o + i, s.charCodeAt(i)); };
+  w(0, "RIFF"); v.setUint32(4, 36 + f.length * 2, true); w(8, "WAVE"); w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, rate, true); v.setUint32(28, rate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); w(36, "data"); v.setUint32(40, f.length * 2, true);
+  for (let i = 0; i < f.length; i++) { const x = Math.max(-1, Math.min(1, f[i])); v.setInt16(44 + i * 2, x < 0 ? x * 0x8000 : x * 0x7fff, true); }
+  return new Blob([buf], { type: "audio/wav" });
+}
+if (mode === "local" && CAN_LOCAL) setTimeout(() => { try { asrLoad().catch(() => {}); } catch (e) {} }, 1500);
+$$(".mic").forEach(b => b.addEventListener("click", () => startMic(b, b.closest(".sent"), b.dataset.target, b.dataset.id)));
+
+/* ---------- activity 1: match ---------- */
+let pickL = null, pickR = null;
+function renderMatch() {
+  $$(".mL").forEach(b => { const i = b.dataset.i; const done = st.match[i]; b.classList.toggle("done", !!done); let p = $(".pair", b); if (done) { if (!p) { p = document.createElement("span"); p.className = "pair"; b.append(p); } p.textContent = "→ " + done; } else if (p) p.remove(); });
+  const used = Object.values(st.match).map(String); $$(".mR").forEach(b => b.classList.toggle("done", used.includes(b.dataset.n)));
+}
+function tryMatch() {
+  if (pickL == null || pickR == null) return;
+  const L = $(`.mL[data-i="${pickL}"]`), R = $(`.mR[data-n="${pickR}"]`);
+  if (DATA.matchAns[pickL] === +pickR) { st.match[pickL] = +pickR; save(); award("m" + pickL); renderMatch(); say([{ text: L.textContent.replace(/^[A-D]/, "").replace(/→.*/, "").trim(), id: "" }]); }
+  else { [L, R].forEach(e => { e.classList.remove("shake"); void e.offsetWidth; e.classList.add("shake"); }); }
+  L.classList.remove("pick"); R.classList.remove("pick"); pickL = pickR = null;
+}
+$$(".mL").forEach(b => b.addEventListener("click", () => { if (st.match[b.dataset.i]) return; $$(".mL").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickL = b.dataset.i; tryMatch(); }));
+$$(".mR").forEach(b => b.addEventListener("click", () => { if (b.classList.contains("done")) return; $$(".mR").forEach(x => x.classList.remove("pick")); b.classList.add("pick"); pickR = b.dataset.n; tryMatch(); }));
+
+/* ---------- activity 2: word hunt ---------- */
+let start = null;
+const G = DATA.grid;
+function cellsBetween(a, b) { if (a.r !== b.r && a.c !== b.c) return null; const dr = Math.sign(b.r - a.r), dc = Math.sign(b.c - a.c); const out = []; let r = a.r, c = a.c; while (true) { out.push({ r, c }); if (r === b.r && c === b.c) break; r += dr; c += dc; } return out; }
+function renderHunt() {
+  $$(".cell").forEach(x => x.classList.remove("found"));
+  st.found.forEach(f => f.cells.forEach(([r, c]) => $(`.cell[data-r="${r}"][data-c="${c}"]`).classList.add("found")));
+  $$(".wlw").forEach(w => w.classList.toggle("got", st.found.some(f => f.w === w.dataset.w)));
+}
+$$(".cell").forEach(b => b.addEventListener("click", () => {
+  const p = { r: +b.dataset.r, c: +b.dataset.c };
+  if (!start) { start = p; b.classList.add("start"); return; }
+  $(".cell.start") && $(".cell.start").classList.remove("start");
+  const cs = cellsBetween(start, p); start = null; if (!cs || cs.length < 2) return;
+  const s = cs.map(q => G[q.r][q.c]).join(""); const w = DATA.wsWords.find(x => x === s || x === [...s].reverse().join(""));
+  if (w && !st.found.some(f => f.w === w)) { st.found.push({ w, cells: cs.map(q => [q.r, q.c]) }); save(); award("ws-" + w); renderHunt(); say([{ text: w.toLowerCase(), id: "" }]); if (st.found.length === DATA.wsWords.length) toast("全部找到了！太棒了 ⭐"); }
+  else if (!w) toast("不是單字表裡的字，再找找看");
+}));
+
+/* ---------- activity 3: yes / no ---------- */
+$$(".ynq").forEach((q, i) => {
+  const bs = $$(".ynb button", q);
+  function paint() { const v = st.yn[i]; bs.forEach(b => { b.classList.remove("right", "wrong"); if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }
+  bs.forEach(b => b.addEventListener("click", () => { const v = +b.dataset.v; st.yn[i] = v; save(); paint();
+    const f = $(".ynf", q); if (v === +q.dataset.a) { f.textContent = "答對了！"; award("yn" + i); } else { f.textContent = "再讀一次文章找找看喔。"; } }));
+  paint(); if (st.yn[i] != null) $(".ynf", q).textContent = st.yn[i] === +q.dataset.a ? "答對了！" : "";
+});
+
+/* ---------- activity 4: choose & write ---------- */
+let choice = st.like || "";
+function renderChoice() { $$(".ch").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === choice)); }
+$$(".ch").forEach(b => b.addEventListener("click", () => { choice = b.dataset.v; st.like = choice; save(); renderChoice(); $("#likeIn").focus(); }));
+function checkLike(spoken) {
+  const fb = $("#likeFb"); const typed = ($("#likeIn").value || "").trim().toLowerCase();
+  if (spoken != null) { const g = norm(spoken); const hit = g.includes("like") && (g.includes(choice) || g.some(t => DATA.choiceWords.some(c => t === c || t + "s" === c || t === c + "s")));
+    fb.textContent = "我聽到：" + spoken + (hit ? "　說得很好！⭐" : "　再試一次：I like the …"); if (hit) award("like-say"); return; }
+  if (!choice) { fb.textContent = "先選一個你喜歡的。"; return; }
+  if (typed === choice) { fb.textContent = "寫對了！⭐"; award("like-write"); }
+  else if (!typed) fb.textContent = "把「" + choice + "」打進格子裡。";
+  else fb.textContent = "拼字再看一次：" + choice;
+}
+$("#likeChk").onclick = () => checkLike();
+$("#likeIn").addEventListener("keydown", e => { if (e.key === "Enter") checkLike(); });
+$("#likeSay").onclick = () => { const t = ($("#likeIn").value || choice || "").trim(); say([{ text: "I like the " + (t || "news") + ".", id: "" }]); };
+$("#likeMic").addEventListener("click", () => { const box = $("#act4"); startMic($("#likeMic"), box, "", "like"); });
+
+/* ---------- reset ---------- */
+$("#resetAll").onclick = () => { st.stars = {}; st.match = {}; st.found = []; st.yn = {}; st.like = ""; choice = ""; save(); renderAll(); $$(".fb,.ynf").forEach(f => f.textContent = ""); $("#likeIn").value = ""; $("#likeFb").textContent = ""; toast("這一期重新開始了"); };
+
+function renderAll() { applySettings(); renderStars(); renderBook(); renderMatch(); renderHunt(); renderChoice(); $$(".ynq").forEach((q, i) => { $$(".ynb button", q).forEach(b => { b.classList.remove("right", "wrong"); const v = st.yn[i]; if (v != null && b.dataset.v === String(v)) b.classList.add(v === +q.dataset.a ? "right" : "wrong"); }); }); }
+renderAll();
+
+/* ---------- app (home screen) ---------- */
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("../../sw.js", { scope: "../../" }).catch(() => {}); }); }
+/* ---------- device support ---------- */
+if (!synth) hideSound("這個瀏覽器不能播放發音，請換 Chrome、Edge 或 Safari 開啟。");
+else { synth.getVoices(); try { synth.addEventListener("voiceschanged", () => {}); } catch (e) {} }
+if (!SR && !CAN_LOCAL) { $$(".mic,#likeMic").forEach(b => b.hidden = true); $("#micNote").hidden = false; }
+</script>
+</body></html>
